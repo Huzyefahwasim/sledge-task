@@ -1,0 +1,26 @@
+project_name: Ayres Natural Bridge Park Irrigation
+    confirmed, confidence 0.89
+    from: page 1, PROJECT: Ayres Natural Bridge Park Irrigation
+contract_number: null
+    absent, confidence 0.87
+change_order_number: 3
+    label, confidence 0.95
+    from: page 1, CHANGE ORDER NUMBER: 3
+date: 2025-04-11
+    label, confidence 0.98
+    from: page 1, DATE: April 11, 2025
+requested_by: null
+    absent, confidence 0.80
+description: Replace standard valve boxes with traffic rated boxes in overflow parking, install metallic conduit at pump inlet pipe, adjust number of sprinklers and valves in response to field conditions.
+    confirmed, confidence 0.99
+    from: page 1, Replace standard valve boxes with traffic rated boxes in overflow parking, install metallic conduit at pump inlet pipe, adjust number of sprinklers and valves in response to field conditions.
+amount: 1779
+    confirmed, confidence 0.99
+    from: page 1, The Contract Sum will be increased by $1,779.00
+schedule_impact_days: 0
+    wording, confidence 0.97
+    from: page 1, The new Contract Sum including this Change Order will be $443,899.00 The Contract Time will be unchanged
+approval_status: pending
+    label, confidence 0.93
+    from: page 1, 0 of 3 signature lines are signed, still empty: STEINER THUESEN PLLC; Cheeney Landscaping, Inc; Converse County
+review: the change order is dated 2025-04-11, before the contract date 2025-11-06

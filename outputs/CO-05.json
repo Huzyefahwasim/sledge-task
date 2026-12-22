@@ -1,0 +1,39 @@
+{
+  "project_name": {
+    "value": "SR 530 Utility Crossing",
+    "confidence": 0.89
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.87
+  },
+  "change_order_number": {
+    "value": "2",
+    "confidence": 0.99
+  },
+  "date": {
+    "value": "2025-11-05",
+    "confidence": 0.98
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.8
+  },
+  "description": {
+    "value": "Change order #1 didn't reflect WSST. This change order (Change Order #2), is the addition of the sales tax of the additional work in Change Order #1",
+    "confidence": 0.44
+  },
+  "amount": {
+    "value": 1097.27,
+    "confidence": 0.99
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.91
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.98
+  },
+  "needs_review": true
+}

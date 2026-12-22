@@ -1,0 +1,26 @@
+project_name: SR 530 Utility Crossing
+    label, confidence 0.89
+    from: page 2, Project Name: SR 530 Utility Crossing
+contract_number: null
+    absent, confidence 0.87
+change_order_number: 2
+    confirmed, confidence 0.99
+    from: page 1, Change order No. 2
+date: 2025-11-05
+    label, confidence 0.98
+    from: page 2, Date: 11/5/2025
+requested_by: null
+    absent, confidence 0.80
+description: Change order #1 didn't reflect WSST. This change order (Change Order #2), is the addition of the sales tax of the additional work in Change Order #1
+    contested, confidence 0.44
+    from: page 2, Change order #1 didn't reflect WSST. This change order (Change Order #2), is the addition of the sales tax of the additional work in Change Order #1
+amount: 1097.27
+    confirmed, confidence 0.99
+    from: page 2, Amount of This Change: $ 1,097.27
+schedule_impact_days: 0
+    label, confidence 0.91
+    from: page 2, Contract time is: [X] Unchanged [ ] Increased by [ ] Decreased by [ ] Work Days [ ] Calendar Days
+approval_status: pending
+    confirmed, confidence 0.98
+    from: page 2, 0 of 3 signature lines are signed, still empty: Contractor; Reviewed; Approved by Agency
+review: description is uncertain (0.44): another part of the document would fit as well

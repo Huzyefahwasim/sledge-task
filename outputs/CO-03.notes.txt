@@ -1,0 +1,36 @@
+note: reading page 1 of 9 from its picture
+note: reading page 2 of 9 from its picture
+note: reading page 3 of 9 from its picture
+note: reading page 4 of 9 from its picture
+note: reading page 5 of 9 from its picture
+note: reading page 6 of 9 from its picture
+note: reading page 7 of 9 from its picture
+note: page 8 of 9 is a photo or an empty page and was not read
+note: page 9 of 9 is a photo or an empty page and was not read
+project_name: US 101, N OF SR 107 STABILIZE SLOPE
+    confirmed, confidence 0.89
+    from: page 3, CONTRACT TITLE: US 101, N OF SR 107 STABILIZE SLOPE
+contract_number: 009430
+    confirmed, confidence 0.98
+    from: page 3, CONTRACT NO: 009430
+change_order_number: 2
+    confirmed, confidence 0.99
+    from: page 3, CHANGE ORDER NO: 2
+date: 2019-10-14
+    confirmed, confidence 0.97
+    from: page 3, DATE: 10/14/19
+requested_by: Engineer
+    wording, confidence 0.90
+    from: page 3, Ordered by Engineer under the terms of Section 1-04.4 of the Standard Specifications
+description: This change order provides compensation for additional effort associated with anticipated loose rip rap obstructions, and guaranteed completion of the shaft work and embankmentas stipulated below.
+    confirmed, confidence 0.99
+    from: page 4, This change order provides compensation for additional effort associated with anticipated loose rip rap obstructions, and guaranteed completion of the shaft work and embankmentas stipulated ...
+amount: 780000
+    confirmed, confidence 0.99
+    from: page 3, ESTIMATED NET CHANGE THIS ORDER: 780,000.00
+schedule_impact_days: 20
+    confirmed, confidence 0.98
+    from: page 5, Time: Twenty (20) working days are added to the Contract as a result of this change
+approval_status: approved
+    confirmed, confidence 0.98
+    from: page 3, 4 of 4 signature lines are signed

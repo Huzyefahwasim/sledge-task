@@ -1,0 +1,34 @@
+note: reading page 1 of 6 from its picture
+note: reading page 3 of 6 from its picture
+note: reading page 5 of 6 from its picture
+project_name: Active Adult Center
+    confirmed, confidence 0.89
+    from: page 1, Project: Active Adult Center
+contract_number: 24-102
+    label, confidence 0.95
+    from: page 1, Contract Number: 24-102
+change_order_number: 6
+    label, confidence 0.95
+    from: page 1, Change Order # SIX
+date: 2024-09-27
+    wording, confidence 0.96
+    from: page 1, This change order, made this 9/27/2024_by and between:
+requested_by: null
+    unread, confidence 0.38
+    from: page 3, CHANGE ORDER REQUEST #004
+description: Materials and Labor to PR-05 Parking area changes
+    label, confidence 0.86
+    from: page 1, Materials and Labor to PR-05 Parking area changes
+amount: 77583
+    confirmed, confidence 0.99
+    from: page 1, Amount of this contract Change Order $77,583.00
+schedule_impact_days: null
+    unread, confidence 0.51
+    from: page 1, attributable to this change, or for all delays related thereto, and for performance for this change within the time frame stated.
+approval_status: pending
+    contested, confidence 0.49
+    from: page 1, 1 of 2 signature lines are signed, still empty: DeWees Construction
+review: the items above the total add up to 78,043.00, not 77,583.00
+review: requested_by is uncertain (0.38): the document may well give one, but none could be read
+review: schedule_impact_days is uncertain (0.51): the document may well give one, but none could be read
+review: approval_status is uncertain (0.49): it could also be approved

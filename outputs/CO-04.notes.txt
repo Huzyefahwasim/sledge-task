@@ -1,0 +1,31 @@
+note: reading page 2 of 13 from its picture
+note: reading page 4 of 13 from its picture
+note: reading page 6 of 13 from its picture
+note: reading page 8 of 13 from its picture
+project_name: RFB 2023-144 Plaza Building Chiller Replacement
+    label, confidence 0.89
+    from: page 1, PROJECT: (name and address) RFB 2023-144 Plaza Building Chiller Replacement
+contract_number: null
+    absent, confidence 0.87
+change_order_number: 1
+    confirmed, confidence 0.99
+    from: page 1, Change Order Number: 1
+date: 2024-05-14
+    label, confidence 0.98
+    from: page 1, Date: 5/14/2024
+requested_by: null
+    blank, confidence 0.61
+    from: page 2, REQUESTING PARTY
+description: PCO-01 Scope of work includes removing the sweeper piping on the roof and relocating the Easy Water System to the basement base on ASI-01. PCO-02 Scope of work includes relocating valves to the existing Chiller-3 to utilize it during the shut down and swap out of Chillers 2. Once Chiller 2 is online and fully operational, we will demo Chiller-1 and 3. PCO-03 Scope of work includes the freezing on the heating water lines due to the fact that the existing valves are defective and will not close. If we cannot close these valve to isolate the heating water system we will not be able to demo the piping according to the base scope. PCO-4 Contract Time Extension This PCO is for the contract time extension due to the additional testing of the chillers, to ensure the county is receiving the required efficiencies as proposed in the chiller submittal.
+    confirmed, confidence 0.99
+    from: page 1, PCO-01 Scope of work includes removing the sweeper piping on the roof and relocating the Easy Water System to the basement base on ASI-01. PCO-02 Scope of work includes relocating valves to ...
+amount: -18542
+    confirmed, confidence 0.99
+    from: page 1, by this Change Order in the amount of $ (18,542.00)
+schedule_impact_days: 90
+    label, confidence 0.91
+    from: page 1, The Contract Time will be (increased) (decreased) (unchanged) by ( 90 ) days.
+approval_status: pending
+    label, confidence 0.93
+    from: page 1, 2 of 3 signature lines are signed, still empty: Tarrant County
+review: requested_by is uncertain (0.61): the form asks for it, but the space is empty or could not be read

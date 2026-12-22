@@ -1,0 +1,27 @@
+project_name: 24-216 Bridge 158
+    confirmed, confidence 0.89
+    from: page 2, PROJECT NAME: 24-216 Bridge 158
+contract_number: null
+    absent, confidence 0.87
+change_order_number: 1
+    confirmed, confidence 0.99
+    from: page 2, CONTRACT CHANGE ORDER NO.: 1
+date: 2026-10-16
+    confirmed, confidence 0.97
+    from: page 2, DATE:10/16/2026
+requested_by: Hoosier Pride Excavating Inc.
+    label, confidence 0.92
+    from: page 1, FROM: Hoosier Pride Excavating Inc.
+description: Bridge Replacement. Overrun and Underrun explanations. Guardrail design error.
+    label, confidence 0.86
+    from: page 1, Bridge Replacement
+amount: -17180.23
+    confirmed, confidence 0.99
+    from: page 2, Contract Sum will be increased/decreased by this Change Order $_(17,180.23)_________
+schedule_impact_days: 0
+    wording, confidence 0.97
+    from: page 1, WILL THE CONTRACT NEED ADDITIONAL CONTRACT TIME TO COMPLETE THE CHANGE IN WORK SCOPE? -NO
+approval_status: pending
+    label, confidence 0.93
+    from: page 2, 0 of 6 signature lines are signed, still empty: District 1; District 2; District 3; Engineer; Contractor; Auditor
+review: 676,835.23 changed by -17,180.23 is 659,655.00, but the new contract sum is printed as 643,655.00
