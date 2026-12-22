@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Re:   Varga Cold Storage Dock Expansion,  Contract 24-1180",
+    "value": "Varga Cold Storage Dock Expansion"
+  },
+  "contract_number": {
+    "quote": "Contract 24-1180",
+    "value": "24-1180"
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "February 7, 2025",
+    "value": "2025-02-07"
+  },
+  "requested_by": {
+    "quote": "Lucinda Moray",
+    "value": "Lucinda Moray"
+  },
+  "description": {
+    "quote": "While digging for the new dock drain on Tuesday we hit an old brick cistern that is n0t on ny drawing we were given.",
+    "value": "While digging for the new dock drain on Tuesday we hit an old brick cistern that is not on my drawing we were given."
+  },
+  "amount": {
+    "quote": "Our price is $11,275.00",
+    "value": 11275.0
+  },
+  "schedule_impact_days": {
+    "quote": "The job will need 6 rnore days.",
+    "value": 6
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

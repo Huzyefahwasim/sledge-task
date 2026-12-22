@@ -1,0 +1,15 @@
+{
+  "style": "faxed fire station change packet",
+  "expected": {
+    "project_name": "Ostrand Hollow Fire Station No. 2",
+    "contract_number": "OHF-23-02",
+    "change_order_number": "6",
+    "date": "2024-02-27",
+    "requested_by": "Wanda Kisk",
+    "description": "THICKEN APPARATUS BAY SLAB FROM 8 TO 12 INCHES, ADD SECOND MAT OF NO. 5 BARS AND 6 INCHES MORE STONE. SOIL IS TOO SOFT FOR THE SLAB AS DRAWN, SEE SOILS LETTER OF 2/9/24.",
+    "amount": 21680,
+    "schedule_impact_days": 5,
+    "approval_status": "approved"
+  },
+  "problem": "The transmittal on page 1 gives the change order as $26,180.00, but the change order form and its cost sheet give $21,680.00."
+}

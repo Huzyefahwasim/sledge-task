@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Job name ................ Quillhaven Middle School Gym Roof Replacement",
+    "value": "Quillhaven Middle School Gym Roof Replacement"
+  },
+  "contract_number": {
+    "quote": "Agreement no. ........... QCS-2025-44",
+    "value": "QCS-2025-44"
+  },
+  "change_order_number": {
+    "quote": "C.O. no. ................ CO-02",
+    "value": "2"
+  },
+  "date": {
+    "quote": "Dated ................... 17 April 2026",
+    "value": "2026-04-17"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Take out and replace 1,390 square feet of rusted steel roof deck and wet insulation over the east bleachers.",
+    "value": "Take out and replace 1,390 square feet of rusted steel roof deck and wet insulation over the east bleachers. The damage was hidden until the old roof was torn off."
+  },
+  "amount": {
+    "quote": "CO-02                                             19,460.00",
+    "value": 19460.0
+  },
+  "schedule_impact_days": {
+    "quote": "Plus 8 working days",
+    "value": 8
+  },
+  "approval_status": {
+    "quote": "District        ________________________     ______________",
+    "value": "pending"
+  }
+}

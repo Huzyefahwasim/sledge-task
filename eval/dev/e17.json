@@ -1,0 +1,15 @@
+{
+  "style": "email with revised change order",
+  "expected": {
+    "project_name": "Winchhouse Lofts Roof Terrace",
+    "contract_number": null,
+    "change_order_number": "4R1",
+    "date": "2025-10-03",
+    "requested_by": "Ottilie Barrow",
+    "description": "The planted roof trays are deleted along with their irrigation and crane lift, and loose pavers are laid in the empty bays.",
+    "amount": -22915,
+    "schedule_impact_days": -6,
+    "approval_status": null
+  },
+  "problem": null
+}

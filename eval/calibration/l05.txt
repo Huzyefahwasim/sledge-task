@@ -1,0 +1,43 @@
+# Construction Change Directive CCD-06
+
+_posted by the site office, please dont edit after issue_
+
+| Heading | Entry |
+|:--|:--|
+| Building | Quillon Street Parking Structure |
+| Contract # | QSP-GMP-01 |
+| Directive | CCD-06 |
+| Issued on | Sept 9, 2025 |
+| Initiated by | Farrow Lindqvist Architects |
+| Builder | Grady Oakum Construction Co. |
+| Sheets | C-201, C-202, SKC-14 |
+| Permit | 25-B-00771 |
+
+## What changes
+
+Reroute the 18 in. storm line around footing C-7 and add one manhole, because the line as drawn runs straight through the footing. Cap the old line at both ends.
+
+## Cost effect
+
+| Line | Qty | Rate | Extended |
+|:--|--:|--:|--:|
+| 18 in. RCP, installed | 124 ft | $96.00 | $11,904.00 |
+| 48 in. manhole | 1 | $7,450.00 | $7,450.00 |
+| Excavation and shoring | 124 ft | $81.50 | $10,106.00 |
+| cap old line | 2 | $665.00 | $1,330.00 |
+| subtotal | | | $30,790.00 |
+| OH&P 10% | | | $3,079.00 |
+| **total add** | | | **$33,869.00** |
+
+Priced as a lump sum. Does not touch the $15,000.00 buried utility allowance.
+
+## Time effect
+
+| Days added | Completion was | Completion is |
+|:-:|:-:|:-:|
+| 14 | November 3, 2025 | November 24, 2025 |
+
+## Open threads
+
+- [x] survey of footing C-7 uploaded
+- [ ] RFI 41 still open (frost depth at MH-3, nothing to do with this directive)

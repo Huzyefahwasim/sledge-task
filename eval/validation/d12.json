@@ -1,0 +1,15 @@
+{
+  "style": "short handwritten countertop note",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "3",
+    "date": "2025-09-08",
+    "requested_by": "Joan Threadgill",
+    "description": "Swap the laminate counter for quartz on the island only, the rest stays.",
+    "amount": 1120.00,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

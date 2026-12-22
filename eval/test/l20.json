@@ -1,0 +1,15 @@
+{
+  "style": "long draft prime contract modification",
+  "expected": {
+    "project_name": "Berth 2 Fender and Bulkhead Renewal",
+    "contract_number": "THPD-2024-C-0035",
+    "change_order_number": "M-012",
+    "date": null,
+    "requested_by": "Calloway Marine Works Co.",
+    "description": "The Contractor will drive 62 ft of new steel sheet pile in front of the old bulkhead between stations 3+10 and 3+72 and tie it back with 14 new rods before the fenders are hung. Divers found section loss in the old bulkhead between stations 3+10 and 3+72 that the 2023 condition survey did not show.",
+    "amount": 211153.6,
+    "schedule_impact_days": 35,
+    "approval_status": "pending"
+  },
+  "problem": "The new contract price is written in words as $8,623,813.60 but in figures as $8,632,813.60, and only the amount in words equals the old price plus the change."
+}

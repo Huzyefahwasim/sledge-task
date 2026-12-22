@@ -1,0 +1,15 @@
+{
+  "style": "voided steel deduct request",
+  "expected": {
+    "project_name": null,
+    "contract_number": "22-740-05",
+    "change_order_number": "6",
+    "date": "2026-02-11",
+    "requested_by": "Orla Stennick",
+    "description": "Two open web joists and the bridging at the old roof hatch are not needed. Hatch moved to the stair tower on the revised roof plan.",
+    "amount": -4118.75,
+    "schedule_impact_days": null,
+    "approval_status": "void"
+  },
+  "problem": null
+}

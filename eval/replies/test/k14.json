@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "This is for:  Fenwether Dental Suite 210 Fit-Out",
+    "value": "Fenwether Dental Suite 210 Fit-Out"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER TWO",
+    "value": "2"
+  },
+  "date": {
+    "quote": "written up Sept. 2nd, 2026",
+    "value": "2026-09-02"
+  },
+  "requested_by": {
+    "quote": "From: Amabel Rourke",
+    "value": "Amabel Rourke"
+  },
+  "description": {
+    "quote": "Take out the half wall at the front desk and put in a glass wall with a sliding",
+    "value": "Take out the half wall at the front desk and put in a glass wall with a sliding door, so patients in the waiting room cannot hear the phone calls."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "TIME      allow 10 more days",
+    "value": 10
+  },
+  "approval_status": {
+    "quote": "Sign when the cost is filled in:",
+    "value": "pending"
+  }
+}

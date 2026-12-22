@@ -1,0 +1,15 @@
+{
+  "style": "water district potential change order",
+  "expected": {
+    "project_name": "Hatchery Road Pump Station Upgrades",
+    "contract_number": "2022-WS-58",
+    "change_order_number": "PCO 031",
+    "date": "2025-02-04",
+    "requested_by": "Strandmoor Utility Contractors",
+    "description": "Add wellpoints along the north wall of the wet well and run them around the clock until the base slab is poured. Groundwater was met at elevation 412, about six feet higher than the boring logs show.",
+    "amount": null,
+    "schedule_impact_days": 12,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

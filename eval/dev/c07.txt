@@ -1,0 +1,19 @@
+RPT JC4420                      SUBCONTRACT CHANGE LISTING                RUN 11/04/25 07:42
+COMPANY 01  KETTLESBY INTERIORS                                           PAGE     1
+
+JOB.......... 25-031       TALLOWICK MEDICAL OFFICES
+SUBCONTRACT.. 25-031-0922  VENDOR.... 40718  ELMSTRAND DRYWALL
+CHG NO....... 0004         CHG DATE.. 10/29/25
+STATUS....... APPROVED     ENTERED BY JPELL
+DESC.........
+
+LN  COST CODE  TYPE      ORIG AMT     PREV CHGS      THIS CHG     NEW COMMIT
+01  09-210     S       186,400.00      2,750.00      3,186.25-    185,963.75
+02  09-290     S        41,250.00           .00        412.00-     40,838.00
+03  07-210     S        18,900.00           .00        300.00      19,200.00
+    TOTALS             246,550.00      2,750.00      3,298.25-    246,001.75
+
+RETAINAGE PCT 10.00        RETAINED TO DATE     14,118.40
+LAST PAY APP  004          BILLED TO DATE      141,184.00
+
+*** END OF LISTING ***

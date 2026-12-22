@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "PROJ           LOT 14 DISTRIBUTION WAREHOUSE",
+    "value": "LOT 14 DISTRIBUTION WAREHOUSE"
+  },
+  "contract_number": {
+    "quote": "CONTRACT NBR   2407-05120-A",
+    "value": "2407-05120-A"
+  },
+  "change_order_number": {
+    "quote": "CHG ORDER      SEVEN",
+    "value": "7"
+  },
+  "date": {
+    "quote": "C.O. DATE       07/30/24",
+    "value": "2024-07-30"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "TOTAL            642,967.50      16,332.75       13,297.73 CR",
+    "value": -13297.73
+  },
+  "schedule_impact_days": {
+    "quote": "DAYS THIS CHG         0",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "STATUS                     APPROVED, POSTED TO LEDGER 07/31/24",
+    "value": "approved"
+  }
+}

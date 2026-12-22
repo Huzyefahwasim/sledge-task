@@ -1,0 +1,15 @@
+{
+  "style": "port authority short credit notice",
+  "expected": {
+    "project_name": null,
+    "contract_number": "GB-0093",
+    "change_order_number": "4",
+    "date": "2025-08-27",
+    "requested_by": "Corvane Builders Group",
+    "description": "Six timber fender piles at Berth 2 hit rock and were left out of the work. Corvane gives back the material and driving cost.",
+    "amount": -13800.00,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

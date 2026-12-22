@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "H,5127,\"Sablewood Middle School, Kitchen Refit\"",
+    "value": "Sablewood Middle School, Kitchen Refit"
+  },
+  "contract_number": {
+    "quote": "SC-5127-08",
+    "value": "SC-5127-08"
+  },
+  "change_order_number": {
+    "quote": "PCO 022",
+    "value": "PCO 022"
+  },
+  "date": {
+    "quote": "03-SEP-25",
+    "value": "2025-09-03"
+  },
+  "requested_by": {
+    "quote": "PCO 022,03-SEP-25,Teodora Blask",
+    "value": "Teodora Blask"
+  },
+  "description": {
+    "quote": "Furnish and set a third evaporator coil in walk-in freezer 2. The two coils on the drawings cannot hold minus 10 F with the door heater running.",
+    "value": "Furnish and set a third evaporator coil in walk-in freezer 2. The two coils on the drawings cannot hold minus 10 F with the door heater running."
+  },
+  "amount": {
+    "quote": "USD,7415.10",
+    "value": 7415.1
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

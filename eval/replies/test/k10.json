@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "PROJECT TITLE        Dunmarrow Community Pool Mechanical Upgrade",
+    "value": "Dunmarrow Community Pool Mechanical Upgrade"
+  },
+  "contract_number": {
+    "quote": "CONTRACT #           26-0415-DM",
+    "value": "26-0415-DM"
+  },
+  "change_order_number": {
+    "quote": "Re: pool job, PCO 021",
+    "value": "PCO 021"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "SUBMITTED BY         Haverlock Mechanical Services",
+    "value": "Haverlock Mechanical Services"
+  },
+  "description": {
+    "quote": "Make boiler B-2 1,000 MBH instead of 750 MBH and run a bigger gas line to it.",
+    "value": "Make boiler B-2 1,000 MBH instead of 750 MBH and run a bigger gas line to it."
+  },
+  "amount": {
+    "quote": "TOTAL, NOT TO EXCEED ......................   14,976.74",
+    "value": 14976.74
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "WITHDRAWN 8/4/26  M.H.",
+    "value": "void"
+  }
+}

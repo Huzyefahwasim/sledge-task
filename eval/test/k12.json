@@ -1,0 +1,15 @@
+{
+  "style": "transmittal with unsigned credit form",
+  "expected": {
+    "project_name": "Vexley Parkade Level P2 Membrane Replacement",
+    "contract_number": "VPC-311",
+    "change_order_number": "8",
+    "date": "2026-04-02",
+    "requested_by": null,
+    "description": null,
+    "amount": -4215.75,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

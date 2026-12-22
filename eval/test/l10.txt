@@ -1,0 +1,54 @@
+You have a new form entry
+
+Form:     Site Change Request
+Entry:    3390
+Received: Tue, Oct 7, 2025 at 4:12 PM
+
+Which job is this for? *
+Pinderlake Dental fit-out
+
+Who is submitting this? *
+Mirelle Castavet
+
+Company
+Castavet Interiors
+
+Best phone
+(616) 555-0148
+
+Contract or agreement number (leave empty if you dont have it)
+
+
+Date of this request *
+10/07/2025
+
+What should change, and why? *
+move the x-ray room door 3 ft toward the corridor, where it is now the door hits the patient chair when you open it all the way. includes new frame and patching
+
+Trades involved
+[x] drywall   [x] doors and hardware   [ ] electrical   [ ] plumbing   [ ] other
+
+Cost to do it, in USD *
+5,860.00
+
+Where did that number come from?
+(x) my own price   ( ) supplier quote   ( ) guess
+
+Extra days needed *
+3
+
+Files
+xray_door_1.jpg   2.1 MB
+xray_door_2.jpg   1.9 MB
+
+I have read the site change rules *
+[x] yes
+
+-- OFFICE ONLY --
+CO no. assigned:
+Reviewed by:      W. Tennant-Cole
+Reviewed on:      10/10/2025
+Decision:         ( ) accept   (x) reject   ( ) send back for more info
+Notes:            door is where the signed shop drawing shows it. not a change, sub fixes the swing at own cost
+
+This notification was sent by your website form. Do not reply to this email.

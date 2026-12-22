@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "PROJ NAME . . . . . . :  HARBINGER RIDGE WATER TREATMENT PLANT",
+    "value": "HARBINGER RIDGE WATER TREATMENT PLANT"
+  },
+  "contract_number": {
+    "quote": "CONTR NO  . . . . . . :  C40-1182-03",
+    "value": "C40-1182-03"
+  },
+  "change_order_number": {
+    "quote": "MOD NO  . . . . . . :  0007",
+    "value": "7"
+  },
+  "date": {
+    "quote": "MOD DATE  . . . . . . :  2025/06/30",
+    "value": "2025-06-30"
+  },
+  "requested_by": {
+    "quote": "CHG INITIATOR . . . . :  S. MACKILLOP",
+    "value": "S. MACKILLOP"
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "NET CHG THIS MOD                 12 860.00 CR",
+    "value": -12860
+  },
+  "schedule_impact_days": {
+    "quote": "TIME CHG  . . . . . . :  NIL",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "APPR STAT . . . . . . :  APPROVED",
+    "value": "approved"
+  }
+}

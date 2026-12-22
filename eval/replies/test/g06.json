@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Development          Birchwood Terrace Kitchens and Baths",
+    "value": "Birchwood Terrace Kitchens and Baths"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER FOUR",
+    "value": "4"
+  },
+  "date": {
+    "quote": "Date written         July 8, 2024",
+    "value": "2024-07-08"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Replace rotted subfloor under the tubs in 23 units",
+    "value": "Replace rotted subfloor under the tubs in 23 units, found when the old tubs were pulled, and add sheet vinyl in the same 23 bathrooms."
+  },
+  "amount": {
+    "quote": "Total of this change order $15,226.00",
+    "value": 15226.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

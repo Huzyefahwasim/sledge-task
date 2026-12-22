@@ -1,0 +1,15 @@
+{
+  "style": "interoffice memo to crew",
+  "expected": {
+    "project_name": "Wexhollow Middle School Gym Addition",
+    "contract_number": "WMS-2025-03",
+    "change_order_number": "5",
+    "date": "2026-01-16",
+    "requested_by": null,
+    "description": "The face brick on the east elevation goes from blend B-12 to blend B-14, because the yard has stopped making B-12 and what they have left will not cover the wall.",
+    "amount": 0,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

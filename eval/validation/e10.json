@@ -1,0 +1,15 @@
+{
+  "style": "letter to surety with enclosures",
+  "expected": {
+    "project_name": "Orrin Falls Fire Station No. 2 Apparatus Bay",
+    "contract_number": "26-014",
+    "change_order_number": null,
+    "date": "2026-03-27",
+    "requested_by": "Chief Darnell Whitcombe",
+    "description": "Pour and finish the apparatus bay slab on night shifts with high early strength concrete so that the new engine can be parked inside before the old station is emptied.",
+    "amount": 11299.2,
+    "schedule_impact_days": -6,
+    "approval_status": null
+  },
+  "problem": null
+}

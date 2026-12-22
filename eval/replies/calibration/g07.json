@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Building and work        Ostrander Hall Lab Renovation",
+    "value": "Ostrander Hall Lab Renovation"
+  },
+  "contract_number": {
+    "quote": "University agreement     WES-CP-7306",
+    "value": "WES-CP-7306"
+  },
+  "change_order_number": {
+    "quote": "COR-0022",
+    "value": "COR-0022"
+  },
+  "date": {
+    "quote": "Request dated:  03/05/2025",
+    "value": "2025-03-05"
+  },
+  "requested_by": {
+    "quote": "FROM:   Vosskamp Mechanical Services",
+    "value": "Vosskamp Mechanical Services"
+  },
+  "description": {
+    "quote": "Upsize the exhaust duct serving fume hoods 4 through 9 from 10 inch to 12 inch and furnish a larger fan. The hood submittal shows 1,150 cfm for each hood and the drawings were sized for 800.",
+    "value": "Upsize the exhaust duct serving fume hoods 4 through 9 from 10 inch to 12 inch and furnish a larger fan. The hood submittal shows 1,150 cfm for each hood and the drawings were sized for 800."
+  },
+  "amount": {
+    "quote": "Amount requested, time and material, not to exceed    $26,933.10",
+    "value": 26933.1
+  },
+  "schedule_impact_days": {
+    "quote": "[X] No added time is requested",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "[X] Not agreed",
+    "value": "rejected"
+  }
+}

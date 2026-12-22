@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Subject project: Corbel Hall Dormitory Refresh",
+    "value": "Corbel Hall Dormitory Refresh"
+  },
+  "contract_number": {
+    "quote": "Prime Contract: 25-CH-0417",
+    "value": "25-CH-0417"
+  },
+  "change_order_number": {
+    "quote": "REQUEST FOR CHANGE       RFC 09",
+    "value": "RFC 09"
+  },
+  "date": {
+    "quote": "Memo date: 10 July 2025",
+    "value": "2025-07-10"
+  },
+  "requested_by": {
+    "quote": "Ramona Tibbs, the housing director, asked us to change the locks on all 64 bedroom doors",
+    "value": "Ramona Tibbs"
+  },
+  "description": {
+    "quote": "change the locks on all 64 bedroom doors from keyed levers to card readers",
+    "value": "Change the locks on all 64 bedroom doors from keyed levers to card readers. The college lost 41 keys last year and is tired of rekeying."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "the contract end date moves out 10 calendar days, from August 7 to August 17.",
+    "value": 10
+  },
+  "approval_status": {
+    "quote": "Nothing gets ordered untill this has a price and the college has approved it.",
+    "value": "pending"
+  }
+}

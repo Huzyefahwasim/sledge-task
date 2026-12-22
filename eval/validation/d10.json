@@ -1,0 +1,15 @@
+{
+  "style": "refused overtime request review sheet",
+  "expected": {
+    "project_name": "Sable Harbor Ferry Terminal Canopy",
+    "contract_number": "SH-1190",
+    "change_order_number": "COR-011",
+    "date": "2025-05-22",
+    "requested_by": "Rostrevor Steel Erectors",
+    "description": "Overtime on four Saturdays to make up for the late delivery of the canopy columns.",
+    "amount": 32475.00,
+    "schedule_impact_days": 5,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

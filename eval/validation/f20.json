@@ -1,0 +1,15 @@
+{
+  "style": "Long time only variation notice",
+  "expected": {
+    "project_name": "Pinnock Hill Reservoir Roof Replacement",
+    "contract_number": "WW 24/3096",
+    "change_order_number": "VO-022",
+    "date": "2026-03-05",
+    "requested_by": "Tremlett Access and Roofing Pty Ltd",
+    "description": "The order of the work is changed so that the eastern half of the roof is finished and sealed before any sheeting comes off the western half. An open roof over both cells would put the drinking water at risk now that the rain has come early.",
+    "amount": 0,
+    "schedule_impact_days": 28,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "accounting system change order printout",
+  "expected": {
+    "project_name": "LOT 14 DISTRIBUTION WAREHOUSE",
+    "contract_number": "2407-05120-A",
+    "change_order_number": "7",
+    "date": "2024-07-30",
+    "requested_by": null,
+    "description": null,
+    "amount": -13297.73,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

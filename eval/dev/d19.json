@@ -1,0 +1,15 @@
+{
+  "style": "short site memo, price open",
+  "expected": {
+    "project_name": "Larch Court Dental Suite",
+    "contract_number": null,
+    "change_order_number": "5",
+    "date": "2024-08-26",
+    "requested_by": "Howard Pell",
+    "description": "Room 12 to be painted instead of papered because the wallcovering is on back order.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

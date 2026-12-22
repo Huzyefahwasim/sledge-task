@@ -1,0 +1,29 @@
+V O I D      V O I D      V O I D      V O I D      V O I D
+reissued as CO 06R1, do not pay from this copy
+
+STENNICK STEEL ERECTORS                                      555-0183
+Change Request
+
+FROM:       Orla Stennick
+Proj:
+S/C #       22-740-05
+CO 06       2/11/2026
+
+Explain
+Two open web joists and the bridging at the old roof hatch are not needed. Hatch moved to the
+stair tower on the revised roof plan.
+
+   qty                                each            ext
+    2     joist, 28 ft            1,345.00       2,690.00
+    1     bridging, lot             318.75         318.75
+    5     hr ironworker              92.00         460.00
+    1     crane trip                650.00         650.00
+
+                          DEDUCT               $ 4,118.75
+
+Sched.          to be worked out with the super
+Sub value now   124,612.50   (118,400.00 plus COs 01 thru 05 at 6,212.50)
+
+
+note to file 2/19/26: crane came out for the stair steel anyway so the 650 should not have been
+in here. Use 06R1, it is 3,468.75. Pull this one from the pay app.   os

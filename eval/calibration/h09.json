@@ -1,0 +1,15 @@
+{
+  "style": "refusal letter from water board",
+  "expected": {
+    "project_name": "Dunmarrow Filter Building",
+    "contract_number": "2023-114-B",
+    "change_order_number": "18",
+    "date": "2025-06-03",
+    "requested_by": "Brackenwold Construction Ltd",
+    "description": "Rock was met in the backwash trench between grids 3 and 7 and had to be broken out by machine instead of being dug.",
+    "amount": 61300,
+    "schedule_impact_days": 12,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "park district voided change order",
+  "expected": {
+    "project_name": "Cattail Pond Boardwalk, Phase One",
+    "contract_number": "KD-2408",
+    "change_order_number": "3",
+    "date": "2024-07-09",
+    "requested_by": null,
+    "description": "Change 96 feet of handrail from treated pine to composite after the accessibility walk through. Includes new post brackets.",
+    "amount": 5280.00,
+    "schedule_impact_days": null,
+    "approval_status": "void"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "phone text message thread",
+  "expected": {
+    "project_name": "quarry spur duplex",
+    "contract_number": null,
+    "change_order_number": null,
+    "date": null,
+    "requested_by": "Gil Treadaway",
+    "description": "opened up the wall at the patio door in unit B and theres no header in there, just a 2x4 laid flat. need to put in a real one, double 2x10 w jacks both sides",
+    "amount": 1285,
+    "schedule_impact_days": 1,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

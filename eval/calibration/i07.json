@@ -1,0 +1,15 @@
+{
+  "style": "subcontractor letter requesting a change",
+  "expected": {
+    "project_name": "Tarnwick Middle School Addition",
+    "contract_number": "SD-0418-08",
+    "change_order_number": null,
+    "date": "2026-03-04",
+    "requested_by": "Maureen Tidewell",
+    "description": "When we laid out the main entry on Monday we found the steel lintel is 2-3/4 inches lower than sheet A-501 shows it. We are asking for a change to our agreement so we can remake the two entry frames and the transom at the lower height and send the glass back to the shop to be cut down.",
+    "amount": 18400,
+    "schedule_impact_days": 14,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

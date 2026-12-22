@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Title of the work Berth 2 Fender and Bulkhead Renewal",
+    "value": "Berth 2 Fender and Bulkhead Renewal"
+  },
+  "contract_number": {
+    "quote": "Prime Contract Number THPD-2024-C-0035",
+    "value": "THPD-2024-C-0035"
+  },
+  "change_order_number": {
+    "quote": "(1) Modification M-012",
+    "value": "M-012"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "Change proposal submitted by Calloway Marine Works Co.",
+    "value": "Calloway Marine Works Co."
+  },
+  "description": {
+    "quote": "Divers found section loss in the old bulkhead between stations 3+10 and 3+72 that the 2023 condition survey did not show.",
+    "value": "Divers found section loss in the old bulkhead between stations 3+10 and 3+72 that the 2023 condition survey did not show. The Contractor will drive 62 ft of new steel sheet pile in front of the old bulkhead and tie it back with 14 new rods before the fenders are hung."
+  },
+  "amount": {
+    "quote": "The Contract Price is increased by Two Hundred Eleven Thousand One Hundred Fifty-Three and 60/100 Dollars ($211,153.60).",
+    "value": 211153.6
+  },
+  "schedule_impact_days": {
+    "quote": "The period of performance is extended by five (5) weeks.",
+    "value": 35
+  },
+  "approval_status": {
+    "quote": "DRAFT 2 FOR COMMENT. NOT YET APPROVED BY EITHER PARTY.",
+    "value": "pending"
+  }
+}

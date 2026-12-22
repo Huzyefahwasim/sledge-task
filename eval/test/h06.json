@@ -1,0 +1,15 @@
+{
+  "style": "text message screenshot",
+  "expected": {
+    "project_name": "Oxbow Ferry Apartments",
+    "contract_number": null,
+    "change_order_number": null,
+    "date": null,
+    "requested_by": "Rhea Sundberg",
+    "description": "The two laundry room doors at Oxbow Ferry Apartments switched to 90 minute fire rated ones. Inspector wrote up the plain ones that are in there.",
+    "amount": 2200,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

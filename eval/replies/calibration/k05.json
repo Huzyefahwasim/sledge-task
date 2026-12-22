@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Ostlery Row Townhomes Bldg C",
+    "value": "Ostlery Row Townhomes Bldg C"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER 11",
+    "value": "11"
+  },
+  "date": {
+    "quote": "5/6/26",
+    "value": "2026-05-06"
+  },
+  "requested_by": {
+    "quote": "asked for by: Halden Proctor (buyer, unit 12)",
+    "value": "Halden Proctor"
+  },
+  "description": {
+    "quote": "Swap the 40 gal water heater in unit 12 for a 50 gal and set it in a drain pan.",
+    "value": "Swap the 40 gal water heater in unit 12 for a 50 gal and set it in a drain pan. The buyer is putting in a soaking tub and wants more hot water."
+  },
+  "amount": {
+    "quote": "ADD TO PRICE                  1,145.00",
+    "value": 1145.0
+  },
+  "schedule_impact_days": {
+    "quote": "no extra days",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

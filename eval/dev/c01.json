@@ -1,0 +1,15 @@
+{
+  "style": "mechanical sub change order request",
+  "expected": {
+    "project_name": "Larkhollow Middle School Addition",
+    "contract_number": "23-0417-S",
+    "change_order_number": "COR-07",
+    "date": "2025-03-18",
+    "requested_by": "Dale Ostervick",
+    "description": "Reroute the 4 inch chilled water supply and return around the new steel beam in corridor B114. The beam was added by structural after our coordination drawings were signed off, and the pipe can not stay at the elevation shown on M-203.",
+    "amount": 15734.26,
+    "schedule_impact_days": 6,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

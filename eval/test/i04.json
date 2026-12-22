@@ -1,0 +1,15 @@
+{
+  "style": "signed deductive subcontract change order",
+  "expected": {
+    "project_name": "Copperline Hollow Apartments, Phase II",
+    "contract_number": "S-1422-32",
+    "change_order_number": "2",
+    "date": "2026-03-19",
+    "requested_by": "Ines Carraway",
+    "description": "Delete the drip irrigation for the two courtyard planters. The planters are now precast boxes with self watering liners, so the drip lines, valves and controller are not needed.",
+    "amount": -8470.44,
+    "schedule_impact_days": -7,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

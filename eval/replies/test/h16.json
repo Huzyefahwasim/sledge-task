@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Sedgewater Pump Station No. 2",
+    "value": "Sedgewater Pump Station No. 2"
+  },
+  "contract_number": {
+    "quote": "contract 1180-PS",
+    "value": "1180-PS"
+  },
+  "change_order_number": {
+    "quote": "CO 11R1",
+    "value": "11R1"
+  },
+  "date": {
+    "quote": "dated 2/3/26",
+    "value": "2026-02-03"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "what it is: bypass pumps around the station for the whole valve swap, since the old gate valve wont hold and we cant shut the main",
+    "value": "bypass pumps around the station for the whole valve swap, since the old gate valve wont hold and we cant shut the main"
+  },
+  "amount": {
+    "quote": "its 9,425.00 added",
+    "value": 9425.0
+  },
+  "schedule_impact_days": {
+    "quote": "gives us 6 more days",
+    "value": 6
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

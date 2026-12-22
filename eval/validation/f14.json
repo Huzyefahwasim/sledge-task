@@ -1,0 +1,15 @@
+{
+  "style": "Superseding change order in markdown",
+  "expected": {
+    "project_name": "Cobblers Yard Townhomes, Phase 3",
+    "contract_number": "CYT 031",
+    "change_order_number": "9A",
+    "date": "2025-05-22",
+    "requested_by": "Hallam Priestley",
+    "description": "Pave the lane behind units 21 to 28 with permeable pavers in place of asphalt. The city storm water reviewer would not accept the extra runoff from asphalt.",
+    "amount": 21385,
+    "schedule_impact_days": 6,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "credit union change directive",
+  "expected": {
+    "project_name": "Sallow Ridge Credit Union, Tarrowby Branch",
+    "contract_number": "5120-GC",
+    "change_order_number": "15",
+    "date": "2024-11-12",
+    "requested_by": "Priya Ramsundar",
+    "description": "Move the night deposit box from the east wall to the drive-up lane and run new conduit to it, so that members no longer have to cross the driveway on foot.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

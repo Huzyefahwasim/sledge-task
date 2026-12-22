@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Dunmarrow Dental Remodel",
+    "value": "Dunmarrow Dental Remodel"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "EXTRA WORK SLIP no. 12",
+    "value": "12"
+  },
+  "date": {
+    "quote": "8/22/24",
+    "value": "2024-08-22"
+  },
+  "requested_by": {
+    "quote": "asked for by Colm Haverty, site super",
+    "value": "Colm Haverty"
+  },
+  "description": {
+    "quote": "tear 0ut sheet vinyl in the lab and float the slab, it is 3/4 inch low at the north",
+    "value": "Tear out sheet vinyl in the lab and float the slab, which is 3/4 inch low at the north wall. Install new plank to match operatory 2."
+  },
+  "amount": {
+    "quote": "TOTAL THIS SLIP $ 1,564.40",
+    "value": 1564.4
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

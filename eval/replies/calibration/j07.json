@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "C0 #  09",
+    "value": "9"
+  },
+  "date": {
+    "quote": "4/18/23",
+    "value": "2023-04-18"
+  },
+  "requested_by": {
+    "quote": "ask ed by   Tobias  Renner",
+    "value": "Tobias Renner"
+  },
+  "description": {
+    "quote": "ru n 2 extra circ uits t0 the wa lk-in cooler.  pane  B is fu  l s0 add a 12 space sub pan el",
+    "value": "Run 2 extra circuits to the walk-in cooler. Panel B is full, so add a 12 space sub panel."
+  },
+  "amount": {
+    "quote": "ADD   $ 2,185.00",
+    "value": 2185.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

@@ -1,0 +1,33 @@
+NOTICE OF CHANGE 11
+Supplier: Wiesgart Anlagenbau GmbH      Client: Brevanne Cartons S.A.
+
+0    GENERAL
+0.1  Undertaking: Brevanne Cartons Hall C Extension
+0.2  Agreement ref.: BC-HC/2024-17
+0.3  Date of notice: 05.08.2025
+0.4  Works number: W 55 102
+0.5  Prepared by: L. Vantongeren (ext. 318)
+
+1    SUBJECT MATTER
+1.1  Raise the smoke extraction rate in Hall C from 4 to 6 air changes per hour.
+1.2  The racking is now 9 m high instead of 6 m and the fans in the agreement are too small for it.
+
+2    PRICES (EUR, VAT not included)
+2.1  Extract fans, 2 pcs                      21'480.00
+2.2  Ductwork, 64 m                           13'120.00
+2.3  Fire dampers, 6 pcs                       4'290.00
+2.4  Controls and comissioning                 5'850.00
+2.5  Price adjustment, total 2.1 to 2.4       47'440.00
+2.6  Agreement price before                1'386'200.00
+2.7  Agreement price after                 1'433'640.00
+
+3    PAYMENT
+3.1  30 % with the order, 60 % when the fans are on site, 10 % after acceptance.
+3.2  Invoices quote the agreement ref. and the number of this notice.
+
+4    RELEASE
+4.1  Supplier: P. Wiesgart, signed, 05.08.2025
+4.2  Client: A. Moreau-Lindt, approved, 19.08.2025
+4.3  Quotation 2025-311 of 17.07.2025 (EUR 49'900.00) is no longer valid.
+
+                                                                    1 / 1

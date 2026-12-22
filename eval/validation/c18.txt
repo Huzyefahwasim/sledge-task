@@ -1,0 +1,115 @@
+ESKERDALE PROCESS CONTRACTORS                                              Page 1 of 3
+Transmittal
+
+  Number          0087
+  Sent            11/19/2025, hand carried
+  To              Tarnfield Utility District, engineering counter
+  Regarding       Quarrel Hill Pump Sta., new drives
+  Phone           555-0155
+
+  Enclosed        [ ] shop drawings   [X] change order   [ ] pay application   [ ] letter
+  Copies          3
+  For             [ ] your records    [X] review         [ ] correction
+
+  Here is the draft for the drives with our cost backup. Mark it up however you like and we
+  will run clean copies to sign once we have your comments.
+
+  This is 3A because it came out of the same RFI as change order 3 (RFI 22). Number 3 was the
+  conduit bank, that one is finished and paid at $4,850.00.
+
+  We still owe you record drawings for the wet well hatch. They are coming seperate.
+
+  cc   file 4471, R. Brisco
+
+
+__________________________________________________________________________________________
+
+
+ESKERDALE PROCESS CONTRACTORS                                              Page 2 of 3
+Cost backup                              job: QH Pump Station              11/14/2025
+
+  QUOTES FOR TWO 75 HP DRIVES
+     supplier 1           28,400.00        14 weeks
+     supplier 2           26,950.00        10 weeks       <<< used this one
+     supplier 3           31,200.00         8 weeks
+
+  ITEM                                     QTY   UNIT         PRICE           EXT
+  75 hp variable frequency drives            1   pair     26,950.00     26,950.00
+  Electrician                               40   hr           96.00      3,840.00
+  Conduit, wire, terminations                1   ls        1,265.00      1,265.00
+  Factory startup technician                 2   day       1,150.00      2,300.00
+  Soft starters, not furnished               2   ea       (3,700.00)    (7,400.00)
+
+                                    Direct cost                         26,955.00
+                                    Overhead and profit 15%              4,043.25
+                                    Bond 1.5% of the above                 464.97
+                                    Total                               31,463.22
+
+  NOT IN THE PRICE
+     arc flash study, quoted to us at 6,800.00
+     spare drive for the shelf, 13,475.00
+     programming at the control room
+     cutting or patching concrete
+
+  Freight is in the supplier price. Drive lead time is 10 weeks from release. Hourly rates are
+  the ones on our rate sheet of 1/6/2025.
+
+
+__________________________________________________________________________________________
+
+
+TARNFIELD UTILITY DISTRICT                                                 Page 3 of 3
+CHANGE ORDER                                D R A F T
+
+  CHANGE ORDER NO.            3A
+  DATE OF THIS ORDER          November 17, 2025
+  NAME OF PROJECT             Quarrel Hill Booster Pump Station Improvements
+  OWNER CONTRACT NO.          TUD-2025-09
+  CONTRACTOR                  Eskerdale Process Contractors
+  INITIATED BY                Tarnfield Utility District
+  ENGINEER'S JOB NO.          4471.02
+
+
+  CHANGE IN THE WORK
+
+  Furnish and install two 75 hp variable frequency drives for pumps 1 and 2 in place of the
+  soft starters. The District wants to hold steady pressure at night when demand is low, and
+  soft starters can only run the pumps at full speed.
+
+
+  EFFECT ON PRICE
+
+     Contract price as bid                               2,376,500.00
+     Change orders 1, 2 and 3                               41,800.00
+     Contract price before this order                    2,418,300.00
+     Net change by this order, increase                     31,463.22
+     Contract price with this order                      2,449,736.22
+
+
+  EFFECT ON TIME
+
+     Add 30 calendar days.
+     Substantial completion was January 30, 2026 and will be March 1, 2026.
+
+
+  The contractor takes the price and time above as complete for this change, including any
+  effect on other work. Retainage stays at 5 percent. No other part of the contract changes.
+
+
+  DISTRICT USE
+
+     Budget line 62 400, available                          88,583.22
+     This order                                             31,463.22
+     Left on the line                                       57,120.00
+
+
+  SIGNATURES
+
+     Contractor     ______________________________      date ______________
+
+     Engineer       ______________________________      date ______________
+
+     Owner          ______________________________      date ______________
+
+
+  DRAFT 11/17/2025, not released for signature                              TUD form C14

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Subject:     Vey House Stair Restoration",
+    "value": "Vey House Stair Restoration"
+  },
+  "contract_number": {
+    "quote": "Our agreement no. VM-207",
+    "value": "VM-207"
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "November 21, 2024",
+    "value": "2024-11-21"
+  },
+  "requested_by": {
+    "quote": "I am writing t0 ask for this as a change to the agreement.",
+    "value": "Edith Rusk"
+  },
+  "description": {
+    "quote": "since the insurer will not cover the house until both are sound.",
+    "value": "Add the service stair restoration to the agreement, which covers the main stair only, because the insurer will not cover the house until both stairs are sound."
+  },
+  "amount": {
+    "quote": "Your figure of $36,450.00 for the service stair",
+    "value": 36450.0
+  },
+  "schedule_impact_days": {
+    "quote": "The finish date would rnove out by two weeks.",
+    "value": 14
+  },
+  "approval_status": {
+    "quote": "I cannot say yes yet.",
+    "value": "pending"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "PCO 3, written up 11/12/25",
+    "value": "PCO 3"
+  },
+  "date": {
+    "quote": "PCO 3, written up 11/12/25",
+    "value": "2025-11-12"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "It puts a second handrail on the front ramp because the slope came out steeper than 1 in 20.",
+    "value": "Adds a second handrail on the front ramp because the slope came out steeper than 1 in 20."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "It adds four days and the price is still being worked out.",
+    "value": 4
+  },
+  "approval_status": {
+    "quote": "is still sitting unsigned on the bank's desk",
+    "value": "pending"
+  }
+}

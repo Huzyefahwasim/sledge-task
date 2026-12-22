@@ -1,0 +1,34 @@
+=== change order record ===
+exported_by: kplumley
+exported_at: 2025-09-03 07:14
+
+record_id: 88213
+record_type: Owner Change Order
+co_number: CO-008
+co_title: Gym roof insulation
+project: Marlough Elementary School Gym Addition
+project_number: 19406
+contract_number:
+co_date: 2025-08-12
+response_due: 2025-08-26
+originator: Dorsey Quill
+trade: Roofing
+spec_section: 07 22 00
+drawing_ref: A 141, A 512
+description: Change the flat polyiso over the gym to tapered insulation at 1/4 inch per foot so water runs to the two roof drains. Ponding was seen after the July storms.
+reason_code: 04 design clarification
+cost_impact: TBD
+cost_note: no quote in yet, the 15000.00 below is only a placeholder
+budget_placeholder: 15000.00
+schedule_impact: none
+original_contract_sum: 3118200.00
+approved_changes_to_date: 41662.50
+revised_contract_sum: 3159862.50
+status: Void
+voided_on: 2025-08-29
+void_reason: combined with the roof drain work and reissued as CO-010
+attachments: 2
+    roof_plan_markup.pdf
+    ponding_photos.zip
+last_modified: 2025-08-29 16:20
+=== end of record ===

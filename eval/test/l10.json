@@ -1,0 +1,15 @@
+{
+  "style": "filled web form notification",
+  "expected": {
+    "project_name": "Pinderlake Dental fit-out",
+    "contract_number": null,
+    "change_order_number": null,
+    "date": "2025-10-07",
+    "requested_by": "Mirelle Castavet",
+    "description": "move the x-ray room door 3 ft toward the corridor, where it is now the door hits the patient chair when you open it all the way. includes new frame and patching",
+    "amount": 5860,
+    "schedule_impact_days": 3,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

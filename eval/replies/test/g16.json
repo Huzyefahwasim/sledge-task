@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Project name and location:   Larch Hall Window Replacement, 14 College Loop",
+    "value": "Larch Hall Window Replacement"
+  },
+  "contract_number": {
+    "quote": "Construction contract:       CU-24-0933",
+    "value": "CU-24-0933"
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "Dated: 2025-06-02",
+    "value": "2025-06-02"
+  },
+  "requested_by": {
+    "quote": "Originator:                  Ines Mbeki-Rowe, Residence Life",
+    "value": "Ines Mbeki-Rowe"
+  },
+  "description": {
+    "quote": "Do floors 3 and 4 before floors 1 and 2 so the summer camp can stay on the lower floors until July 18.",
+    "value": "Do floors 3 and 4 before floors 1 and 2 so the summer camp can stay on the lower floors until July 18. The installer will move the hoist one extra time."
+  },
+  "amount": {
+    "quote": "[X] Contract price stays the same",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "[X] Completion date is later by  10  working days",
+    "value": 10
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

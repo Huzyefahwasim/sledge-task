@@ -1,0 +1,55 @@
+CONSTRUCTION CHANGE DIRECTIVE
+for work that has to start before price and time are settled
+
+Directive:            CCD-04
+Directive date:       August 5, 2025
+Project title:        Vennimore Regional Airport, Terminal B Baggage Hall
+Agreement No.:        VAC 2023 061   (signed November 30, 2023)
+Owner:                Vennimore Airport Commission
+Architect:            Halloran Weiss Studio          Architect's project 23106
+Contractor:           Quenby Field Builders, LLC
+Initiated by:         Vennimore Airport Commission
+
+
+TO THE CONTRACTOR
+
+Go ahead now with the following change to the work. Relocate the fire alarm control panel from
+column line D4 to the new electrical closet B117, including conduit, wire and recertification
+of every zone it serves. The fire marshal's visit of July 29 found that the panel would be
+blocked by the oversize baggage belt.
+
+Attached: sketches SKE 41 and SKE 42, photo of D4
+
+
+HOW THE PRICE WILL BE SET
+
+[ ]  Lump sum of $ ______________
+[ ]  Unit prices on the attached sheet
+[ ]  Cost of the work plus a fee of ____ %
+[X]  Not agreed yet. Contractor will send an itemized price within 14 days.
+
+The architect has carried $31,000 in the owner's budget for this item. That figure is for
+planning only. It is not an offer and it does not change the contract sum.
+
+
+CONTRACT TIME
+
+[ ]  Does not change
+[ ]  Goes up by ____ days
+[ ]  Goes down by ____ days
+[X]  To be settled together with the price
+
+For information: the contract sum through Change Order 11 is $18,442,907.00. Substantial
+completion is March 27, 2026.
+
+
+SIGNATURES
+
+Architect      Ines Halloran                               8/5/2025
+Owner          T. Okonedo, Deputy Director                 8/6/2025
+Contractor     ____________________________________        ____________
+
+(By signing, the Contractor accepts this directive and the way price and time will be set.)
+
+
+cc: field office, inspector of record, file 23106 / 7.3

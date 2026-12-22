@@ -1,0 +1,15 @@
+{
+  "style": "single email from contractor",
+  "expected": {
+    "project_name": "Harbinger Lofts Phase 2",
+    "contract_number": "HL2-0447",
+    "change_order_number": "4",
+    "date": "2025-03-11",
+    "requested_by": "Corwin Haddix",
+    "description": "The existing slab at the bottom of stair 2 is an inch and three quarters low at the north end, so the stringers as drawn will not land. We need to re-cut both stringers in the shop and put steel shims and grout under the new base plates.",
+    "amount": 4658.5,
+    "schedule_impact_days": 3,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

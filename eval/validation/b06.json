@@ -1,0 +1,15 @@
+{
+  "style": "forwarded webmail thread with approval",
+  "expected": {
+    "project_name": "Wendle Bay Marina",
+    "contract_number": "WBM-0623",
+    "change_order_number": "12",
+    "date": "2025-08-21",
+    "requested_by": "Sunniva Aldersey",
+    "description": "On Tuesday our diver went down the outside of B dock and found seven fender piles eaten almost through at the mud line. We want to pull those seven and drive new 12 inch greenheart in the same spots, with new galvanized hoops and wear strips.",
+    "amount": 27640,
+    "schedule_impact_days": 10,
+    "approval_status": "approved"
+  },
+  "problem": "The change order asks for 27,640 but the reply approves it at 26,740."
+}

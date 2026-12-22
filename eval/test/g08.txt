@@ -1,0 +1,76 @@
+HOLLIN VALLEY HOSPITAL DISTRICT
+Facilities Planning & Construction  |  700 Infirmary Road  |  (555) 011-2300
+CHANGE TO CONSTRUCTION CONTRACT
+
+Facility project:  Emergency Department Expansion     |  Change no.:        11
+Contract ID:       HVHD-C-2291                        |  Issued:            8/14/2025
+Builder:           Stannard Crowe Builders            |  Contract signed:   5/3/2024
+Designer:          Meridew Health Architects          |  Building permit:   BLD-24-5519
+Request made by:   Jorun Strandquist, Clinical Planning
+
+1. Change in the work
+
+Relocate the medical gas zone valve box at Trauma 2, add two lead lined doors at CT control, delete the
+wall protection in Corridor E118 and add steel under rooftop unit 4. The final equipment drawings came in
+after bid and did not match the contract drawings.
+
+2. Cost of the change
+
+Ref      | Work                                        |          Add |       Deduct
+PR 19    | Zone valve box at Trauma 2                  |    12,460.00 |
+PR 22    | Lead lined doors, 2 each                    |    21,700.00 |
+PR 23    | Wall protection, Corridor E118              |              |     3,350.00
+RFI 144  | Steel under RTU 4                           |    16,500.00 |
+                               Net change, this order  |   $48,310.00
+
+Not in this order: PR 20 (nurse call, turned down 7/29), PR 21 (ceiling tile, still being priced, about $9,000).
+
+3. Contract sum
+
+Contract sum when signed                             $18,640,000.00
+Changes 1 through 10                                    $402,118.00
+Contract sum so far                                  $19,042,118.00
+This order                                               $48,310.00
+Contract sum after this order                        $19,090,428.00
+
+4. Contract time
+
+Contract time increases by 5 calendar days. Substantial completion moves from 2/27/2026 to 3/4/2026. The
+department move in date of 3/30/2026 stays where it is.
+
+Page 1 of 2                                                                      HVHD Change 11
+-----------------------------------------------------------------------------------------------
+Page 2 of 2                                                                      HVHD Change 11
+
+5. Rules while the department is open
+
+  a. Medical gas shutdowns need three working days of written notice to Plant Operations, ext. 4471.
+  b. Dust walls stay up until Infection Control signs the removal form.
+  c. The ambulance entrance on the south side stays clear at all hours.
+  d. Noisy work in Corridor E118 is allowed from 7 pm to 5 am only.
+
+6. What this order settles
+
+The builder accepts the amount and the days above as everything owed for this change. Markup is included
+at the rates in the contract, 10 percent for work by the builder's own crew and 5 percent for work by
+others. Nothing else in the contract is changed.
+
+7. Backup on file
+
+  [X] Builder's cost sheets          [X] Vendor drawings, set C
+  [X] Subcontactor quotes            [ ] Independent estimate
+  [X] Marked up floor plan           [ ] State plan review letter
+
+8. Signatures
+
+This order is not binding on the District until all three parties have signed.
+
+  Stannard Crowe Builders
+  By:  /s/ Emmett Crowe                                   Date:  8/18/2025
+
+  Meridew Health Architects
+  By:  /s/ Anneliese Meridew                              Date:  8/20/2025
+
+  Hollin Valley Hospital District
+  By:  ______________________________                     Date:  ____________
+       Lorna Vasquez-Thiel, Chief Facilities Officer

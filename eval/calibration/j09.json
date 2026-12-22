@@ -1,0 +1,15 @@
+{
+  "style": "city utilities contract change form",
+  "expected": {
+    "project_name": "Harbor Street Lift Station Rehabilitation",
+    "contract_number": "SB-PU-0352",
+    "change_order_number": "7",
+    "date": "2024-10-14",
+    "requested_by": null,
+    "description": "The Contractor shall strip and reline the wet well, replace two seized 6 inch check valves and keep bypass pumping in place until the well returns to service. The existing lining was found loose when the well was drained on September 30.",
+    "amount": 34906.25,
+    "schedule_impact_days": 15,
+    "approval_status": "approved"
+  },
+  "problem": "Adding 15 days to the completion date of December 16, 2024 gives December 31, 2024, but the form states a new completion date of January 10, 2025."
+}

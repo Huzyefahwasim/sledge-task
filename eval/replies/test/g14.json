@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "5. Improvement title Eastside Lift Station No. 3 Replacement",
+    "value": "Eastside Lift Station No. 3 Replacement"
+  },
+  "contract_number": {
+    "quote": "3. City agreement WRU-0312-24",
+    "value": "WRU-0312-24"
+  },
+  "change_order_number": {
+    "quote": "CO-006",
+    "value": "6"
+  },
+  "date": {
+    "quote": "2. Date of this order 05/06/2025",
+    "value": "2025-05-06"
+  },
+  "requested_by": {
+    "quote": "11. Origin of request Cordelia Whitlatch, Floodplain Administrator",
+    "value": "Cordelia Whitlatch"
+  },
+  "description": {
+    "quote": "Add a standby bypass pump connection and move the generator pad 40 feet north, out of the revised flood line.",
+    "value": "Add a standby bypass pump connection and move the generator pad 40 feet north, out of the revised flood line. The county issued the new flood map after the agreement was signed."
+  },
+  "amount": {
+    "quote": "NOT TO EXCEED                                     $69,385.00",
+    "value": 69385.0
+  },
+  "schedule_impact_days": {
+    "quote": "The time for completion is increased by 5 weeks.",
+    "value": 35
+  },
+  "approval_status": {
+    "quote": "6 to 1, APPROVED",
+    "value": "approved"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "checkbox no cost change form",
+  "expected": {
+    "project_name": "Hollin Street Community Center Reroof",
+    "contract_number": null,
+    "change_order_number": "2",
+    "date": "2025-08-05",
+    "requested_by": "Corvane Roofing & Sheet Metal",
+    "description": "The gray 60 mil membrane in the specs is back ordered until the middle of September. Switch to the white 60 mil membrane from the same maker.",
+    "amount": 0,
+    "schedule_impact_days": 21,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

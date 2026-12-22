@@ -1,0 +1,15 @@
+{
+  "style": "estate manager letter to builder",
+  "expected": {
+    "project_name": "Vey House Stair Restoration",
+    "contract_number": "VM-207",
+    "change_order_number": null,
+    "date": "2024-11-21",
+    "requested_by": "Edith Rusk",
+    "description": "Our agreement no. VM-207 with your firm covers the main stair only. The service stair has to be done as well, since the insurer will not cover the house until both are sound.",
+    "amount": 36450,
+    "schedule_impact_days": 14,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Job Title Junebrook Flats Office Park Building 2",
+    "value": "Junebrook Flats Office Park Building 2"
+  },
+  "contract_number": {
+    "quote": "Our Contract # 77-1180",
+    "value": "77-1180"
+  },
+  "change_order_number": {
+    "quote": "CO No. 4R1",
+    "value": "4R1"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "At the request of Ashby Crandall Properties",
+    "value": "Ashby Crandall Properties"
+  },
+  "description": {
+    "quote": "Take the brick veneer off the east and south walls and put up metal panel instead. Panel goes up faster than brick and the scaffold can come down early.",
+    "value": "Take the brick veneer off the east and south walls and put up metal panel instead. Panel goes up faster than brick and the scaffold can come down early."
+  },
+  "amount": {
+    "quote": "Net change -19,661.20",
+    "value": -19661.2
+  },
+  "schedule_impact_days": {
+    "quote": "Calendar days -14",
+    "value": -14
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

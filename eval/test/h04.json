@@ -1,0 +1,15 @@
+{
+  "style": "forwarded thread refusing a change",
+  "expected": {
+    "project_name": "Lanternmakers Hall Restoration",
+    "contract_number": "LH-2209-11",
+    "change_order_number": "PCO 021",
+    "date": "2023-09-14",
+    "requested_by": "Bettina Krail",
+    "description": "When the demo crew pulled the acoustic tile down over the grand stair, the old lath behind it let go, about 420 square feet of it. It all has to come down and get new wire lath and three coat plaster to match the rest of the hall.",
+    "amount": 28750,
+    "schedule_impact_days": 14,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

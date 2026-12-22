@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Projet / Project :                   Aréna Val-Corbeau, réfection de la toiture",
+    "value": "Aréna Val-Corbeau, réfection de la toiture"
+  },
+  "contract_number": {
+    "quote": "No de contrat / Contract no. :       VC-2025-033",
+    "value": "VC-2025-033"
+  },
+  "change_order_number": {
+    "quote": "No de l'avis / Notice no. :          03",
+    "value": "3"
+  },
+  "date": {
+    "quote": "Date d'émission / Issue date :       le 2 octobre 2025 / October 2, 2025",
+    "value": "2025-10-02"
+  },
+  "requested_by": {
+    "quote": "Demandé par / Requested by :         Toitures Vadeboncoeur-Huot inc.",
+    "value": "Toitures Vadeboncoeur-Huot inc."
+  },
+  "description": {
+    "quote": "Replace the wet insulation found under the old membrane between axes 4 and 9, about 210 m2, with new 75 mm polyisocyanurate board.",
+    "value": "Replace the wet insulation found under the old membrane between axes 4 and 9, about 210 m2, with new 75 mm polyisocyanurate board."
+  },
+  "amount": {
+    "quote": "Montant de l'avis / Amount of this notice                18 642,50 $ CAD",
+    "value": 18642.5
+  },
+  "schedule_impact_days": {
+    "quote": "Effet sur le délai / Effect on time :     aucun / none",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "Propriétaire / Owner          ________________________     Date  __________",
+    "value": "pending"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "county cover sheet with history",
+  "expected": {
+    "project_name": "Courthouse Annex HVAC Renewal",
+    "contract_number": "TC-FM-22-220",
+    "change_order_number": "8",
+    "date": "2024-08-29",
+    "requested_by": null,
+    "description": null,
+    "amount": 23675.00,
+    "schedule_impact_days": 8,
+    "approval_status": "approved"
+  },
+  "problem": "The seven prior change orders listed add up to $79,250.00, but the prior total is printed as $84,450.00 and carried into the changed contract amount."
+}

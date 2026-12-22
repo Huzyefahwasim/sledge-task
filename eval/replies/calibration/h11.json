@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "about brick at the Wexhollow Middle School Gym Addition",
+    "value": "Wexhollow Middle School Gym Addition"
+  },
+  "contract_number": {
+    "quote": "Contract WMS-2025-03 was $3,377,900.00 before this change order",
+    "value": "WMS-2025-03"
+  },
+  "change_order_number": {
+    "quote": "Change Order No. 05, dated January 16, 2026, is fully executed.",
+    "value": "5"
+  },
+  "date": {
+    "quote": "Change Order No. 05, dated January 16, 2026, is fully executed.",
+    "value": "2026-01-16"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "the face brick on the east elevation goes from blend B-12 to blend B-14, because the yard has stopped making B-12",
+    "value": "The face brick on the east elevation changes from blend B-12 to blend B-14 because the yard has stopped making B-12 and what is left will not cover the wall. Mortar color and coursing stay as drawn."
+  },
+  "amount": {
+    "quote": "There is no money in it either way.",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "There is no extra time either, the school still gets its building on August 14, 2026.",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "Change Order No. 05, dated January 16, 2026, is fully executed.",
+    "value": "approved"
+  }
+}

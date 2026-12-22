@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Site of Work: | Quarrel Creek Business Park Phase 1",
+    "value": "Quarrel Creek Business Park Phase 1"
+  },
+  "contract_number": {
+    "quote": "Sub-Contract #: | CW-26-014-02",
+    "value": "CW-26-014-02"
+  },
+  "change_order_number": {
+    "quote": "REQUEST FOR CHANGE ORDER | RCO-15",
+    "value": "RCO-15"
+  },
+  "date": {
+    "quote": "RCO Date: | May 11, 2026",
+    "value": "2026-05-11"
+  },
+  "requested_by": {
+    "quote": "Submitted by: | Cutbank Hollow Excavating, Inc.",
+    "value": "Cutbank Hollow Excavating, Inc."
+  },
+  "description": {
+    "quote": "Rock was hit at 6 feet in the storm sewer trench between MH-3 and MH-5.",
+    "value": "Rock was hit at 6 feet in the storm sewer trench between MH-3 and MH-5. Break it out with a hoe ram, haul it off and bed the pipe in imported stone."
+  },
+  "amount": {
+    "quote": "_ | PRICE OF RCO-15 | _ | _ | _ | 31,240.78",
+    "value": 31240.78
+  },
+  "schedule_impact_days": {
+    "quote": "Extra days: not known yet.",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "RCO-15 for the rock at Quarrel Creek is rejected.",
+    "value": "rejected"
+  }
+}

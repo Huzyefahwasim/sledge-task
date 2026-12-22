@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Building project Gannet Reach Ferry Terrninal",
+    "value": "Gannet Reach Ferry Terminal"
+  },
+  "contract_number": {
+    "quote": "Subcontract no. SC-0417",
+    "value": "SC-0417"
+  },
+  "change_order_number": {
+    "quote": "Adjustrnent no. 05",
+    "value": "5"
+  },
+  "date": {
+    "quote": "lssue date (day/month/year) 06/08/2024",
+    "value": "2024-08-06"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Parapet copinq chanqed from qalvanised to painted steel, one qauqe heavier, with a drip edge COPY to the seaward side.",
+    "value": "Parapet copinq chanqed from qalvanised to painted steel, one qauqe heavier, with a drip edge COPY to the seaward side. Galvanised sheets delivered in July were already rustinq at the cuts."
+  },
+  "amount": {
+    "quote": "Measured on the roof as 145.3 metres at 50.00 a metre, drip edqe included.",
+    "value": 7265.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "Siqned        P. Stavely",
+    "value": "pending"
+  }
+}

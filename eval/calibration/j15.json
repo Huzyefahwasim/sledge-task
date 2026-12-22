@@ -1,0 +1,15 @@
+{
+  "style": "bridge time extension order",
+  "expected": {
+    "project_name": "Quarrel Creek Trail Bridge",
+    "contract_number": "QC-118-24",
+    "change_order_number": "11",
+    "date": "2025-02-24",
+    "requested_by": "Corbel & Strand Steel",
+    "description": "Contract time is extended three weeks because the mill moved the rolling date for the main girders. No other mill has the section in stock.",
+    "amount": 0,
+    "schedule_impact_days": 21,
+    "approval_status": null
+  },
+  "problem": null
+}

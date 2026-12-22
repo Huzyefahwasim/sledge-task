@@ -1,0 +1,15 @@
+{
+  "style": "internal memo to job cost",
+  "expected": {
+    "project_name": "Brindlow Row Apartments",
+    "contract_number": "1187-C",
+    "change_order_number": "3A",
+    "date": "2024-12-19",
+    "requested_by": null,
+    "description": "3A is for underpinning the north footing at building C. Once we dug there the neighbor's foundation turned out to be 18 inches higher than the survey shows, so our footing has to go in as five short sections instead of one pour.",
+    "amount": 42785,
+    "schedule_impact_days": 14,
+    "approval_status": null
+  },
+  "problem": null
+}

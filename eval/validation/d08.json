@@ -1,0 +1,15 @@
+{
+  "style": "tile substitution notice, no cost",
+  "expected": {
+    "project_name": "Hollis Point Branch Library",
+    "contract_number": "HPL-24-02",
+    "change_order_number": "6",
+    "date": "2024-11-14",
+    "requested_by": "Brannock Tile and Stone",
+    "description": "Porcelain tile replaces the quarry tile in the vestibule because the quarry tile has been discontinued. Size, color range and setting method stay the same.",
+    "amount": 0,
+    "schedule_impact_days": 0,
+    "approval_status": null
+  },
+  "problem": null
+}

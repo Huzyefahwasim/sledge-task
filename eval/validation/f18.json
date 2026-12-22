@@ -1,0 +1,15 @@
+{
+  "style": "Very short voided change order",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "14",
+    "date": "2024-12-09",
+    "requested_by": "D. Mulrooney",
+    "description": null,
+    "amount": -3275,
+    "schedule_impact_days": -2,
+    "approval_status": "void"
+  },
+  "problem": null
+}

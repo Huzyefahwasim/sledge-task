@@ -1,0 +1,49 @@
+TESSARO COUNTY                                                             FM FORM 27  (08/21)
+Facilities Management Division                                             555-0117
+204 Courthouse Annex, Room 11                                              SCANNED NOV 15 2024
+
+
+                         CONTRACT PRICE AND TIME REVISION
+
+
+AGREEMENT NUMBER        REVISION TYPE        NUMBER      ISSUED            SOLICITATION
+FM-2210-B               CHANGE ORDER         002         11/06/2024        IFB 22-31
+
+NAME OF PROJECT                                          VENDOR NO.        FUND
+Annex Roof and Chiller Replacement                       40771             Capital 412
+
+VENDOR                                                   COUNTY PROJECT MANAGER
+Kessler Brandt Mechanical LLC                            Ramiro Costigan
+PO Box 918                                               ext. 206
+
+INITIATED BY
+Kessler Brandt Mechanical LLC
+
+
+WHAT IS BEING REVISED
+
+    Final completion is moved out because the chiller manufacturer slipped its factory ship
+    date from November 18, 2024 to December 20, 2024. Roofing is finished and is not affected.
+
+
+PRICE         [ ] Increase       [ ] Decrease        [X] No change
+
+    Award amount                           738,900.00
+    Price after change order 001           746,215.00
+    Price after this revision              746,215.00
+
+
+TIME          [X] Add            [ ] Take away       [ ] No change
+
+    Calendar days                          32
+    Completion before                      01/17/2025
+    Completion after                       02/18/2025
+
+
+SIGNED
+
+    Vendor                Gerda Kessler                 11/08/2024
+    Project manager       Ramiro Costigan               11/12/2024
+    Purchasing agent      Nadine Colquitt               11/13/2024
+
+STATUS    EXECUTED 11/13/2024                              Original to Purchasing, Room 3

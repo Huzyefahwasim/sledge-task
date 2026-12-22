@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "for construction of the North Interceptor Sewer, Reach 2",
+    "value": "North Interceptor Sewer, Reach 2"
+  },
+  "contract_number": {
+    "quote": "Contract QC-41-B, signed August 2, 2023",
+    "value": "QC-41-B"
+  },
+  "change_order_number": {
+    "quote": "C.O. # 007",
+    "value": "7"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Use 36 inch HDPE pipe laid by open cut in place of the 140 foot jack and bore crossing at Miller Lane.",
+    "value": "Use 36 inch HDPE pipe laid by open cut in place of the 140 foot jack and bore crossing at Miller Lane. The county has agreed to close the road for one week, so the steel casing is not needed."
+  },
+  "amount": {
+    "quote": "[X]  Decrease of    $__52,180.00___",
+    "value": -52180
+  },
+  "schedule_impact_days": {
+    "quote": "[X]  No change",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "This Change Order takes effect when both parties have signed below.",
+    "value": "pending"
+  }
+}

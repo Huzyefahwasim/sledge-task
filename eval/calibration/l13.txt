@@ -1,0 +1,61 @@
++-----------------------------------------------------------------------+
+|  REVISED CHANGE ORDER   4R1                                           |
+|  takes the place of Change Order 4, see part D                        |
++-----------------------------------------------------------------------+
+
+A.  JOB DATA
+    Facility project:   Merrivane Clinic Imaging Suite Build-Out
+    Under contract:     MHP-24-0611
+    Revision dated:     April 11, 2025
+    Requesting party:   Merrivane Health Partners
+    Contractor:         Penhallick Stone Builders, Inc.
+    Architect:          Soto Wickham Design Group (their job 2318)
+
+B.  WORK COVERED
+    Add lead-lined drywall and two lead-lined doors at the new CT room. The
+    shielding report calls for 1/16 in. lead to 7 ft high on all four walls and
+    the contract drawings show it on one wall only. The lead glass window that
+    was part of Change Order 4 is no longer included.
+
+C.  CEILING PRICE
+    Cost plus 12% fee, NOT TO EXCEED $58,000.00. Billing stops at that figure
+    unless the Owner raises it in writing.
+
+       Contract as signed                             $1,940,000.00
+       Change Orders 1, 2 and 3                           37,415.00
+       This Change Order at its ceiling                   58,000.00
+                                                      -------------
+       Contract at the ceiling                        $2,035,415.00
+
+D.  RECORD OF CHANGE ORDERS
+       No.    Issued          Amount          Standing
+       1      10/21/2024      $ 8,900.00      executed
+       2      12/16/2024      $31,200.00      executed
+       3       2/04/2025      $(2,685.00)     executed
+       4       3/03/2025      $61,250.00      VOID, superseded by 4R1
+       4R1     4/11/2025      see part C      out for signature
+
+E.  SCHEDULE
+    No change. Substantial Completion stays at August 29, 2025.
+
+F.  CONDITIONS
+    1. The Contractor keeps daily time and material records for this work and
+       turns them in every friday.
+    2. Shielding is inspected by the Owner's physicist before the walls are
+       closed. Allow two working days for each visit.
+    3. Retainage of 10% applies.
+    4. All other terms of the contract stay the same.
+
+G.  SIGN-OFF
+    Contractor    Penhallick Stone Builders, Inc.
+                  Paul Penhallick (signed)                  4/14/2025
+
+    Architect     Soto Wickham Design Group
+                  Renata Soto (signed)                      4/15/2025
+
+    Owner         Merrivane Health Partners
+                  ____________________________              ____/____/______
+
+    Not valid until all three have signed.
+
+MHP form 11, rev. 6                                              page 1 of 1

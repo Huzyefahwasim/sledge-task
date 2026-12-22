@@ -1,0 +1,15 @@
+{
+  "style": "phone text message export",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "3",
+    "date": "2025-06-10",
+    "requested_by": "Hattie Lindqvist",
+    "description": "4 more can lights over the island and a dimmer for them. says its too dark w just the pendants.",
+    "amount": 735,
+    "schedule_impact_days": 1,
+    "approval_status": null
+  },
+  "problem": null
+}

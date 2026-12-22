@@ -1,0 +1,15 @@
+{
+  "style": "CSV extract with cost lines",
+  "expected": {
+    "project_name": "Sablewood Middle School, Kitchen Refit",
+    "contract_number": "SC-5127-08",
+    "change_order_number": "PCO 022",
+    "date": "2025-09-03",
+    "requested_by": "Teodora Blask",
+    "description": "Furnish and set a third evaporator coil in walk-in freezer 2. The two coils on the drawings cannot hold minus 10 F with the door heater running.",
+    "amount": 7415.1,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

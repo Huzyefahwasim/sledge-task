@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Project / site:       Vexley Parkade Level P2 Membrane Replacement",
+    "value": "Vexley Parkade Level P2 Membrane Replacement"
+  },
+  "contract_number": {
+    "quote": "Contract:             VPC-311",
+    "value": "VPC-311"
+  },
+  "change_order_number": {
+    "quote": "CO 008",
+    "value": "8"
+  },
+  "date": {
+    "quote": "C.O. date:            April 2, 2026",
+    "value": "2026-04-02"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "Amount of this change                 $  (4,215.75)  credit",
+    "value": -4215.75
+  },
+  "schedule_impact_days": {
+    "quote": "Calendar days added or taken off                    0",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "Commission       ____________________________       _____________",
+    "value": "pending"
+  }
+}

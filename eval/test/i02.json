@@ -1,0 +1,15 @@
+{
+  "style": "electrician email asking for change",
+  "expected": {
+    "project_name": "Tillowbrook Elementary Kitchen Remodel",
+    "contract_number": "24-117-16",
+    "change_order_number": null,
+    "date": "2025-02-27",
+    "requested_by": "Rosalind Trevick",
+    "description": "The kitchen equipment cut sheets that came out last week show both combi ovens at 208 volt 3 phase, 60 amp. We need a change order to add two 60 amp 3 pole breakers in panel K2, about 140 ft of 1 inch EMT with #6 wire, and two disconnects at the cook line.",
+    "amount": 6480,
+    "schedule_impact_days": 4,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

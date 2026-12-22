@@ -1,0 +1,15 @@
+{
+  "style": "school district refused change request",
+  "expected": {
+    "project_name": "Lower Elementary Kitchen and Serving Line Remodel",
+    "contract_number": null,
+    "change_order_number": "COR 22",
+    "date": "2025-03-17",
+    "requested_by": "Tillbrook Interiors LLC",
+    "description": "Swap the two reach in coolers on the drawings for one walk in cooler and pour a new floor slab to suit. The reach in units will not hold a full weekly delivery.",
+    "amount": 31280.00,
+    "schedule_impact_days": 12,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

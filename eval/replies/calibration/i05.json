@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "CO 4 - Brackmoor Fire Station No. 3",
+    "value": "Brackmoor Fire Station No. 3"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "CO 4 - Brackmoor Fire Station No. 3",
+    "value": "4"
+  },
+  "date": {
+    "quote": "6/12/24",
+    "value": "2024-06-12"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Leave out the epoxy coating in the hose storage room, floor stays sealed concrete.",
+    "value": "Leave out the epoxy coating in the hose storage room, floor stays sealed concrete."
+  },
+  "amount": {
+    "quote": "credit of $1,250",
+    "value": -1250
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

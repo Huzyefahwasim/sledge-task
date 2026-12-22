@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Undertaking: Brevanne Cartons Hall C Extension",
+    "value": "Brevanne Cartons Hall C Extension"
+  },
+  "contract_number": {
+    "quote": "Agreement ref.: BC-HC/2024-17",
+    "value": "BC-HC/2024-17"
+  },
+  "change_order_number": {
+    "quote": "NOTICE OF CHANGE 11",
+    "value": "11"
+  },
+  "date": {
+    "quote": "Date of notice: 05.08.2025",
+    "value": "2025-08-05"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Raise the smoke extraction rate in Hall C from 4 to 6 air changes per hour.",
+    "value": "Raise the smoke extraction rate in Hall C from 4 to 6 air changes per hour. The racking is now 9 m high instead of 6 m and the fans in the agreement are too small for it."
+  },
+  "amount": {
+    "quote": "Price adjustment, total 2.1 to 2.4       47'440.00",
+    "value": 47440
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "4.2  Client: A. Moreau-Lindt, approved, 19.08.2025",
+    "value": "approved"
+  }
+}

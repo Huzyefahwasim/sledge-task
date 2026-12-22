@@ -1,0 +1,15 @@
+{
+  "style": "school board agenda packet",
+  "expected": {
+    "project_name": "Dunmarrow High School Gymnasium Roof and Skylight Replacement",
+    "contract_number": "DU-25-0311",
+    "change_order_number": "4",
+    "date": "2025-08-06",
+    "requested_by": "Tolliver Ashgrove Builders, Inc.",
+    "description": "Remove and replace 2,150 square feet of rotted wood fiber roof deck at the north bay of the gymnasium and install 380 linear feet of new treated nailers. The damage was hidden under the old membrane and was found during tear off.",
+    "amount": 34425.71,
+    "schedule_impact_days": 8,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

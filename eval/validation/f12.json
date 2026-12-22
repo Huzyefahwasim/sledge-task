@@ -1,0 +1,15 @@
+{
+  "style": "Semicolon separated change notice",
+  "expected": {
+    "project_name": "Tiefenach Ferry Terminal waiting room fit out",
+    "contract_number": null,
+    "change_order_number": "CN-0031",
+    "date": null,
+    "requested_by": "Harbour Office",
+    "description": "Supply and fit heating mats under the vinyl behind the ticket counters; staff have complained about the cold draught from the ramp door",
+    "amount": 6245,
+    "schedule_impact_days": 7,
+    "approval_status": null
+  },
+  "problem": "The four line items add up to 6'045.00 EUR, but the notice gives the addition to the contract as 6'245.00 EUR."
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Kurrawinda Silo 5 and Conveyor Gallery",
+    "value": "Kurrawinda Silo 5 and Conveyor Gallery"
+  },
+  "contract_number": {
+    "quote": "KGC-HC-0092                     VR-019                       7/11/2025",
+    "value": "KGC-HC-0092"
+  },
+  "change_order_number": {
+    "quote": "KGC-HC-0092                     VR-019                       7/11/2025",
+    "value": "VR-019"
+  },
+  "date": {
+    "quote": "KGC-HC-0092                     VR-019                       7/11/2025",
+    "value": "2025-11-07"
+  },
+  "requested_by": {
+    "quote": "Stobie Laing Constructions Pty Ltd                           0491 570 156",
+    "value": "Stobie Laing Constructions Pty Ltd"
+  },
+  "description": {
+    "quote": "Change the conveyor gallery footings from pads to bored piers at grid lines 3 to 6.",
+    "value": "Change the conveyor gallery footings from pads to bored piers at grid lines 3 to 6. Soft clay was struck at 1.8 m, deeper than the geotechnical report allowed for."
+  },
+  "amount": {
+    "quote": "TOTAL CLAIMED                                         42,295.00",
+    "value": 42295
+  },
+  "schedule_impact_days": {
+    "quote": "10 working days",
+    "value": 10
+  },
+  "approval_status": {
+    "quote": "[ X ] REJECTED",
+    "value": "rejected"
+  }
+}

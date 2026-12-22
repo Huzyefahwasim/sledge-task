@@ -1,0 +1,15 @@
+{
+  "style": "voided door hardware order",
+  "expected": {
+    "project_name": "Fallowmere Court Senior Apartments",
+    "contract_number": "2209-04",
+    "change_order_number": "22",
+    "date": "2023-05-02",
+    "requested_by": "Thornquist Door & Hardware",
+    "description": "Lever sets by the second listed maker may be used in place of the first, who cannot ship before August. Finish and lock function are as specified.",
+    "amount": 0,
+    "schedule_impact_days": 0,
+    "approval_status": "void"
+  },
+  "problem": null
+}

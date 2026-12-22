@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "generator pad, Fallowmere Fire Station No. 3",
+    "value": "Fallowmere Fire Station No. 3"
+  },
+  "contract_number": {
+    "quote": "Please take this email as change order 6 to contract 2024-FM-031.",
+    "value": "2024-FM-031"
+  },
+  "change_order_number": {
+    "quote": "Please take this email as change order 6",
+    "value": "6"
+  },
+  "date": {
+    "quote": "Sent: Wednesday, June 24, 2026 10:22 AM",
+    "value": "2026-06-24"
+  },
+  "requested_by": {
+    "quote": "Chief Darnell Osgrove asked us to move the standby generator",
+    "value": "Chief Darnell Osgrove"
+  },
+  "description": {
+    "quote": "Chief Darnell Osgrove asked us to move the standby generator from the west side to behind the apparatus bay, so the exhaust is not blowing in under the bunk room windows.",
+    "value": "Chief Darnell Osgrove asked us to move the standby generator from the west side to behind the apparatus bay, so the exhaust is not blowing in under the bunk room windows. The new spot needs a 10 by 14 concrete pad, sixty feet of conduit trench and four bollards."
+  },
+  "amount": {
+    "quote": "so the contract goes up by $17,109.40.",
+    "value": 17109.4
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "The trustees went over this last night and it is approved at $17,190.40.",
+    "value": "approved"
+  }
+}

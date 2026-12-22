@@ -1,0 +1,15 @@
+{
+  "style": "lender draw package, fire repair",
+  "expected": {
+    "project_name": "Penrudd Terrace Building 2 Fire Repair",
+    "contract_number": "PT2-0616",
+    "change_order_number": "3A",
+    "date": null,
+    "requested_by": null,
+    "description": "Replace rotted floor joists and sheathing in units 2C and 2D. The rot came from the fire hoses and did not show until the burned flooring was lifted.",
+    "amount": 31885.7,
+    "schedule_impact_days": 14,
+    "approval_status": "approved"
+  },
+  "problem": "The change order adds 14 calendar days, but it moves the finish date from October 2, 2026 to October 23, 2026, which is 21 days."
+}

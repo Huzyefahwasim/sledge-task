@@ -1,0 +1,5 @@
+CHG ORDER "TWO"                                        11-18-25
+contract 5512-C      contractor Tibbaldo Painting (308) 555-0119
+Pump room block walls get 2 coats of filler and 1 coat of epoxy. Spec only had primer and that wont hold up to washdown.
+add $1,150.00 to the contract      (chg order one was $480.00)
+net 30, tax included

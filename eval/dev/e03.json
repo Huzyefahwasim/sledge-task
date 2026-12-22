@@ -1,0 +1,15 @@
+{
+  "style": "subcontract deduct packet with register",
+  "expected": {
+    "project_name": "TESSALY RIDGE MEDICAL OFFICE BUILDING",
+    "contract_number": "2318-04200",
+    "change_order_number": "SCO 07",
+    "date": "2024-04-09",
+    "requested_by": null,
+    "description": "DELETE THE BRICK VENEER AND BLOCK BACKUP AT THE LOADING DOCK SCREEN WALL, GRID F FROM 7 TO 9. A CHAIN LINK ENCLOSURE BY OTHERS TAKES ITS PLACE UNDER BULLETIN 5.",
+    "amount": -12480,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": "The revised subcontract amount of 441,055.00 adds the 12,480.00 deduct to the earlier 428,575.00 when it should have been taken off, which would give 416,095.00."
+}

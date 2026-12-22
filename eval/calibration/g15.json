@@ -1,0 +1,15 @@
+{
+  "style": "sanitary district sentence style form",
+  "expected": {
+    "project_name": "North Interceptor Sewer, Reach 2",
+    "contract_number": "QC-41-B",
+    "change_order_number": "7",
+    "date": null,
+    "requested_by": null,
+    "description": "Use 36 inch HDPE pipe laid by open cut in place of the 140 foot jack and bore crossing at Miller Lane. The county has agreed to close the road for one week, so the steel casing is not needed.",
+    "amount": -52180.00,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

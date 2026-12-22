@@ -1,0 +1,15 @@
+{
+  "style": "three page jobsite fax",
+  "expected": {
+    "project_name": "Ostlery Row Townhomes Bldg C",
+    "contract_number": null,
+    "change_order_number": "11",
+    "date": "2026-05-06",
+    "requested_by": "Halden Proctor",
+    "description": "Swap the 40 gal water heater in unit 12 for a 50 gal and set it in a drain pan. Buyer is putting in a soaking tub and wants more hot water.",
+    "amount": 1145,
+    "schedule_impact_days": 0,
+    "approval_status": null
+  },
+  "problem": null
+}

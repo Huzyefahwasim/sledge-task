@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Stair 2 stringers, Harbinger Lofts Phase 2",
+    "value": "Harbinger Lofts Phase 2"
+  },
+  "contract_number": {
+    "quote": "I have this email logged as change order 4 against our agreement, number HL2-0447.",
+    "value": "HL2-0447"
+  },
+  "change_order_number": {
+    "quote": "I have this email logged as change order 4",
+    "value": "4"
+  },
+  "date": {
+    "quote": "Tue 3/11/2025 4:47 PM",
+    "value": "2025-03-11"
+  },
+  "requested_by": {
+    "quote": "I am asking you for a change order to cover it.",
+    "value": "Corwin Haddix"
+  },
+  "description": {
+    "quote": "The existing slab at the bottom of stair 2 is an inch and three quarters low at the north end, so the stringers as drawn will not land.",
+    "value": "Re-cut both stair 2 stringers in the shop and put steel shims and grout under the new base plates. The existing slab at the bottom of stair 2 is an inch and three quarters low at the north end, so the stringers as drawn will not land."
+  },
+  "amount": {
+    "quote": "With our ten percent on top that comes to an add of $4,658.50.",
+    "value": 4658.5
+  },
+  "schedule_impact_days": {
+    "quote": "On time, figure three more working days.",
+    "value": 3
+  },
+  "approval_status": {
+    "quote": "Nothing gets cut until I have your OK in writing",
+    "value": "pending"
+  }
+}

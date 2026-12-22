@@ -1,0 +1,15 @@
+{
+  "style": "short university housing change form",
+  "expected": {
+    "project_name": "Larch Hall Window Replacement",
+    "contract_number": "CU-24-0933",
+    "change_order_number": null,
+    "date": "2025-06-02",
+    "requested_by": "Ines Mbeki-Rowe",
+    "description": "Do floors 3 and 4 before floors 1 and 2 so the summer camp can stay on the lower floors until July 18. The installer will move the hoist one extra time.",
+    "amount": 0,
+    "schedule_impact_days": 10,
+    "approval_status": null
+  },
+  "problem": null
+}

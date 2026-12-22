@@ -1,0 +1,15 @@
+{
+  "style": "five line field note",
+  "expected": {
+    "project_name": "Maple Fen clubhouse",
+    "contract_number": null,
+    "change_order_number": "4",
+    "date": "2025-06-03",
+    "requested_by": "Marty",
+    "description": "broke out and repoured about 60 sf of kitchen slab to get the old grease trap out. trap wasnt on the drawings.",
+    "amount": null,
+    "schedule_impact_days": 2,
+    "approval_status": null
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "numbered memo to field staff",
+  "expected": {
+    "project_name": "Tamber Hill Community Center",
+    "contract_number": "TH-CC-2025-02",
+    "change_order_number": null,
+    "date": "2025-08-27",
+    "requested_by": "Lorne Bexley",
+    "description": "Lorne Bexley, the architect, has asked for the drywall ceiling in the multipurpose room to come out and for the same 2x4 lay in ceiling we have in the classrooms to go in instead. He wants to get above it later to run cable for the sound system.",
+    "amount": 0,
+    "schedule_impact_days": -3,
+    "approval_status": null
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "construction progress meeting minutes",
+  "expected": {
+    "project_name": "Marlosk Street Market Hall",
+    "contract_number": "MH-24-003",
+    "change_order_number": "11",
+    "date": "2025-02-18",
+    "requested_by": "Tessaro Provisions",
+    "description": "Tessaro Provisions, the tenant in stall 6, asked for its kitchen exhaust to go up through the roof instead of out the alley wall. That means about 35 feet of new duct, a roof curb, and bricking the alley opening back in.",
+    "amount": 16425,
+    "schedule_impact_days": 4,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

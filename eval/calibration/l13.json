@@ -1,0 +1,15 @@
+{
+  "style": "superseding change order in lettered parts",
+  "expected": {
+    "project_name": "Merrivane Clinic Imaging Suite Build-Out",
+    "contract_number": "MHP-24-0611",
+    "change_order_number": "4R1",
+    "date": "2025-04-11",
+    "requested_by": "Merrivane Health Partners",
+    "description": "Add lead-lined drywall and two lead-lined doors at the new CT room. The shielding report calls for 1/16 in. lead to 7 ft high on all four walls and the contract drawings show it on one wall only.",
+    "amount": 58000,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

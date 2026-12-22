@@ -1,0 +1,23 @@
+JOB COST SYSTEM                  CHANGE 0RDER ENTRY                        PAGE   1
+===============================================================================
+JOB NAME     JUNIPER BLUFF VETERlNARY CLINIC                     JOB NO     0317
+CNTRCT NBR     CNTRCT DATE     COMPL DATE     PM
+A-5520         O2/12/24        12/20/24       MRT
+CHG ORD      10
+CHG DATE
+REQ BY
+REASON       UNSPENT BALANCE 0F THE SlGN ALLOWANCE RETURNED T0 THE OWNER
+COST CODE    10-1400  S1GNS
+  .
+SIGN ALLOWANCE IN C0NTRACT                          9,500.00
+PAID TO SIGN SHOP  INV0ICE 2281                     6,224.60
+NET CHG THIS ENTRY                                  3,275.40 CR
+DAYS + OR -                                         0
+
+CNTRCT AMT 0RIGINAL                               724,500.00
+CHG ORDS 1 TO 9                                    18,416.15
+CNTRCT AMT BEFORE THIS ENTRY                      742,916.15
+CNTRCT AMT AFTER THIS ENTRY                       739,640.75
+      '
+===============================================================================
+END 0F ENTRY

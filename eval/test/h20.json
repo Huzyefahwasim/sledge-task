@@ -1,0 +1,15 @@
+{
+  "style": "email request with undecided reply",
+  "expected": {
+    "project_name": "Ferrous Yard Taproom",
+    "contract_number": "FY-2025-7",
+    "change_order_number": null,
+    "date": "2026-02-05",
+    "requested_by": "Patrice Embrow",
+    "description": "Change the floor behind the bar from poured terrazzo to the red quarry tile left over from the toilets. The terrazzo people need the whole room empty and heated while it cures and the bar fitters would have nowhere to go.",
+    "amount": 0,
+    "schedule_impact_days": -4,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

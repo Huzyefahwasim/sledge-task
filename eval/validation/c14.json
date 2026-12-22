@@ -1,0 +1,15 @@
+{
+  "style": "project software printout, declined deduct",
+  "expected": {
+    "project_name": "Ondine Street Lofts",
+    "contract_number": "OSL-24-118",
+    "change_order_number": "PCO 014",
+    "date": "2025-06-05",
+    "requested_by": "Ambrose Keel Plumbing",
+    "description": "Run PEX with manifolds for the hot and cold branch piping on levels 2 thru 4 instead of type L copper. Copper has gone up twice since the bid and the plumbing code here allows PEX.",
+    "amount": -11262.50,
+    "schedule_impact_days": null,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

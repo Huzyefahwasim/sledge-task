@@ -1,0 +1,32 @@
+WORK ORDER REVISION NO. 2                                    W.O. 44817
+Orrin Vale College Physical Plant                 desk (423) 555-0142
+----------------------------------------------------------------------
+WORK ORDER FOR   Dalloway Hall Re-Roof, North Wing       BLDG  014
+VENDOR  Vaskelis Sheet Metal & Roofing                   VENDOR NO  20418
+REV DATE  6-17-2025                                      PO  7731-B
+ASKED FOR BY  Dot Ramsdell                               FUND  0412-88
+----------------------------------------------------------------------
+THIS REVISION   [ ] adds to   [X] takes away from   [ ] leaves alone   the price
+
+REVISED SCOPE
+Leave the old copper gutters on the north wing and delete the new aluminum
+gutters. Gutters were hosed out and checked 6-10 and they are sound.
+Downspouts stay in the job.
+
+PRICE
+  first issued                       26,450.00
+  rev 1, roof hatch                   1,275.00
+  rev 2, this one                    (3,180.00)
+                                    ----------
+  work order now                    $24,545.00
+
+COMPLETION
+  Vendor gives back 4 working days. Finish was Thu 7-24-2025, now Fri
+  7-18-2025.
+
+OK'D BY
+  Plant    H. Lindgren  /s/    6-18-2025
+  Vendor   N. Vaskelis  /s/    6-18-2025
+
+Invoices go to Plant Accounts, put the W.O. and the revision number on them.
+No change to warranty.                                   form PP-7 (3/19)

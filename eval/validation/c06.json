@@ -1,0 +1,15 @@
+{
+  "style": "time and material recap",
+  "expected": {
+    "project_name": null,
+    "contract_number": "3381-UT-02",
+    "change_order_number": "11",
+    "date": "2025-09-09",
+    "requested_by": "Tobias Wren",
+    "description": "Dig up and cap an old 6 inch water line that was under the new footing at grid C4. Line was still live and was not on the survey, footing could not be poured until it was out of the way.",
+    "amount": 8081.30,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": "The ticket cost of 7,858.30 plus the 943.00 markup comes to 8,801.30, but the change order total is written as 8,081.30."
+}

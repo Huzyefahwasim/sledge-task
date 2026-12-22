@@ -1,0 +1,15 @@
+{
+  "style": "UK variation order, omit and add",
+  "expected": {
+    "project_name": "Ellerwhin Village Hall Refurbishment",
+    "contract_number": "EHT/22/0093",
+    "change_order_number": "11",
+    "date": "2025-04-09",
+    "requested_by": "Ellerwhin Hall Trust",
+    "description": "Omit the painted softwood skirting and dado rail in the main hall and fit oiled oak skirting and dado with a chair guard strip instead. The softwood has already split along the radiator wall and the Trust wants something that will stand up to stacked chairs.",
+    "amount": 5440,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "school district fill in blank form",
+  "expected": {
+    "project_name": "Coppergate Middle School Gym Floor and Bleachers",
+    "contract_number": null,
+    "change_order_number": "2",
+    "date": "2025-01-22",
+    "requested_by": "Principal Adaeze Brandvold",
+    "description": "Furnish and install motorized bleachers in place of the manual pull out units on the east wall, including one 208V circuit and a key switch. The manual units take two custodians to open and the school wants one person to be able to do it.",
+    "amount": 57788.50,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": "The contract sum with this change order is printed as $666,358.50, but $608,750.00 plus this change of $57,788.50 comes to $666,538.50."
+}

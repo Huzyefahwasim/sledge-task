@@ -1,0 +1,15 @@
+{
+  "style": "refused elevator change packet",
+  "expected": {
+    "project_name": "Ellory Court Senior Residences Elevator Modernization",
+    "contract_number": "ECR-3307",
+    "change_order_number": "9",
+    "date": "2026-01-21",
+    "requested_by": "Brannoch Lift Company",
+    "description": "Line both cabs with brushed stainless steel wall panels in place of the plastic laminate panels. Walkers and carts chip laminate at the corners and it cannot be patched.",
+    "amount": 26480,
+    "schedule_impact_days": 0,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

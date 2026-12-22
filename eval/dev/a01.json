@@ -1,0 +1,15 @@
+{
+  "style": "city public works change order form",
+  "expected": {
+    "project_name": "Tannery Road Resurfacing, Ph 2",
+    "contract_number": "PW-23-0419",
+    "change_order_number": "3",
+    "date": "2024-04-17",
+    "requested_by": "Renee Castellaw",
+    "description": "Remove and replace 640 square yards of failed base course between Sta 14+20 and Sta 17+85, which was found soft after milling. Includes 6 inches of aggregate base, tack coat and added flagging.",
+    "amount": 18775.00,
+    "schedule_impact_days": 6,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Facility project: Merrivane Clinic Imaging Suite Build-Out",
+    "value": "Merrivane Clinic Imaging Suite Build-Out"
+  },
+  "contract_number": {
+    "quote": "Under contract: MHP-24-0611",
+    "value": "MHP-24-0611"
+  },
+  "change_order_number": {
+    "quote": "REVISED CHANGE ORDER 4R1",
+    "value": "4R1"
+  },
+  "date": {
+    "quote": "Revision dated: April 11, 2025",
+    "value": "2025-04-11"
+  },
+  "requested_by": {
+    "quote": "Requesting party: Merrivane Health Partners",
+    "value": "Merrivane Health Partners"
+  },
+  "description": {
+    "quote": "Add lead-lined drywall and two lead-lined doors at the new CT room. The shielding report calls for 1/16 in. lead to 7 ft high on all four walls and the contract drawings show it on one wall only.",
+    "value": "Add lead-lined drywall and two lead-lined doors at the new CT room. The shielding report calls for 1/16 in. lead to 7 ft high on all four walls, but the contract drawings show it on one wall only."
+  },
+  "amount": {
+    "quote": "NOT TO EXCEED $58,000.00",
+    "value": 58000.0
+  },
+  "schedule_impact_days": {
+    "quote": "No change. Substantial Completion stays at August 29, 2025.",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "Not valid until all three have signed.",
+    "value": "pending"
+  }
+}

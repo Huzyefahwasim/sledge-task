@@ -1,0 +1,108 @@
+TALLIS POINT MEDICAL CAMPUS
+Facilities and Plant Operations
+2200 Breakwater Drive, Service Level                              help desk 555.0110
+
+
+WORK ORDER REVISION
+
+
+Work order change no.: 03                      Service agreement no.: TP-SA-0077
+Original work order: 5518, issued 8/4/2025     Vendor: Keswin Interiors LLC (id 30918)
+Revision date:                                 Cost center: 7710 4482
+Name of work: Level 1 Corridor Ceilings and Lighting
+Revision asked for by: Noreen Vandermast
+Infection control permit: ICP 25 063, class III, posted at corridor 1A
+
+
+1.  WHAT CHANGES
+
+Take corridors 1E and 1F out of the work and add four access panels in corridor 1C. Both
+corridors will be torn out for the imaging project next spring, and the valve crew needs a
+way to reach the shutoffs above 1C.
+
+
+2.  TASK LIST AFTER THIS REVISION
+
+Task   Work                                       Status
+10     Corridor 1A, grid and tile                 no change, 100% complete
+20     Corridor 1B, grid and tile                 no change, 100% complete
+30     Corridor 1C, grid and tile                 no change, 40% complete
+40     Corridor 1D, grid and tile                 no change, not started
+50     Corridor 1E, grid and tile                 DELETED
+60     Corridor 1F, grid and tile                 DELETED
+70     LED fixtures, all corridors                14 fixtures DELETED, 33 stay
+80     Access panels, corridor 1C                 NEW
+
+
+3.  COST
+
+Task    Qty   Unit      Rate         Deduct            Add
+50      640   sf        9.25       5,920.00
+60      512   sf        9.25       4,736.00
+70       14   ea      212.00       2,968.00
+80        4   ea      285.00                      1,140.00
+80       36   hr       14.00                        504.00    (night shift difference)
+                                  _________      _________
+                                  13,624.00       1,644.00
+
+NET DEDUCT THIS REVISION   $11,980.00
+(Eleven Thousand Eight Hundred Ninety Dollars and no cents)
+
+
+TPMC form FO 118 (rev 2/22)                                              Page 1 of 3
+
+
+4.  WORK ORDER VALUE
+
+Original work order 5518                                 $82,900.00
+Change no. 01, patch ceiling at nurse station             $3,115.00
+Change no. 02, after hours dust walls                     $2,625.00
+Value before this revision                               $88,640.00
+This revision                                           ($11,980.00)
+Value after this revision                                $76,660.00
+
+Capital budget line for the Level 1 corridors is $95,000.00. Do not invoice against it directly.
+
+
+5.  TIME
+
+The work will take 9 fewer calendar days. The finish date moves up from November 21, 2025 to
+November 12, 2025.
+
+
+6.  CONDITIONS THAT STILL APPLY
+
+6.1   Work in patient areas is limited to 7:00 pm to 5:00 am. Noisy work stops at midnight on
+      the maternity side.
+6.2   Dust walls and negative air stay up until Infection Prevention releases the area in
+      writing.
+6.3   The vendor keeps in force the insurance named in the service agreement, with limits of
+      not less than $2,000,000 per occurence.
+6.4   Every invoice must show the work order number and the change number. Invoices without
+      both are sent back unpaid.
+6.5   Payment is net 45 days. A 5% holdback applies until the closeout package is in.
+6.6   Unused material bought for tasks 50, 60 and 70 goes back to the supplier. The campus
+      will not pay restocking charges above 15%.
+6.7   Badges and keys are returned to Security at the end of each shift.
+6.8   No photographs of patients, visitors or records.
+6.9   The ceiling space above corridor 1C has medical gas lines in it. Vendor calls the gas
+      shop at 555.0119 before cutting any opening.
+6.10  Nothing in this revision changes the unit rates in the service agreement.
+
+
+TPMC form FO 118 (rev 2/22)                                              Page 2 of 3
+
+
+7.  SIGN OFF
+
+Vendor                  signed  Marcus Keswin              10/22/25
+Facilities manager      signed  Odette Farnham             10/23/25
+Finance                 signed  L. Prudhoe                 10/24/25
+
+
+8.  COPIES
+
+Vendor, gas shop, Infection Prevention, Security, imaging project file, accounts payable
+
+
+TPMC form FO 118 (rev 2/22)                                              Page 3 of 3

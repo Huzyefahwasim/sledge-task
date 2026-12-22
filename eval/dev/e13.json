@@ -1,0 +1,15 @@
+{
+  "style": "regional district staff report packet",
+  "expected": {
+    "project_name": "Corduroy Road Bridge Replacement",
+    "contract_number": "TL-2023-41",
+    "change_order_number": "11",
+    "date": "2025-03-05",
+    "requested_by": "Renaud Medway",
+    "description": "The temporary creek crossing washed out in the melt of 19/02/2025. Put in a larger access culvert, armour both banks with more rip rap, and keep the single lane detour staffed while it is done.",
+    "amount": 56430,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": "The three priced items on the change order add up to $54,630.00, which is also the quote before GST, but the change order total is shown as $56,430.00."
+}

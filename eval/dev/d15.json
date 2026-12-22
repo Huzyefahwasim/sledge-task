@@ -1,0 +1,15 @@
+{
+  "style": "job cost ledger printout",
+  "expected": {
+    "project_name": "JUNIPER BLUFF VETERINARY CLINIC",
+    "contract_number": "A-5520",
+    "change_order_number": "10",
+    "date": null,
+    "requested_by": null,
+    "description": "UNSPENT BALANCE OF THE SIGN ALLOWANCE RETURNED TO THE OWNER",
+    "amount": -3275.40,
+    "schedule_impact_days": 0,
+    "approval_status": null
+  },
+  "problem": null
+}

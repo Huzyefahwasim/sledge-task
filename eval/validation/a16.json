@@ -1,0 +1,15 @@
+{
+  "style": "city change order routing form",
+  "expected": {
+    "project_name": "Harbour Lane Retaining Wall",
+    "contract_number": "T-2023-57",
+    "change_order_number": "12",
+    "date": "2024-03-05",
+    "requested_by": null,
+    "description": null,
+    "amount": 27640.00,
+    "schedule_impact_days": 15,
+    "approval_status": "pending"
+  },
+  "problem": "The order adds 15 days to 240 contract days, which makes 255, but the form shows 265 contract days now."
+}

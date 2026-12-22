@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Under Contract EHT-2231, Eelwick Ferry Landing Berth 2 Fender Renewal",
+    "value": "Eelwick Ferry Landing Berth 2 Fender Renewal"
+  },
+  "contract_number": {
+    "quote": "Under Contract EHT-2231",
+    "value": "EHT-2231"
+  },
+  "change_order_number": {
+    "quote": "FCO 018",
+    "value": "FCO 018"
+  },
+  "date": {
+    "quote": "Given on 09/02/2026",
+    "value": "2026-02-09"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Use steel pipe piles with rubber sleeves in place of the twelve timber fender piles at Berth 2.",
+    "value": "Use steel pipe piles with rubber sleeves in place of the twelve timber fender piles at Berth 2. The mill that priced the timber no longer cuts the length shown on the drawing."
+  },
+  "amount": {
+    "quote": "Net cost 46,500.00",
+    "value": 46500.0
+  },
+  "schedule_impact_days": {
+    "quote": "15 working days longer, all of it waiting for steel",
+    "value": 15
+  },
+  "approval_status": {
+    "quote": "* * REFUSED 24/02/2026 I.F. * *",
+    "value": "rejected"
+  }
+}

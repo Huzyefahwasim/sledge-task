@@ -1,0 +1,15 @@
+{
+  "style": "contractor letter asking for change",
+  "expected": {
+    "project_name": "Thistledown Elementary Boiler Replacement",
+    "contract_number": "TSD-0442",
+    "change_order_number": null,
+    "date": "2025-01-27",
+    "requested_by": "Ignatius Feld",
+    "description": "The breeching on boiler No. 2 is rusted through and has to be replaced from the outlet flange to the chimney. It was hidden behind the old boiler and nobody could see it until the old unit came out.",
+    "amount": 11960.00,
+    "schedule_impact_days": 14,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

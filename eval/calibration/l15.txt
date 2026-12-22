@@ -1,0 +1,48 @@
+ORDEN DE CAMBIO
+CHANGE ORDER
+
+Hermanos Zubirán Construcción, LLC                    tel. (956) 555-0139
+
+OBRA                             Mercado Tres Garzas Food Hall
+  Job name
+CONTRATO NÚM.
+  Contract number
+ORDEN NÚM.                       CINCO / FIVE
+  Order number
+FECHA
+  Date
+SOLICITADO POR                   Rigoberto Valdovinos
+  Requester
+DUEÑO                            Tres Garzas Market LLC
+  Owner
+
+DESCRIPCIÓN DEL CAMBIO
+  Description of change
+
+  Use gray porcelain tile in the dining area in place of the red clay tile.
+  The clay tile is out of stock at the supplier until spring.
+
+IMPORTE                          $0.00   sin costo / no cost
+  Price
+TIEMPO                           + 1 semana / 1 week
+  Time
+
+ÓRDENES ANTERIORES
+  Earlier orders
+     1          $2,150.00
+     2           ($400.00)
+     3          $1,875.00
+     4            $960.00
+     total      $4,585.00
+
+El trabajo no empieza hasta que las dos partes firmen.
+Work does not start until both parties have signed.
+
+FIRMAS
+  Signatures
+
+X ______________________   dueño / owner              fecha / date ________
+
+X ______________________   contratista / contractor   fecha / date ________
+
+Original: oficina / office        Copia: obra / site

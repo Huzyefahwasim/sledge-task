@@ -1,0 +1,7 @@
+Subcontract change register,,,,,,,,,,,,
+Export 11.02.2025 08:02,user obrandauer,,,,,,,,,,,
+,,,,,,,,,,,,
+Job,Subcontract no.,Chg ord no.,Dated,Offer dated,Requester,Scope,Net change EUR,% of subcontract,Change in weeks,Original subcontract EUR,Earlier changes EUR,Subcontract incl. this change EUR
+"Seehang Clinic, Wing C",SC 118 04,CO 06,04.02.2025,28.01.2025,Ottilie Brandauer,,-24'860.00,-2.1%,-2,1'183'800.00,12'300.00,1'171'240.00
+,,,,,,,,,,,,
+Rows: 1,,,,,,,,,,,,

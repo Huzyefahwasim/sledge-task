@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Name of project _____Coppergate Middle School Gym Floor and Bleachers_____",
+    "value": "Coppergate Middle School Gym Floor and Bleachers"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER NUMBER  _____TWO_____",
+    "value": "2"
+  },
+  "date": {
+    "quote": "Date issued _____Jan. 22, 2025_____",
+    "value": "2025-01-22"
+  },
+  "requested_by": {
+    "quote": "Who asked for this change _____Principal Adaeze Brandvold_____",
+    "value": "Principal Adaeze Brandvold"
+  },
+  "description": {
+    "quote": "Furnish and install motorized bleachers in place of the manual pull out units on the east wall,",
+    "value": "Furnish and install motorized bleachers in place of the manual pull out units on the east wall, including one 208V circuit and a key switch. The manual units take two custodians to open and the school wants one person to be able to do it."
+  },
+  "amount": {
+    "quote": "TOTAL ADD / (DEDUCT) ..................... $ __57,788.50__",
+    "value": 57788.5
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "District     ____________________________________    Date ___________",
+    "value": "pending"
+  }
+}

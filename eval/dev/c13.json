@@ -1,0 +1,15 @@
+{
+  "style": "letter asking for extra, refused",
+  "expected": {
+    "project_name": "Cloverleigh Arts Center",
+    "contract_number": "0925-C",
+    "change_order_number": "19B",
+    "date": "2025-05-19",
+    "requested_by": "Wilhelmina Drace",
+    "description": "We are asking for a change to take the first floor gallery walls from a level 4 to a level 5 finish. The new wall washer lights show every joint, your superintendent looked at it with us on May 14 and saw the same thing we did.",
+    "amount": 6882.40,
+    "schedule_impact_days": 0,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

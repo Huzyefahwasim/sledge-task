@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Project narne          Quarrel Creek Trail Bridge",
+    "value": "Quarrel Creek Trail Bridge"
+  },
+  "contract_number": {
+    "quote": "Under contract         QC-118-24",
+    "value": "QC-118-24"
+  },
+  "change_order_number": {
+    "quote": "TIME ORDER      no. 11",
+    "value": "11"
+  },
+  "date": {
+    "quote": "issued on 02-24-2025",
+    "value": "2025-02-24"
+  },
+  "requested_by": {
+    "quote": "At the request of      Corbel & Strand Steel",
+    "value": "Corbel & Strand Steel"
+  },
+  "description": {
+    "quote": "Contract time is extended three weeks because the mill moved the rolling date for the main",
+    "value": "Contract time is extended three weeks because the mill moved the rolling date for the main girders. No other mill has the section in stock."
+  },
+  "amount": {
+    "quote": "There is no change in price.",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "Contract time is extended three weeks",
+    "value": 21
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

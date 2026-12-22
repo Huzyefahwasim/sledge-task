@@ -1,0 +1,15 @@
+{
+  "style": "contractor letter asking for change",
+  "expected": {
+    "project_name": "Varga Cold Storage Dock Expansion",
+    "contract_number": "24-1180",
+    "change_order_number": null,
+    "date": "2025-02-07",
+    "requested_by": "Lucinda Moray",
+    "description": "While digging for the new dock drain on Tuesday we hit an old brick cistern that is not on any drawing we were given. It has to be pumped out, broken down and filled with stone before the drain can be set.",
+    "amount": 11275,
+    "schedule_impact_days": 6,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

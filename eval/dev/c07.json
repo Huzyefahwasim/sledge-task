@@ -1,0 +1,15 @@
+{
+  "style": "accounting system change listing",
+  "expected": {
+    "project_name": "TALLOWICK MEDICAL OFFICES",
+    "contract_number": "25-031-0922",
+    "change_order_number": "4",
+    "date": "2025-10-29",
+    "requested_by": null,
+    "description": null,
+    "amount": -3298.25,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "electrical price sheet for change",
+  "expected": {
+    "project_name": "Fernwick Court Senior Living, Phase 2",
+    "contract_number": null,
+    "change_order_number": "11",
+    "date": "2025-05-14",
+    "requested_by": null,
+    "description": "Add 14 dedicated 20 amp circuits for the refrigerators in the level 3 resident rooms. The panel schedule on E-501 had them sharing the general receptacle circuits and the inspector would not pass it.",
+    "amount": 9544.57,
+    "schedule_impact_days": 0,
+    "approval_status": null
+  },
+  "problem": null
+}

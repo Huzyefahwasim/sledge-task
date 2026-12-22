@@ -1,0 +1,15 @@
+{
+  "style": "contract modification in legal prose",
+  "expected": {
+    "project_name": "Varnholt Conservatory Restoration",
+    "contract_number": "VT-2024-118",
+    "change_order_number": "4",
+    "date": "2025-05-22",
+    "requested_by": "Lomax & Drewe Builders, Inc.",
+    "description": "The Builder will take out the rotted cypress rafters in bays six through eleven of the east gable and put in laminated white oak rafters, because the old rafters can not carry the weight of the new glazing.",
+    "amount": 41218.6,
+    "schedule_impact_days": 12,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

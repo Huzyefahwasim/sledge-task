@@ -1,0 +1,15 @@
+{
+  "style": "numbered notice of change in euros",
+  "expected": {
+    "project_name": "Brevanne Cartons Hall C Extension",
+    "contract_number": "BC-HC/2024-17",
+    "change_order_number": "11",
+    "date": "2025-08-05",
+    "requested_by": null,
+    "description": "Raise the smoke extraction rate in Hall C from 4 to 6 air changes per hour. The racking is now 9 m high instead of 6 m and the fans in the agreement are too small for it.",
+    "amount": 47440,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": "The four price lines add up to EUR 44,740.00, but the notice gives their total as EUR 47,440.00."
+}

@@ -1,0 +1,15 @@
+{
+  "style": "subcontractor change order request form",
+  "expected": {
+    "project_name": "Vellamere Medical Office Building",
+    "contract_number": "HT-2519-15",
+    "change_order_number": "COR-011",
+    "date": "2026-04-16",
+    "requested_by": "Vantlow Mechanical Inc.",
+    "description": "Furnish and install hot water reheat piping to six VAV boxes added on the second floor by Bulletin 4. Existing 2 inch mains have to be re-routed around the new duct shaft at grid C/7.",
+    "amount": 21589.11,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

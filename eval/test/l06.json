@@ -1,0 +1,15 @@
+{
+  "style": "bilingual French and English change notice",
+  "expected": {
+    "project_name": "Aréna Val-Corbeau, réfection de la toiture",
+    "contract_number": "VC-2025-033",
+    "change_order_number": "3",
+    "date": "2025-10-02",
+    "requested_by": "Toitures Vadeboncoeur-Huot inc.",
+    "description": "Replace the wet insulation found under the old membrane between axes 4 and 9, about 210 m2, with new 75 mm polyisocyanurate board.",
+    "amount": 18642.5,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

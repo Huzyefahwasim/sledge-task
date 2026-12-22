@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Main Canal Lining, Mile 4 to Mile 6",
+    "value": "Main Canal Lining, Mile 4 to Mile 6"
+  },
+  "contract_number": {
+    "quote": "SH-118-C",
+    "value": "SH-118-C"
+  },
+  "change_order_number": {
+    "quote": "4R1",
+    "value": "4R1"
+  },
+  "date": {
+    "quote": "April 16, 2024",
+    "value": "2024-04-16"
+  },
+  "requested_by": {
+    "quote": "Bram Eskildsen, Canal Superintendent",
+    "value": "Bram Eskildsen"
+  },
+  "description": {
+    "quote": "CANCELLED 5/2/2024 BY THE DISTRICT. Do not bill or pay against this order.",
+    "value": "The change deducts $12,640.00 from the contract amount and 7 days from the completion date. The district cancelled the order on 5/2/2024."
+  },
+  "amount": {
+    "quote": "DEDUCT $12,640.00",
+    "value": -12640.0
+  },
+  "schedule_impact_days": {
+    "quote": "DEDUCT 7 days",
+    "value": -7
+  },
+  "approval_status": {
+    "quote": "CANCELLED 5/2/2024 BY THE DISTRICT.",
+    "value": "void"
+  }
+}

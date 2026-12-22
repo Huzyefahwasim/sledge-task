@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Quillby Townhomes",
+    "value": "Quillby Townhomes"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "change order #13",
+    "value": "13"
+  },
+  "date": {
+    "quote": "change order #13          3/9/26",
+    "value": "2026-03-09"
+  },
+  "requested_by": {
+    "quote": "asked for by: Ferncastle Millwork",
+    "value": "Ferncastle Millwork"
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "DEDUCT $3,475.00",
+    "value": -3475
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

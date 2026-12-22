@@ -1,0 +1,15 @@
+{
+  "style": "hotel change request with tile quotes",
+  "expected": {
+    "project_name": "Pelican Skerry Hotel Block C Guest Rooms",
+    "contract_number": null,
+    "change_order_number": "COR 08",
+    "date": "2024-11-07",
+    "requested_by": "Moorland Quay Interiors",
+    "description": "Replace the bathroom floor tile specified for the 48 rooms in Block C. The quarry has closed and the tile can no longer be bought.",
+    "amount": null,
+    "schedule_impact_days": 28,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

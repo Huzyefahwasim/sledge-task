@@ -1,0 +1,15 @@
+{
+  "style": "numbered project meeting minutes",
+  "expected": {
+    "project_name": "Orrinfield Medical Pavilion",
+    "contract_number": "5518-A",
+    "change_order_number": "9",
+    "date": null,
+    "requested_by": null,
+    "description": "It adds medical gas shutoff valves and zone alarm panels at the four procedure rooms on level 2, because one shutoff for the whole floor does not meet the code edition on the permit.",
+    "amount": 47250,
+    "schedule_impact_days": 8,
+    "approval_status": "approved"
+  },
+  "problem": "The new contract total of $9,909,560.00 does not equal $9,862,400.00 plus the $47,250.00 change, which would be $9,909,650.00."
+}

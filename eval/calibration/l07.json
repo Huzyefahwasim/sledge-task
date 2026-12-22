@@ -1,0 +1,15 @@
+{
+  "style": "field directive slip, price open",
+  "expected": {
+    "project_name": "Larch Gully Bottling, Line 3 addition",
+    "contract_number": null,
+    "change_order_number": null,
+    "date": "2025-10-22",
+    "requested_by": "Noor Halvorsen",
+    "description": "Shift both mezzanine stair stringers 8\" south so they clear the new conveyor leg. Re-weld clips in place, touch up w/ zinc primer.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "Short typed field directive",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "FD 12",
+    "date": "2025-10-14",
+    "requested_by": "Arlo Benning",
+    "description": "Add sound batts in the party walls at bldg C units 304 thru 309, they are not on the drawings and the bldg B tenants are complaining about noise. Open one side only, 3 1/2 in mineral wool, rehang, tape, leave ready for paint.",
+    "amount": 8500,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

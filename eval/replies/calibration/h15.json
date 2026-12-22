@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "JOB #  2506   Kelderby Cold Storage Addition",
+    "value": "Kelderby Cold Storage Addition"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "THURS 10/9/25",
+    "value": "2025-10-09"
+  },
+  "requested_by": {
+    "quote": "Nils Overbruk (owner) walked the dock w/ me. He wants the 2 bollards at door 6",
+    "value": "Nils Overbruk"
+  },
+  "description": {
+    "quote": "He wants the 2 bollards at door 6",
+    "value": "Move the 2 bollards at door 6 out 3 ft and add 1 more, because forklifts keep clipping the door track."
+  },
+  "amount": {
+    "quote": "so 1960 EXTRA",
+    "value": 1960
+  },
+  "schedule_impact_days": {
+    "quote": "puts the job back 2 days",
+    "value": 2
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

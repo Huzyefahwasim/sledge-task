@@ -1,0 +1,15 @@
+{
+  "style": "withdrawn mechanical PCO packet",
+  "expected": {
+    "project_name": "Umberfield Infirmary Central Plant Upgrade",
+    "contract_number": "UMI-4402-M",
+    "change_order_number": "PCO 031",
+    "date": "2025-04-28",
+    "requested_by": "Ivo Brandt",
+    "description": "Re-route 8 inch chilled water main around the new elevator pit, with 4 shutoff valves and insulation on the new run. The pit was moved by Bulletin 12 after our pipe drawings were released.",
+    "amount": 40086.33,
+    "schedule_impact_days": null,
+    "approval_status": "void"
+  },
+  "problem": null
+}

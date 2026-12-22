@@ -1,0 +1,15 @@
+{
+  "style": "owner email ordering extra work",
+  "expected": {
+    "project_name": "Halvern Operations Center",
+    "contract_number": null,
+    "change_order_number": "3",
+    "date": "2024-10-16",
+    "requested_by": "Odalys Brandvold",
+    "description": "After walking the second floor with you yesterday I want the server closet to have its own cooling instead of sharing with the open office. Please add a 1.5 ton ductless split in there, put the condenser on the roof next to RTU 3 and run the condensate over to the mop sink.",
+    "amount": 9800,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

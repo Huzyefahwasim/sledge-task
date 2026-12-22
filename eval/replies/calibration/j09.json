@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Name of project             Harbor Street Lift Station Rehabilitation",
+    "value": "Harbor Street Lift Station Rehabilitation"
+  },
+  "contract_number": {
+    "quote": "Contract nurnber            SB-PU-0352",
+    "value": "SB-PU-0352"
+  },
+  "change_order_number": {
+    "quote": "Change order                SEVEN (7)",
+    "value": "7"
+  },
+  "date": {
+    "quote": "Date of change order        10/14/2024",
+    "value": "2024-10-14"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "The Contractor shall strip and reline the wet well, replace two seized 6 inch check",
+    "value": "Strip and reline the wet well, replace two seized 6 inch check valves, and keep bypass pumping in place until the well returns to service. The existing lining was found loose when the well was drained on September 30."
+  },
+  "amount": {
+    "quote": "TOTAL ADDED            $ 34,906.25",
+    "value": 34906.25
+  },
+  "schedule_impact_days": {
+    "quote": "Days added by this change order                           15",
+    "value": 15
+  },
+  "approval_status": {
+    "quote": "Approved by the City on October 28, 2024,  agenda itern 6-C.",
+    "value": "approved"
+  }
+}

@@ -1,0 +1,57 @@
+Lyle Quennell Contractors
+Potential Change Orders  >  PCO 014
+Printed Thu Jun 19, 2025 08:14 AM by tvanterpool
+
+PCO 014
+PEX in place of copper at branch piping
+
+Project Name
+Ondine Street Lofts
+Prime Contract #
+OSL-24-118
+PCO Date
+06/05/2025
+Proposed By
+Ambrose Keel Plumbing
+Created By
+Tess Vanterpool
+Change Reason
+Value engineering
+Status
+Rejected
+Schedule Impact
+
+Field Change
+No
+Location
+Levels 2, 3 and 4
+
+Description
+Run PEX with manifolds for the hot and cold branch piping on levels 2 thru 4 instead of type L
+copper. Copper has gone up twice since the bid and the plumbing code here allows PEX.
+
+Line Items
+#  Cost Code  Description                          Cost Type            Amount
+1  22-110     Type L copper, fittings, hangers     Subcontract     -$21,480.00
+2  22-115     PEX pipe and fittings                Subcontract       $9,265.00
+3  22-116     Manifolds, 6 ea at $265.00           Subcontract       $1,590.00
+                                                   Subtotal        -$10,625.00
+                                                   Fee 6.00%          -$637.50
+                                                   Grand Total     -$11,262.50
+
+Attachments (2)
+keel letter june 2.pdf
+manifold cut sheet.pdf
+
+Activity
+06/09/2025 11:02 AM   Tess Vanterpool          Sent to owner for review
+06/12/2025 04:40 PM   Tess Vanterpool          Reminder sent
+06/17/2025 09:31 AM   Ondine Street Partners   Rejected. Units were sold with copper, leave it as drawn.
+
+Contract Summary as of 06/19/2025
+Original Contract              $9,150,000.00
+Approved Change Orders            $64,870.00
+Revised Contract               $9,214,870.00
+Pending PCOs                      $18,330.00
+
+Page 1 of 1                                      Lyle Quennell Contractors, job 24118

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "j0b narne     Santiso kitchen + rnudroom",
+    "value": "Santiso kitchen + mudroom"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "change sheet  #  3",
+    "value": "3"
+  },
+  "date": {
+    "quote": "wri tten up   l-9-24",
+    "value": "2024-01-09"
+  },
+  "requested_by": {
+    "quote": "wh0 asked     June Santiso",
+    "value": "June Santiso"
+  },
+  "description": {
+    "quote": "p0t filler over the ranqe (June saw one at her sister's)",
+    "value": "Pot filler over the range (June saw one at her sister's), green glazed tile instead of the white, and remove the standard faucet that was in the bid."
+  },
+  "amount": {
+    "quote": "total add                       $ 1,575.00",
+    "value": 1575.0
+  },
+  "schedule_impact_days": {
+    "quote": "h0w lonq      + 2 days",
+    "value": 2
+  },
+  "approval_status": {
+    "quote": "OK t0 qo ahead,  we both aqree to the price and the time above",
+    "value": "approved"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "rejection letter with enclosures",
+  "expected": {
+    "project_name": "Pickerel Street Parking Structure Repairs",
+    "contract_number": "LBP-0093",
+    "change_order_number": null,
+    "date": "2024-12-02",
+    "requested_by": null,
+    "description": "Chip out loose topping and patch about 1,900 more square feet of the level 3 slab. Sounding found close to twice the delaminated area that the bid schedule lists.",
+    "amount": 41000,
+    "schedule_impact_days": 21,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

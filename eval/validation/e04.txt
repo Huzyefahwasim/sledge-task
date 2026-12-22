@@ -1,0 +1,42 @@
+From: Priya Dunleavy
+Sent: Monday, February 24, 2025 8:12 AM
+To: Owen Tasker
+Cc: Building Files
+Subject: FW: lobby wall panels
+
+Owen, this is everything on the wall panels for the lobby file. First tab is the change order out of the workbook, second tab is the millwork quote. CO 3 was the lights in January. This one grew out of it so they numbered it 3A.
+
+Priya
+ext. 4416
+
+[tab 1]
+Candlewick Plaza Lobby Refresh
+Change order	3A
+CO date	2/21/25
+Contract ref	CWP-0562
+General contractor	Brightsill Interiors
+Who asked for it	Nadia Ferrante
+Change	Walnut veneer wall panels at the elevator lobby in place of the plastic laminate shown on A-401. The laminate mockup looked too orange under the new lights.
+Finish date	March 28, 2025 (same as before)
+
+Line	Qty	Unit	Each	Total
+Walnut panels, furnish and install	14	ea	465.00	6,510.00
+Laminate panels not used	14	ea	-80.00	-1,120.00
+Blocking and shims	1	lot	640.00	640.00
+Installer, night shift premium	2	night	885.00	1,770.00
+			Subtotal	7,800.00
+			Fee 8%	624.00
+			TOTAL THIS CO	8,424.00
+
+Contract before	146,250.00
+Contract after	154,674.00
+
+[tab 2]
+Ollerby Millwork
+Quote	OM 2207
+Date	Feb 14, 2025
+For	Brightsill Interiors, Candlewick lobby
+14 panels 24 x 96, walnut veneer, book matched, clear satin	296.00	4,144.00
+crating and delivery		210.00
+		4,354.00
+4 weeks from release of shop drawings. Price held 45 days. Half down with the order.

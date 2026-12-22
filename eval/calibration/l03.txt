@@ -1,0 +1,45 @@
+--- change record 1 of 1 ---
+exported_at: 2025-08-19 07:42
+exported_by: kpruett
+
+project.title: Cedar Sluice Pump Station Upgrade
+project.no: 2409
+project.address: 1180 Levee Rd
+contract.id: CSPS-GC-01
+contract.holder: Grubb & Sallow Utility Contractors LLC
+contract.original_value: 3118250.00
+contract.changes_posted: 41905.00
+contract.current_value: 3160155.00
+
+change.no: 014
+change.title: VFD cabinets to mezzanine
+change.date: 2025-07-08
+change.needed_by: 2025-07-25
+change.originator: Grubb & Sallow Utility Contractors LLC
+change.reason_code: 03
+change.scope: Move both VFD cabinets from the pump floor up to the mezzanine and extend the feeders 40 ft, because the pump floor sits below the revised flood elevation.
+change.rfi: 033
+change.cost.labor: 4860.00
+change.cost.material: 3215.00
+change.cost.equipment: 625.00
+change.cost.markup_pct: 10
+change.cost.markup: 870.00
+change.net_amount: 9570.00
+change.currency: USD
+change.days_added: 5
+change.state: VOID
+change.state_date: 2025-08-12
+change.state_by: mhollis
+change.state_note: replaced by 016 which covers the cabinets and the new pads together. do not bill against 014
+change.replaced_by: 016
+change.approved_by:
+change.approved_on:
+change.posted_to_contract: N
+
+files[0]: quote_vfd_move_rev1.pdf
+files[1]: IMG_2217.jpg
+files[2]: RFI033_response.pdf
+comments: 2
+comment[0]: 2025-07-09 rdiaz - can this come out of the 22500 electrical allowance?
+comment[1]: 2025-07-10 mhollis - no, allowance is used up
+--- end ---

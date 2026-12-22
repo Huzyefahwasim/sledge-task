@@ -1,0 +1,118 @@
+KESTWICK REGIONAL AIRPORT AUTHORITY                                              Page 1 of 3
+Planning and Engineering Department
+4 Windsock Drive                                     main 555-018-5000     bids 555-018-5066
+
+
+                    CHANGE ORDER TO CONSTRUCTION CONTRACT
+
+
+Project Name                                       Authority Contract No.       C.O. No.
+Taxiway Bravo Rehabilitation and Lighting          KRAA-24-1188                 05
+
+Contractor of Record                               Date of Change Order         Airport Project
+Fenwright Airfield Constructors JV                 17-Oct-2024                  TWB-04
+
+Engineer                                           Grant No.                    Notice to Proceed
+Lathrop Quill Associates                           29-2023-0044                 18-Mar-2024
+
+Initiated by                                       Original Bid Date            Field Office
+Wendell Achterberg, Airport Operations             12-Dec-2023                  Trailer 2, Gate 14
+
+
+A. SCOPE OF CHANGE
+
+Replace the 62 incandescent taxiway edge lights between Taxiway B3 and the east apron with LED
+fixtures and new isolation transformers. The existing fixtures are no longer made and Operations
+could not get spare lamps after the June outage.
+
+The work includes:
+   1. Removing the old fixtures and turning them over to the Authority at the Gate 14 yard.
+   2. Setting the new fixtures on the existing base cans, with extensions where the can sits low.
+   3. Pulling new cable in the existing conduit. No trenching is part of this change.
+   4. Working at night, 2300 to 0500, with the taxiway closed and the closure notice issued by
+      Operations at least 24 hours ahead.
+
+
+B. PRICE
+
+Item      Description                               Qty      Unit      Unit Price        Extension
+CO5-1     LED edge light, base mounted               62      EA           $842.00       $52,204.00
+CO5-2     Isolation transformer                      62      EA           $118.50        $7,347.00
+CO5-3     5 kV cable in existing conduit          9,400      LF             $3.15       $29,610.00
+CO5-4     Base can extension                         18      EA           $265.00        $4,770.00
+CO5-5     Night closure crew and barricades          15      SHIFT      $1,940.00       $29,100.00
+          Subtotal                                                                     $123,031.00
+          Credit, spare lamps not furnished under bid item 37                           ($2,480.00)
+          NET INCREASE                                                                 $120,551.00
+
+KRAA Form E-19                                                        continued on next page
+KESTWICK REGIONAL AIRPORT AUTHORITY                                              Page 2 of 3
+Contract KRAA-24-1188                                                   Change Order 05
+
+
+C. FUNDING
+
+Source                              Share                 Amount
+Federal grant                       90 percent            $108,495.90
+State aviation fund                  5 percent              $6,027.55
+Authority capital fund               5 percent              $6,027.55
+                                                          $120,551.00
+
+
+D. CONTRACT PRICE
+
+Price at award                                                                $4,918,227.40
+Change orders already executed:
+     No. 1   Haul road gate                         $14,860.00
+     No. 2   Asphalt binder grade                   $61,305.25
+     No. 3   Sign panels deleted                    ($9,777.00)
+     No. 4   Storm inlet at Sta 31+50               $22,640.80
+Net of change orders 1 to 4                                                      $89,029.05
+Price with change orders 1 to 4                                               $5,007,256.45
+Change Order 05, net increase                                                   $120,551.00
+Price with change orders 1 to 5                                               $5,127,807.45
+
+
+E. CONTRACT TIME
+
+Substantial completion is extended by three (3) weeks to allow for delivery of the fixtures.
+     Substantial completion before this change order          December 6, 2024
+     Substantial completion after this change order           December 27, 2024
+Liquidated damages stay at $1,500.00 per day.
+
+
+F. TERMS
+
+The price and time in this change order are complete payment for everything it affects, including
+direct cost, indirect cost, delay and disruption to other work. The Contractor gives up any later
+claim for the same items. Every part of the contract that this change order does not mention stays
+in force. Wage rates in the contract apply to the added work.
+
+
+G. CHECKLIST (Authority use)
+
+[X] Engineer's estimate on file, $126,900.00, dated 02-Oct-2024
+[X] Grant office notified
+[ ] Waiver of domestic material rule needed
+[X] Bond rider recieved
+[X] Over the Executive Director's $100,000.00 limit, goes to the Board
+
+KRAA Form E-19                                                        continued on next page
+KESTWICK REGIONAL AIRPORT AUTHORITY                                              Page 3 of 3
+Contract KRAA-24-1188                                                   Change Order 05
+
+
+H. SIGNATURES
+
+For the Contractor                                 For the Engineer
+/s/ Imelda Karsgaard                               /s/ Paul Lathrop
+Imelda Karsgaard, Project Executive                Paul Lathrop, P.E.
+21-Oct-2024                                        22-Oct-2024
+
+For the Authority                                  Witness
+/s/ Renzo Villaverde-Oakes                         /s/ Minna Coldiron
+Executive Director                                 Board Secretary
+14-Nov-2024                                        14-Nov-2024
+
+Board Resolution 2024-61, adopted 13-Nov-2024. EXECUTED CHANGE ORDER, copies sent to Contractor
+and grant office 15-Nov-2024.

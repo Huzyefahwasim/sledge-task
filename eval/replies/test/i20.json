@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "against subcontract 2650-093",
+    "value": "2650-093"
+  },
+  "change_order_number": {
+    "quote": "CO-08",
+    "value": "8"
+  },
+  "date": {
+    "quote": "This notice is dated October 2, 2025",
+    "value": "2025-10-02"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Thinset and grout were washed into the two mop sinks on the third floor",
+    "value": "Thinset and grout were washed into the two mop sinks on the third floor and plugged the waste line. Backcharge for clearing the line, replacing the traps and cleaning the corridor carpet."
+  },
+  "amount": {
+    "quote": "DEDUCT FROM SUBCONTRACT <2,915.44>",
+    "value": -2915.44
+  },
+  "schedule_impact_days": {
+    "quote": "Your completion date does not move.",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "please sign and send back",
+    "value": "pending"
+  }
+}

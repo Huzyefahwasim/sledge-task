@@ -1,0 +1,15 @@
+{
+  "style": "Supplemental agreement, sums in words",
+  "expected": {
+    "project_name": "Tenter Close Phase 2",
+    "contract_number": "CHA/AGR/0562",
+    "change_order_number": "2",
+    "date": "2025-09-02",
+    "requested_by": null,
+    "description": "The gabion wall between plots 14 and 19 is taken out of the Works and replaced by a graded and seeded bank. The ground investigation has shown that the slope is stable without a wall.",
+    "amount": -19250,
+    "schedule_impact_days": -14,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

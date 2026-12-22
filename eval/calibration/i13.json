@@ -1,0 +1,15 @@
+{
+  "style": "lettered change request form, rejected",
+  "expected": {
+    "project_name": null,
+    "contract_number": "2477-230",
+    "change_order_number": "18",
+    "date": "2025-01-09",
+    "requested_by": "Zellmark Controls",
+    "description": "Replace the twelve wired zone sensors on levels 2 and 3 with wireless sensors. The ceilings are already closed and fishing new cable would mean cutting drywall in finished rooms.",
+    "amount": 3942.40,
+    "schedule_impact_days": 6,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Re: Sorrel Flats Apartments, Bldg. D",
+    "value": "Sorrel Flats Apartments, Bldg. D"
+  },
+  "contract_number": {
+    "quote": "Owner-Builder Agreement no. SF-D-2025",
+    "value": "SF-D-2025"
+  },
+  "change_order_number": {
+    "quote": "C.O. # 09",
+    "value": "9"
+  },
+  "date": {
+    "quote": "C.O. written 8/14/25",
+    "value": "2025-08-14"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "Add to contract      $12,775.00",
+    "value": 12775.0
+  },
+  "schedule_impact_days": {
+    "quote": "Calendar days        +6",
+    "value": 6
+  },
+  "approval_status": {
+    "quote": "Withdrawn. Number 09 will not be used again.",
+    "value": "void"
+  }
+}

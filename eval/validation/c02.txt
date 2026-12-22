@@ -1,0 +1,54 @@
+Hollinbrake Electric                                                       price sheet
+license EC 40718      office 555-0116
+
+                                                          CHANGE NO.   11
+                                                          dated        05.14.2025
+
+customer          Varnholt Builders
+customer PO       40417
+our job           2291
+work at           Fernwick Court Senior Living, Phase 2
+                  900 Old Quarry Rd
+prepared by       K. Lindmoor, estimating
+see also          RFI 63, sketch ESK-9
+
+
+What we are pricing
+
+  Add 14 dedicated 20 amp circuits for the refrigerators in the level 3 resident rooms.
+  The panel schedule on E-501 had them sharing the general receptacle circuits and the
+  inspector would not pass it.
+
+
+MATERIAL                                 qty       each            ext
+  12/2 MC cable, ft                    1,850       0.94       1,739.00
+  20A single pole breaker                 14      21.60         302.40
+  recepticle, box and plate               14      13.85         193.90
+  connectors and straps                1 lot     148.00         148.00
+                                     material                 2,383.30
+                                     sales tax 7%               166.83
+                                                              2,550.13
+
+LABOR                                    hrs       rate            ext
+  journeyman                              46      84.50       3,887.00
+  apprentice                              30      51.25       1,537.50
+                                                              5,424.50
+
+OTHER
+  permit revision fee                      1     135.00         135.00
+  core drill thru slab                     2      95.00         190.00
+                                                                325.00
+
+COST                                                          8,299.63
+OH&P 15%                                                      1,244.94
+ADD TO CONTRACT                                               9,544.57
+
+
+Notes
+ 1. The budget number we gave you on 4/29 was 9,000. That was before the permit revision.
+ 2. If you want this done on nights add 1,980.00, that is NOT in the price above.
+ 3. This is about 3 days of work. It runs at the same time as our level 4 rough in so no
+    extension of time.
+ 4. Does not include patching or paint. Nothing here for the kitchen, that is change no. 9.
+
+Hollinbrake Electric      job 2291      change 11      printed 5/14/25 3:52 PM

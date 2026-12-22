@@ -1,0 +1,15 @@
+{
+  "style": "French and English change notice",
+  "expected": {
+    "project_name": "Rue du Lavoir, Lot 2",
+    "contract_number": "TP 2024 0877",
+    "change_order_number": "14",
+    "date": "2025-06-03",
+    "requested_by": "Hélène Garceau",
+    "description": "Replace 62 m of 450 mm concrete storm sewer with SDR 35 PVC and add two manholes, at stations 1+140 and 1+202. A water main that was not shown on the drawings crosses the trench at both points.",
+    "amount": 23718.75,
+    "schedule_impact_days": 10,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

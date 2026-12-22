@@ -1,0 +1,15 @@
+{
+  "style": "five line credit note",
+  "expected": {
+    "project_name": "Brackmoor Fire Station No. 3",
+    "contract_number": null,
+    "change_order_number": "4",
+    "date": "2024-06-12",
+    "requested_by": null,
+    "description": "Leave out the epoxy coating in the hose storage room, floor stays sealed concrete.",
+    "amount": -1250,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

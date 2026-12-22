@@ -1,0 +1,15 @@
+{
+  "style": "team chat channel log",
+  "expected": {
+    "project_name": "Marrowbrook Manor Kitchen Remodel",
+    "contract_number": "24-0093",
+    "change_order_number": "7",
+    "date": "2024-07-25",
+    "requested_by": "Clyde Ferrante",
+    "description": "A floor drain and a trench grate in front of the new tilt kettle. When they dump the kettle the water runs straight across to the dish line.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

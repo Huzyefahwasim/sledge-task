@@ -1,0 +1,15 @@
+{
+  "style": "short message from phone",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "PCO 3",
+    "date": "2025-11-12",
+    "requested_by": null,
+    "description": "It puts a second handrail on the front ramp because the slope came out steeper than 1 in 20.",
+    "amount": null,
+    "schedule_impact_days": 4,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "for the project known as Wrenhallow Senior Living Center.",
+    "value": "Wrenhallow Senior Living Center"
+  },
+  "contract_number": {
+    "quote": "It changes Subcontract Number 31-0094",
+    "value": "31-0094"
+  },
+  "change_order_number": {
+    "quote": "SUBCONTRACT CHANGE ORDER 06",
+    "value": "6"
+  },
+  "date": {
+    "quote": "This change order is made as of the 14th day of May, 2026",
+    "value": "2026-05-14"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Soft soil was found under grade beams GB-4 through GB-9.",
+    "value": "Soft soil was found under grade beams GB-4 through GB-9. The Subcontractor will dig out the soft soil, fill with lean concrete up to the bottom of the beams, and add the #5 bars shown on sketch SSK-11."
+  },
+  "amount": {
+    "quote": "The Subcontract Price is increased by $25,074.50.",
+    "value": 25074.5
+  },
+  "schedule_impact_days": {
+    "quote": "The Subcontract completion date is extended by five (5) working days.",
+    "value": 5
+  },
+  "approval_status": {
+    "quote": "/s/ Margit Halloran ... /s/ Dwayne Pickersgill",
+    "value": "approved"
+  }
+}

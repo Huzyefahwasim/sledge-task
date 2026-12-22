@@ -1,0 +1,15 @@
+{
+  "style": "voided electrical extra work order",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "5",
+    "date": "2026-05-06",
+    "requested_by": "Philippa Strand",
+    "description": "Run a temporary 200 amp feeder to compressor 3 while the switchgear is out for repair. The plant cannot let the freezer warm up.",
+    "amount": 9600,
+    "schedule_impact_days": 3,
+    "approval_status": "void"
+  },
+  "problem": null
+}

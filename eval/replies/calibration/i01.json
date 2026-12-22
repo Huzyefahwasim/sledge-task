@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "PROJECT: Vellamere Medical Office Building",
+    "value": "Vellamere Medical Office Building"
+  },
+  "contract_number": {
+    "quote": "SUBCONTRACT NO.: HT-2519-15",
+    "value": "HT-2519-15"
+  },
+  "change_order_number": {
+    "quote": "COR-011",
+    "value": "COR-011"
+  },
+  "date": {
+    "quote": "DATE: 04/16/2026",
+    "value": "2026-04-16"
+  },
+  "requested_by": {
+    "quote": "FROM: Vantlow Mechanical Inc.",
+    "value": "Vantlow Mechanical Inc."
+  },
+  "description": {
+    "quote": "Furnish and install hot water reheat piping to six VAV boxes added on the second floor by Bulletin 4. Existing 2 inch mains have to be re-routed around the new duct shaft at grid C/7.",
+    "value": "Furnish and install hot water reheat piping to six VAV boxes added on the second floor by Bulletin 4. Existing 2 inch mains have to be re-routed around the new duct shaft at grid C/7."
+  },
+  "amount": {
+    "quote": "TOTAL THIS REQUEST $21,589.11",
+    "value": 21589.11
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "By ______________________________ Date ________________",
+    "value": "pending"
+  }
+}

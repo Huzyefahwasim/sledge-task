@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Orrinfield Medical Pavilion",
+    "value": "Orrinfield Medical Pavilion"
+  },
+  "contract_number": {
+    "quote": "takes contract 5518-A from $9,862,400.00 to $9,909,560.00",
+    "value": "5518-A"
+  },
+  "change_order_number": {
+    "quote": "Change Order 9 was gone through line by line and approved.",
+    "value": "9"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "It adds medical gas shutoff valves and zone alarm panels at the four procedure rooms on level 2",
+    "value": "Adds medical gas shutoff valves and zone alarm panels at the four procedure rooms on level 2, because one shutoff for the whole floor does not meet the code edition on the permit."
+  },
+  "amount": {
+    "quote": "The add is $47,250.00",
+    "value": 47250
+  },
+  "schedule_impact_days": {
+    "quote": "It also adds eight calendar days",
+    "value": 8
+  },
+  "approval_status": {
+    "quote": "Change Order 9 was gone through line by line and approved.",
+    "value": "approved"
+  }
+}

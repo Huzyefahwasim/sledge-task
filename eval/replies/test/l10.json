@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Which job is this for? * Pinderlake Dental fit-out",
+    "value": "Pinderlake Dental fit-out"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "Date of this request * 10/07/2025",
+    "value": "2025-10-07"
+  },
+  "requested_by": {
+    "quote": "Who is submitting this? * Mirelle Castavet",
+    "value": "Mirelle Castavet"
+  },
+  "description": {
+    "quote": "move the x-ray room door 3 ft toward the corridor, where it is now the door hits the patient chair when you open it all the way.",
+    "value": "Move the x-ray room door 3 ft toward the corridor because it hits the patient chair when opened fully. Includes new frame and patching."
+  },
+  "amount": {
+    "quote": "Cost to do it, in USD * 5,860.00",
+    "value": 5860.0
+  },
+  "schedule_impact_days": {
+    "quote": "Extra days needed * 3",
+    "value": 3
+  },
+  "approval_status": {
+    "quote": "Decision:         ( ) accept   (x) reject   ( ) send back for more info",
+    "value": "rejected"
+  }
+}

@@ -1,0 +1,15 @@
+REPORT,CHANGE EVENT DETAIL,RUN 09/11/2025 06:15,USER TBLASK
+REC,JOB_NO,JOB_TITLE,SUBCONTRACT_NO,VENDOR,CHANGE_NO,CHANGE_DT,REQUESTOR,NARRATIVE,CCY,NET_CHANGE,TIME_DAYS
+H,5127,"Sablewood Middle School, Kitchen Refit",SC-5127-08,"Norrgate Refrigeration, Inc.",PCO 022,03-SEP-25,Teodora Blask,"Furnish and set a third evaporator coil in walk-in freezer 2. The two coils on the drawings cannot hold minus 10 F with the door heater running.",USD,7415.10,
+REC,LINE,COST_CODE,ITEM,QTY,UNIT,RATE,EXTENDED
+D,1,11-4100,"Evaporator coil, low temp",1,EA,3960.00,3960.00
+D,2,23-2300,Refrigerant pipe and insulation,46,LF,28.50,1311.00
+D,3,01-5400,Lift rental,2,DAY,215.00,430.00
+D,4,26-0500,Circuit and disconnect,1,LS,1040.00,1040.00
+D,5,,Fee 10%,,,,674.10
+REC,PRIOR_CHANGE,AMOUNT
+P,PCO 009,1890.00
+P,PCO 015,-640.00
+REC,SUBCONTRACT_ORIG,SUBCONTRACT_PRIOR,SUBCONTRACT_NEW
+T,118400.00,119650.00,127065.10
+END OF EXTRACT,,,

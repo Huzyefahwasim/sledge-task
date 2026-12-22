@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "Trade contract number 6LIB20-09A",
+    "value": "6LIB20-09A"
+  },
+  "change_order_number": {
+    "quote": "Change Order: 4",
+    "value": "4"
+  },
+  "date": {
+    "quote": "C.O. date: 06/11/2023",
+    "value": "2023-11-06"
+  },
+  "requested_by": {
+    "quote": "Requesting person:  Thea Grunewald, Branch Manager",
+    "value": "Thea Grunewald"
+  },
+  "description": {
+    "quote": "Replace the two sliding entry doors with swinging doors and low energy operators.",
+    "value": "Replace the two sliding entry doors with swinging doors and low energy operators. The sliders stick in cold weather and patrons have been caught in them twice this fall."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "not for signature yet",
+    "value": "pending"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "team chat channel log",
+  "expected": {
+    "project_name": "Marrow Creek Clinic",
+    "contract_number": null,
+    "change_order_number": "PCO 031",
+    "date": "2025-05-08",
+    "requested_by": "Wes Tarrant",
+    "description": "the frame on the drawings is 6'0 and the counter behind it is 7'4. I want to widen the storefront to 7'4 so it matches the counter",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

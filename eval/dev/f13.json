@@ -1,0 +1,15 @@
+{
+  "style": "Revised change notice in markdown",
+  "expected": {
+    "project_name": "Fennick Street Library Roof Renewal",
+    "contract_number": "FSL 208",
+    "change_order_number": "4R1",
+    "date": "2025-07-07",
+    "requested_by": null,
+    "description": "Add a second access hatch and a fixed ladder at the north plant deck. The insurer will not cover maintenance staff who have to cross the rooflights to reach the fans.",
+    "amount": 8696.8,
+    "schedule_impact_days": 15,
+    "approval_status": "approved"
+  },
+  "problem": "The notice grants 15 calendar days, but the completion date only moves by 10 days, from 5 September to 15 September 2025."
+}

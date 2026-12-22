@@ -1,0 +1,15 @@
+{
+  "style": "email chain with a withdrawal",
+  "expected": {
+    "project_name": "Cobble Ferry Senior Housing",
+    "contract_number": "CF-0112",
+    "change_order_number": "8",
+    "date": "2025-01-28",
+    "requested_by": "Nadine Osterby",
+    "description": "After the rough inspection on the 23rd it looks like we need fire smoke dampers everywhere the ducts cross the corridor walls on floors 2 and 3. We are asking to add the dampers, an access door at each one and the wiring back to the fire alarm panel.",
+    "amount": 38920,
+    "schedule_impact_days": 8,
+    "approval_status": "void"
+  },
+  "problem": "The change order asks for eight more calendar days but moves substantial completion from April 14 to April 28, which is fourteen days."
+}

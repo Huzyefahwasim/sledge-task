@@ -1,0 +1,45 @@
+CORRAN MOUTH HARBOUR B0ARD                                                Sheet 1 of 2
+V A R l A T I O N      T O      C O N T R A C T
+ .
+Variation              VO-06                        Date of issue      04/09/2024
+Scherne                Corran Mouth Slipway andDrainage
+Contract reference     CM/DS/118                    Let on             28/02/2024
+Contractor             AldousFerrier Civil Engineering,  Unit 4, NetLoft Yard
+                                                   prepared by R.Calder, technical section
+  ,
+INSTRUCTI0N
+Omit the twoprecast headwalls at thelower outfall, which the August leve1s show is notneeded.
+The last 64metres of pipe are tobe 150 insteadof 225, with rnarker posts along theline.
+
+OMIT
+   headwalls,precast                2 no          1,950.00           3,900.00
+   pipe, 225                       64 m              58.00           3,712.00
+ADD
+   pipe, 150                       64 m              36.50           2,336.00
+   rnarker posts                    6 no             42.00             252.00
+
+NET OMISSlON                                                         5,840.00
+ '
+C0NTRACT SUM
+   as let                                                          318,750.00
+   VO-01 to VO-05, added                                             9,42S.00
+   VO-06, taken off                                                  5,840.00
+   now                                                             322,335.00
+
+Thetirne for cornpletion is shortened by 3 days, from 29/11/2024 to 26/11/2024.
+                                          .
+CORRAN MOUTH HARBOUR B0ARD                                                Sheet 2 of 2
+CM/DS/118         VO-06
+ .
+NOTES
+1.  Rates are those in thepriced schedule,pages 14 to 17.
+3.  Therevised long section, drawing CM-31 rev C, wil1 follow by post.
+2.  Surplus225 pipe goes back to the rnerchant and anyrestocking charge is the contractor's.
+4.  Both copies corne back to this office within 14 days.   Tel 555-0l15.
+
+lssued in two copies forsignature.
+
+        For the Board           ...............................        Date  ..............
+
+        For the Contractor      ...............................        Date  ..............
+                                                                                         ;

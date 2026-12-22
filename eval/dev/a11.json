@@ -1,0 +1,15 @@
+{
+  "style": "county highway quantity change sheet",
+  "expected": {
+    "project_name": "CR 19 Shoulder Widening",
+    "contract_number": null,
+    "change_order_number": "8",
+    "date": "2023-05-22",
+    "requested_by": "Corinne Stavely",
+    "description": "Reduce asphalt base on the south shoulder from Hobb Creek to the county line. Cores show the old base there is 5 inches deep and can stay in place.",
+    "amount": -9632.40,
+    "schedule_impact_days": -4,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

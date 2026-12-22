@@ -1,0 +1,15 @@
+{
+  "style": "time extension only, not signed",
+  "expected": {
+    "project_name": "Gantry Lane Parking Structure",
+    "contract_number": "2023-GL-006",
+    "change_order_number": "2",
+    "date": "2025-02-20",
+    "requested_by": null,
+    "description": "Contract time is extended for the days lost while the power company moved its duct bank at the north footing line. No forms or concrete could be placed on grid lines A and B during that time.",
+    "amount": 0,
+    "schedule_impact_days": 23,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

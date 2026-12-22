@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "for the project known as the Varnholt Conservatory Restoration.",
+    "value": "Varnholt Conservatory Restoration"
+  },
+  "contract_number": {
+    "quote": "It changes Agreement No. VT-2024-118",
+    "value": "VT-2024-118"
+  },
+  "change_order_number": {
+    "quote": "CONTRACT MODIFICATION NUMBER FOUR",
+    "value": "4"
+  },
+  "date": {
+    "quote": "made the twenty-second day of May, two thousand twenty-five",
+    "value": "2025-05-22"
+  },
+  "requested_by": {
+    "quote": "The change below was proposed by Lomax & Drewe Builders, Inc. in its quotation Q-3307.",
+    "value": "Lomax & Drewe Builders, Inc."
+  },
+  "description": {
+    "quote": "The Builder will take out the rotted cypress rafters in bays six through eleven of the east gable and put in laminated white oak rafters, because the old rafters can not carry the weight of the new glazing.",
+    "value": "Take out the rotted cypress rafters in bays six through eleven of the east gable and put in laminated white oak rafters, because the old rafters can not carry the weight of the new glazing."
+  },
+  "amount": {
+    "quote": "The Contract Price goes up by Forty-One Thousand Two Hundred Eighteen and 60/100 Dollars ($41,218.60)",
+    "value": 41218.6
+  },
+  "schedule_impact_days": {
+    "quote": "The Builder has twelve (12) more calendar days.",
+    "value": 12
+  },
+  "approval_status": {
+    "quote": "EXECUTED by the parties on the date written at the top.",
+    "value": "approved"
+  }
+}

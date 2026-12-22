@@ -1,0 +1,15 @@
+{
+  "style": "rain delay time only change",
+  "expected": {
+    "project_name": "Bellwarden Park Aquatic Center",
+    "contract_number": "BPAC-2025-11",
+    "change_order_number": "5",
+    "date": "2026-05-04",
+    "requested_by": "Larch & Pallister General Contractors",
+    "description": "Rain kept the crews off the pool deck and the site utilities on 13 working days in March and April. The schedule already allowed for 4 rain days in those months, so the contract time is extended 9 working days.",
+    "amount": 0,
+    "schedule_impact_days": 9,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "backcharge notice and deduct form",
+  "expected": {
+    "project_name": null,
+    "contract_number": "2650-093",
+    "change_order_number": "8",
+    "date": "2025-10-02",
+    "requested_by": null,
+    "description": "Thinset and grout were washed into the two mop sinks on the third floor and plugged the waste line. The line had to be cleared, the traps replaced and the corridor carpet cleaned.",
+    "amount": -2915.44,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": "The deduct of 2,915.44 was added to the subcontract instead of taken off: 88,450.00 less 2,915.44 is 85,534.56, not 91,365.44."
+}

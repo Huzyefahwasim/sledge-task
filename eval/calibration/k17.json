@@ -1,0 +1,15 @@
+{
+  "style": "data hall credit with vendor memo",
+  "expected": {
+    "project_name": "Greyholt Data Hall 2 Cooling Retrofit",
+    "contract_number": "GH2-MEP-04",
+    "change_order_number": null,
+    "date": "2026-08-20",
+    "requested_by": "Cormac Whitlow",
+    "description": "Take out cooling unit CRAC 6 with its pipe, drain and power. The tenant is leaving rack row F empty, so the heat it was sized for will not be there.",
+    "amount": -18300,
+    "schedule_impact_days": -7,
+    "approval_status": null
+  },
+  "problem": null
+}

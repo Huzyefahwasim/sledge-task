@@ -1,0 +1,15 @@
+{
+  "style": "three page fax pasted short",
+  "expected": {
+    "project_name": null,
+    "contract_number": "KT-2209",
+    "change_order_number": "6",
+    "date": "2024-10-03",
+    "requested_by": "Dr. Ilse Varnham",
+    "description": "Swap the porcelain floor tile in both restrooms for slip resistant mosaic, the porcelain gets slick when it is wet.",
+    "amount": 1875,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

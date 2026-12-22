@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "For the work at Bellwarden Park Aquatic Center",
+    "value": "Bellwarden Park Aquatic Center"
+  },
+  "contract_number": {
+    "quote": "Agreement Ref. BPAC-2025-11",
+    "value": "BPAC-2025-11"
+  },
+  "change_order_number": {
+    "quote": "Change Order Nbr. 005",
+    "value": "5"
+  },
+  "date": {
+    "quote": "Date Prepared 05/04/2026",
+    "value": "2026-05-04"
+  },
+  "requested_by": {
+    "quote": "Requested By Larch & Pallister General Contractors",
+    "value": "Larch & Pallister General Contractors"
+  },
+  "description": {
+    "quote": "Rain kept the crews off the pool deck and the site utilities on 13 working days in March and April.",
+    "value": "Rain kept the crews off the pool deck and the site utilities on 13 working days in March and April. The schedule already allowed for 4 rain days in those months, so the contract time is extended 9 working days."
+  },
+  "amount": {
+    "quote": "CHANGE IN PRICE None. This is for time only.",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "so the contract time is extended 9 working days.",
+    "value": 9
+  },
+  "approval_status": {
+    "quote": "Engineer P. Okonjo-Lind, P.E. 5/6/2026",
+    "value": "pending"
+  }
+}

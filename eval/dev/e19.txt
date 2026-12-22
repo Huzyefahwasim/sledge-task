@@ -1,0 +1,50 @@
+HARROW PIKE BUILDERS                                                     interoffice
+
+to:       Jobs Accounting
+from:     Philippa Nye, contract admin
+date:     Friday, May 2, 2025
+re:       change order 13, Elmsworth
+
+Change order 13 is void as of this morning. It was keyed to Elmsworth by mistake and belongs on a
+different job that already has its own paper. Please take the 17,260.00 back out of the revised contract
+amount before the April billing closes. The entry screen, the job totals as they stood at 8 and the
+last few change orders are behind this note.
+
+PN
+
+---- page 2 ----
+
+JC410     CHANGE ORDER INQUIRY                          05/02/25   07:58   USER PNYE
+
+JOB ............ 25006      ELMSWORTH SENIOR RESIDENCE WEST WING
+OWNER CONTRACT . HPB-25006-P           CUSTOMER .. 00418  ELMSWORTH HOUSING TRUST
+CHG ORDER ...... 13                    C/O DATE .. 04/30/25
+REQ BY ......... GIDEON PLUCKROSE      STATUS .... V   VOID
+DESC ...........
+DAYS ...........
+
+COST CODE         ORIG EST          THIS C/O           REV EST
+01-500           88,000.00          4,310.00         92,310.00
+09-250          412,600.00          8,950.00        421,550.00
+09-900          137,450.00          4,000.00        141,450.00
+          C/O AMOUNT               17,260.00
+
+F3 EXIT    F6 DISTRIBUTION    F10 NOTES (0)
+
+---- page 3 ----
+
+JC455     JOB TOTALS     25006                          05/02/25   08:01
+
+ORIGINAL CONTRACT               6,420,000.00
+C/O 01 THRU 12                    203,115.00
+C/O 13                             17,260.00
+REVISED CONTRACT                6,640,375.00
+BILLED TO DATE                  2,118,904.00
+RETAINAGE HELD 5%                 105,945.20
+
+LAST CHANGE ORDERS
+C/O    DATE        REQ BY                    AMOUNT     DESC
+10     02/21/25    ELMSWORTH HT            6,700.00     DOOR HOLD OPENS
+11     03/14/25    GIDEON PLUCKROSE       11,425.00     SHOWER NICHE TILE
+12     04/04/25    GIDEON PLUCKROSE       (2,190.00)    DELETE WINDOW FILM
+13     04/30/25    GIDEON PLUCKROSE       17,260.00

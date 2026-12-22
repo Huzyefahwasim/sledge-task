@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "for the Lanternmakers Hall Restoration.",
+    "value": "Lanternmakers Hall Restoration"
+  },
+  "contract_number": {
+    "quote": "This is PCO 021 under our subcontract, LH-2209-11, for the Lanternmakers Hall Restoration.",
+    "value": "LH-2209-11"
+  },
+  "change_order_number": {
+    "quote": "This is PCO 021 under our subcontract",
+    "value": "PCO 021"
+  },
+  "date": {
+    "quote": "On Sep 14, 2023, at 9:48 AM, Bettina Krail <bettina@krailplaster.example> wrote:",
+    "value": "2023-09-14"
+  },
+  "requested_by": {
+    "quote": "I am asking for a change to cover it.",
+    "value": "Bettina Krail"
+  },
+  "description": {
+    "quote": "When the demo crew pulled the acoustic tile down over the grand stair, the old lath behind it let go, about 420 square feet of it.",
+    "value": "When the demo crew pulled down the acoustic tile over the grand stair, the old lath behind it let go, about 420 square feet of it. It all has to come down and get new wire lath and three coat plaster to match the rest of the hall."
+  },
+  "amount": {
+    "quote": "That is $28,750.00 on top of our 312,000.00.",
+    "value": 28750
+  },
+  "schedule_impact_days": {
+    "quote": "It is also going to take us two weeks longer than what you have on the schedule",
+    "value": 14
+  },
+  "approval_status": {
+    "quote": "So the answer on PCO 021 is no.",
+    "value": "rejected"
+  }
+}

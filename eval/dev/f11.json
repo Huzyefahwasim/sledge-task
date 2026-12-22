@@ -1,0 +1,15 @@
+{
+  "style": "One row spreadsheet register export",
+  "expected": {
+    "project_name": "Seehang Clinic, Wing C",
+    "contract_number": "SC 118 04",
+    "change_order_number": "6",
+    "date": "2025-02-04",
+    "requested_by": "Ottilie Brandauer",
+    "description": null,
+    "amount": -24860,
+    "schedule_impact_days": -14,
+    "approval_status": null
+  },
+  "problem": null
+}

@@ -1,0 +1,73 @@
+HAVERLOCK MECHANICAL SERVICES
+Unit 6, Foundry Approach, Dunmarrow                               555-0170
+
+August 4, 2026
+
+Caro Lindgate
+Dunmarrow Parks and Recreation
+
+Re: pool job, PCO 021
+
+Dear Caro,
+
+Please take PCO 021 out of your pile. We are withdrawing it. The engineer has told
+us the new spray deck gets its own heater, so the bigger boiler is not needed after
+all. Our marked copy is enclosed with the papers that went with it.
+
+PCO 019 and PCO 020 are still open and this letter does not touch them.
+
+Yours truly,
+
+Magnus Haverlock
+
+3 enclosures
+
+============================== ENCLOSURE 1 ==============================
+
+                                                  WITHDRAWN 8/4/26  M.H.
+
+POTENTIAL CHANGE ORDER                                           PCO 021
+
+DATE OF PCO
+
+PROJECT TITLE        Dunmarrow Community Pool Mechanical Upgrade
+CONTRACT #           26-0415-DM
+BID PACKAGE          4
+SUBMITTED BY         Haverlock Mechanical Services
+SEE ALSO             RFI 33, sheet M-201
+
+NATURE OF THE CHANGE
+Make boiler B-2 1,000 MBH instead of 750 MBH and run a bigger gas line to it.
+The heat load on the drawings left out the new spray deck.
+
+PRICE OF THE CHANGE
+     Boiler, difference in price ...............    8,420.00
+     Gas pipe, 60 feet of 2 inch ...............    2,310.00
+     Labor, 34 hours at 86.00 ..................    2,924.00
+     Crane, half a day .........................      475.00
+                                                   ---------
+                                                   14,129.00
+     Fee, 6 percent ............................      847.74
+     TOTAL, NOT TO EXCEED ......................   14,976.74
+
+REVIEWED BY ______________________     (  ) proceed    (  ) revise    (  ) no
+
+============================== ENCLOSURE 2 ==============================
+
+Tanglemoor Boiler & Pump
+Quotation Q-60551                                          July 14, 2026
+
+     B-2 as ordered, 750 MBH condensing                     21,380.00
+     B-2 alternate, 1,000 MBH condensing                    29,800.00
+     to change over before release                           8,420.00
+
+     Restocking is 20 percent if you change after release.
+     Lead time is 5 weeks for either size. FOB jobsite.
+
+============================== ENCLOSURE 3 ==============================
+
+RFI 33                       asked 7/9/2026         answered 7/13/2026
+
+Q.   The heat load note on M-201 says 690 MBH. Does that count the spray
+     deck?
+A.   No. The deck came in after that note was written.

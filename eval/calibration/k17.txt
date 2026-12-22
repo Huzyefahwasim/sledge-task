@@ -1,0 +1,37 @@
+Cormac Whitlow      Tue 8/18/2026 3:05 PM
+To: Bettina Haldane
+Re: row F
+
+Bettina, the tenant is leaving rack row F empty. Please write a change order that takes CRAC 6 out of the job. The vendor will take the unit back, their memo is at the bottom.
+Cormac
+
+--------------------------------------------------------------------------------
+CHANGE ORDER
+
+| number          |                                                              |
+| issued          | August 20, 2026                                              |
+| job title       | Greyholt Data Hall 2 Cooling Retrofit                        |
+| job code        | 7719                                                         |
+| agreement id    | GH2-MEP-04                                                   |
+| parties         | Greyholt Hosting, Fallowmere Mechanical                      |
+| text            | Take out cooling unit CRAC 6 with its pipe, drain and power. |
+|                 | The tenant is leaving rack row F empty, so the heat it was   |
+|                 | sized for will not be there.                                 |
+| credit to owner | $18,300.00                                                   |
+|                 | (unit 12,600.00, pipe and labor not spent 5,700.00)          |
+| contract        | $671,000.00 before, $652,700.00 after                        |
+| finish          | one week earlier                                             |
+
+--------------------------------------------------------------------------------
+older changes on 7719
+
+| 3/11/2026 | + 14,220.00 | dampers          |
+| 5/6/2026  | +  2,905.00 | isolation valves |
+| 6/30/2026 | -  1,125.00 | insulation trim  |
+
+655,000.00 at the start, 16,000.00 net, 671,000.00 going into August
+--------------------------------------------------------------------------------
+SLEETWELL COOLING SUPPLY      credit memo CM-2088        8/17/2026
+   1 downflow unit, 10 ton, still crated            14,000.00
+   less 10 percent restocking                        1,400.00
+   credit when we get it at dock 4                  12,600.00

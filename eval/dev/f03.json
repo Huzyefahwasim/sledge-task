@@ -1,0 +1,15 @@
+{
+  "style": "Subcontract amendment in legal prose",
+  "expected": {
+    "project_name": "Harbinger Mill Lofts",
+    "contract_number": "SA 2231 08",
+    "change_order_number": "3",
+    "date": "2025-03-14",
+    "requested_by": "Haverlin Constructors, Inc.",
+    "description": "Subcontractor shall patch and recoat the fireproofing at the level 2 and level 3 transfer girders where mechanical hangers were moved after the first application, and shall apply intumescent coating to the four exposed columns in the east lobby in place of the cementitious product first specified.",
+    "amount": 42680,
+    "schedule_impact_days": 21,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

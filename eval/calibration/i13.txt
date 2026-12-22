@@ -1,0 +1,36 @@
+THESSALY BAY CONTRACTORS                                        Form 14-C
+CHANGE REQUEST No. 18
+
+A. WHO AND WHERE
+     Regarding project:
+     Job #: 2477
+     Sub Agreement No.: 2477-230
+     Request date: 9 Jan 2025
+     Proposed by: Zellmark Controls
+
+B. WHAT IS PROPOSED AND WHY
+     Replace the twelve wired zone sensors on levels 2 and 3 with wireless
+     sensors. The ceilings are already closed and fishing new cable would mean
+     cutting drywall in finished rooms.
+
+C. COST AND TIME
+     12 wireless sensors @ 148.00 = 1,776.00
+     2 gateways @ 415.00 = 830.00
+     Programing 16 hrs @ 112.00 = 1,792.00
+     Freight = 64.00
+     Credit, wired sensors and cable not used = 942.00-
+     Cost before markup = 3,520.00
+     Markup 12% = 422.40
+     NET ADD = 3,942.40
+     Days added to schedule = 6
+
+     Base amount of the sub agreement is 164,500.00. Requests 1 to 17 come to
+     9,216.75 (14 accepted, 3 turned down).
+
+D. DECISION (contractor fills in)
+     ( ) Accept     (X) Reject     ( ) Hold for more information
+     Why: The owner's network rules do not allow wireless devices in this
+     building. Use the conduit stubs shown on E-204.
+     Gwen Islip, project executive, 15 Jan 2025
+
+White copy stays in the job file. Yellow copy goes back to the sub.

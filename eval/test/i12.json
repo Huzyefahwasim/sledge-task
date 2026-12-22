@@ -1,0 +1,15 @@
+{
+  "style": "very short deduct slip",
+  "expected": {
+    "project_name": "Quillby Townhomes",
+    "contract_number": null,
+    "change_order_number": "13",
+    "date": "2026-03-09",
+    "requested_by": "Ferncastle Millwork",
+    "description": null,
+    "amount": -3475,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

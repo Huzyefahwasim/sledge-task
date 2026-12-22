@@ -1,0 +1,15 @@
+{
+  "style": "bridge order with open price",
+  "expected": {
+    "project_name": "Wrennock Crossing Deck Rehabilitation",
+    "contract_number": "HD-4471-B",
+    "change_order_number": "7",
+    "date": "2026-03-05",
+    "requested_by": "Eilidh Marchbanks",
+    "description": "Break out the loose concrete in spans 2 and 3 to below the top mat of steel and refill it with rapid set patching concrete. The sounding survey on 27/02/2026 found far more loose concrete than the drawings allowed for.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

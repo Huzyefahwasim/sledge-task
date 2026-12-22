@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "Subject: change number three, corridor doors",
+    "value": "3"
+  },
+  "date": {
+    "quote": "Sent: Monday, 14 July 2025 08:55",
+    "value": "2025-07-14"
+  },
+  "requested_by": {
+    "quote": "From: Odalys Brandt",
+    "value": "Odalys Brandt"
+  },
+  "description": {
+    "quote": "Please paint the corridor doors dark blue instead of light grey, the tenant has picked a new colour scheme and the grey clashes with it.",
+    "value": "Paint the corridor doors dark blue instead of light grey, because the tenant has picked a new colour scheme and the grey clashes with it."
+  },
+  "amount": {
+    "quote": "The paint isnt ordered yet so there is no change to your price.",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

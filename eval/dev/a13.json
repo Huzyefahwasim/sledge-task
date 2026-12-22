@@ -1,0 +1,15 @@
+{
+  "style": "sewer district stacked label form",
+  "expected": {
+    "project_name": "West Interceptor lining, Reach 5",
+    "contract_number": "SF-2023-118",
+    "change_order_number": "4R1",
+    "date": "2024-06-10",
+    "requested_by": "Fiona Drescher",
+    "description": "Line 212 more feet of 30 inch pipe between manholes W5-11 and W5-12. The camera run on May 21 showed open joints and roots that could not be seen before cleaning.",
+    "amount": 48336.00,
+    "schedule_impact_days": 14,
+    "approval_status": "pending"
+  },
+  "problem": "The change adds 14 calendar days, but the completion date moves 28 days, from August 30, 2024 to September 27, 2024."
+}

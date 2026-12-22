@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "RE:  Tarnwick Middle School Addition",
+    "value": "Tarnwick Middle School Addition"
+  },
+  "contract_number": {
+    "quote": "Agreement No. SD-0418-08",
+    "value": "SD-0418-08"
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "March 4, 2026",
+    "value": "2026-03-04"
+  },
+  "requested_by": {
+    "quote": "Maureen Tidewell",
+    "value": "Maureen Tidewell"
+  },
+  "description": {
+    "quote": "When we laid out the main entry on Monday we found the steel lintel is 2-3/4 inches lower than sheet A-501 shows it. The entry frames we already built will not fit.",
+    "value": "When we laid out the main entry on Monday we found the steel lintel is 2-3/4 inches lower than sheet A-501 shows it. The entry frames we already built will not fit."
+  },
+  "amount": {
+    "quote": "The cost will not exceed $18,400.00.",
+    "value": 18400.0
+  },
+  "schedule_impact_days": {
+    "quote": "We also need two weeks added to our finish date.",
+    "value": 14
+  },
+  "approval_status": {
+    "quote": "Agreed: ______________________________   (sign and date)",
+    "value": "pending"
+  }
+}

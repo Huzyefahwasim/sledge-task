@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Ambry Street Clinic, contract 4402-E",
+    "value": "Ambry Street Clinic"
+  },
+  "contract_number": {
+    "quote": "Ambry Street Clinic, contract 4402-E",
+    "value": "4402-E"
+  },
+  "change_order_number": {
+    "quote": "CO #15 dated 10/27/25",
+    "value": "15"
+  },
+  "date": {
+    "quote": "CO #15 dated 10/27/25",
+    "value": "2025-10-27"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "$6,215.00 add. OK to put it on the November bill.",
+    "value": 6215.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "CO #15 dated 10/27/25 came back this morning with everybody's signature on it.",
+    "value": "approved"
+  }
+}

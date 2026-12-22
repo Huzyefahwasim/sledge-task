@@ -1,0 +1,15 @@
+{
+  "style": "voided builder change order form",
+  "expected": {
+    "project_name": "Sorrel Flats Apartments, Bldg. D",
+    "contract_number": "SF-D-2025",
+    "change_order_number": "9",
+    "date": "2025-08-14",
+    "requested_by": null,
+    "description": null,
+    "amount": 12775,
+    "schedule_impact_days": 6,
+    "approval_status": "void"
+  },
+  "problem": null
+}

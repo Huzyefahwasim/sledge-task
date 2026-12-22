@@ -1,0 +1,27 @@
+CHANGE ORDER FORM                                       one change per form, print clearly
+
+This is change order number:    FIVE
+Project title:                  Coopersgate Parking Deck Repairs
+Contract ID:                    CG-77-2140
+Issued:                         12 Nov 2025
+Contractor:                     Kestle Restoration Co.
+Owner's rep:                    A. Dunmore
+Who requested this change:
+Building permit:                BP-25-00831
+
+TYPE OF CHANGE      [ ] add      [ ] deduct      [X] no cost      [ ] unit price
+
+DESCRIBE THE CHANGE
+Use the tan traffic coating on level 2 in place of the gray, same product and same maker.
+Gray is on a 9 week back order and tan is on the shelf.
+
+PRICE IMPACT        $0.00
+TIME IMPACT         [X] none     [ ] add ____ days     [ ] take off ____ days
+
+(Contract value today is $688,420.00 with change orders one thru four. The coating line is
+$96,300.00. Neither one moves.)
+
+ACTION TAKEN        [X] approved    [ ] approved as noted    [ ] not approved    [ ] hold
+By / date           A. Dunmore      11/14/25
+
+white: office      yellow: field      pink: owner                                 form 12

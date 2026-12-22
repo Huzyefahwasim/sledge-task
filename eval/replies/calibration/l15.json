@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "OBRA                             Mercado Tres Garzas Food Hall",
+    "value": "Mercado Tres Garzas Food Hall"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "ORDEN NÚM.                       CINCO / FIVE",
+    "value": "5"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "SOLICITADO POR                   Rigoberto Valdovinos",
+    "value": "Rigoberto Valdovinos"
+  },
+  "description": {
+    "quote": "Use gray porcelain tile in the dining area in place of the red clay tile. The clay tile is out of stock at the supplier until spring.",
+    "value": "Use gray porcelain tile in the dining area in place of the red clay tile. The clay tile is out of stock at the supplier until spring."
+  },
+  "amount": {
+    "quote": "IMPORTE                          $0.00   sin costo / no cost",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "TIEMPO                           + 1 semana / 1 week",
+    "value": 7
+  },
+  "approval_status": {
+    "quote": "Work does not start until both parties have signed.",
+    "value": "pending"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "second page of credit change",
+  "expected": {
+    "project_name": "Stannard Cove Boat Launch",
+    "contract_number": "PR-0558",
+    "change_order_number": "2",
+    "date": null,
+    "requested_by": null,
+    "description": null,
+    "amount": -4860.00,
+    "schedule_impact_days": -4,
+    "approval_status": "pending"
+  },
+  "problem": "The change is a deduct of $4,860.00, but the new contract amount of $322,210.00 is higher than the old amount of $317,350.00."
+}

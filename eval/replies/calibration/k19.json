@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "PROJ.          Tumblewood Splash Pad Replacement",
+    "value": "Tumblewood Splash Pad Replacement"
+  },
+  "contract_number": {
+    "quote": "CONTR. NO.     GPB-2617",
+    "value": "GPB-2617"
+  },
+  "change_order_number": {
+    "quote": "C.O. No. 01",
+    "value": "1"
+  },
+  "date": {
+    "quote": "DATE           07/01/2026",
+    "value": "2026-07-01"
+  },
+  "requested_by": {
+    "quote": "REQ. PARTY     Windle & Sorrell Landscape",
+    "value": "Windle & Sorrell Landscape"
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "THIS C.O.          ADD         $   6,312.00",
+    "value": 6312
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "BOARD          _________________________           ________",
+    "value": "pending"
+  }
+}

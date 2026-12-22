@@ -1,0 +1,15 @@
+{
+  "style": "roofing subcontract adjustment form",
+  "expected": {
+    "project_name": "Gannet Reach Ferry Terminal",
+    "contract_number": "SC-0417",
+    "change_order_number": "5",
+    "date": "2024-08-06",
+    "requested_by": null,
+    "description": "Parapet coping changed from galvanised to painted steel, one gauge heavier, with a drip edge to the seaward side. Galvanised sheets delivered in July were already rusting at the cuts.",
+    "amount": 7265,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Berth 6 Fender and Bollard Renewal",
+    "value": "Berth 6 Fender and Bollard Renewal"
+  },
+  "contract_number": {
+    "quote": "3A                               05/11/2024                      PHA/MW/24/17",
+    "value": "PHA/MW/24/17"
+  },
+  "change_order_number": {
+    "quote": "3A                               05/11/2024                      PHA/MW/24/17",
+    "value": "3A"
+  },
+  "date": {
+    "quote": "3A                               05/11/2024                      PHA/MW/24/17",
+    "value": "2024-11-05"
+  },
+  "requested_by": {
+    "quote": "Skerrow Marine Civils                 28/02/2024                       22/04/2024",
+    "value": "Skerrow Marine Civils"
+  },
+  "description": {
+    "quote": "Replace 14 of the cast iron bollards with new 75 tonne ductile iron bollards instead of refurbishing",
+    "value": "Replace 14 of the cast iron bollards with new 75 tonne ductile iron bollards instead of refurbishing them. Crack inspection found that 14 of the 20 bollards cannot be made good."
+  },
+  "amount": {
+    "quote": "net addition         $62,720.00",
+    "value": 62720
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "Voided 19/11/2024. Replaced by Change Order 3B, which covers all 20 bollards.",
+    "value": "void"
+  }
+}

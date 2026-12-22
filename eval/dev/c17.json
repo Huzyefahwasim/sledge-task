@@ -1,0 +1,15 @@
+{
+  "style": "variation order from roofing contractor",
+  "expected": {
+    "project_name": "Ellerwick Primary School Roof Renewal",
+    "contract_number": "EPS/RF/25",
+    "change_order_number": "VO-12",
+    "date": "2025-06-05",
+    "requested_by": null,
+    "description": "Take up and replace rotten plywood deck over the hall and the two end classrooms. The rot only showed when the old felt came off and the new roof cannot be fixed to it.",
+    "amount": 10551,
+    "schedule_impact_days": 10,
+    "approval_status": "pending"
+  },
+  "problem": "Ten calendar days added to the old completion date of 15/08/2025 gives 25/08/2025, but the new completion date is written as 29/08/2025."
+}

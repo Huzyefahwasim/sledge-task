@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Facility project: Emergency Department Expansion",
+    "value": "Emergency Department Expansion"
+  },
+  "contract_number": {
+    "quote": "Contract ID: HVHD-C-2291",
+    "value": "HVHD-C-2291"
+  },
+  "change_order_number": {
+    "quote": "Change no.: 11",
+    "value": "11"
+  },
+  "date": {
+    "quote": "Issued: 8/14/2025",
+    "value": "2025-08-14"
+  },
+  "requested_by": {
+    "quote": "Request made by: Jorun Strandquist, Clinical Planning",
+    "value": "Jorun Strandquist"
+  },
+  "description": {
+    "quote": "Relocate the medical gas zone valve box at Trauma 2, add two lead lined doors at CT control, delete the wall protection in Corridor E118 and add steel under rooftop unit 4.",
+    "value": "Relocate the medical gas zone valve box at Trauma 2, add two lead lined doors at CT control, delete the wall protection in Corridor E118 and add steel under rooftop unit 4. The final equipment drawings came in after bid and did not match the contract drawings."
+  },
+  "amount": {
+    "quote": "Net change, this order $48,310.00",
+    "value": 48310.0
+  },
+  "schedule_impact_days": {
+    "quote": "Contract time increases by 5 calendar days.",
+    "value": 5
+  },
+  "approval_status": {
+    "quote": "This order is not binding on the District until all three parties have signed.",
+    "value": "pending"
+  }
+}

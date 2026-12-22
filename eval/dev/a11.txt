@@ -1,0 +1,27 @@
+COUNTY OF FALLOWELL                                                                   HWY-88
+HIGHWAY DIVISION                                                                    Rev 4/20
+
+                              ORDER FOR CHANGE IN QUANTITIES
+
+CONT. NO.         PROJECT NO.          CHANGE NO.       ORDER DATE         SHEET
+                  STP-0417(22)         8                05/22/2023         1 OF 1
+
+SECTION AND WORK TITLE                 PAVING FIRM                         REQUEST MADE BY
+CR 19 Shoulder Widening                Bramley Stroud Paving               Corinne Stavely
+
+EXPLANATION
+Reduce asphalt base on the south shoulder from Hobb Creek to the county line. Cores show the
+old base there is 5 inches deep and can stay in place.
+
+ITEM       DESCRIPTION              UNIT      QTY CHANGE      UNIT PRICE           AMOUNT
+402-2      Asphalt base             TON            (118)           74.80       (8,826.40)
+621-1      Temporary signs          DAY             (26)           31.00         (806.00)
+                                    NET CHANGE THIS ORDER                      (9,632.40)
+
+                     BID AWARD       PRIOR ORDERS         THIS ORDER          REVISED
+AMOUNT              531,118.75          17,904.20         (9,632.40)       539,390.55
+WORKING DAYS                90                  6                (4)               92
+
+RECOMMENDED     By  Corinne Stavely, Resident Engineer          05/23/2023
+ACCEPTED        By  Vern Stroud, Bramley Stroud Paving          05/25/2023
+APPROVED        By  Hollis Dray, County Engineer                05/30/2023

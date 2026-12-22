@@ -1,0 +1,33 @@
+VILLAGE OF PENNICOTT MILLS
+Office of the Village Engineer
+Change Order, Public Works Contracts
+
+| Title of Work       | Front Street Water Main and Hydrants | Contract #      | 24-PM-06      |
+| Change Order #      | 1                                    | C.O. Date       | March 4, 2025 |
+| Firm                | Abernethy Sloan Excavating           | Engineer's file | E-1172        |
+| Change requested by |                                      | Ward            | 3             |
+
+Description of Change
+Move two hydrants and add 60 feet of 8 inch main on the north side of Front Street. The move
+clears the new curb ramps at Alder Avenue, which were not on the original plans.
+
+| No. | Item                        | Qty | Unit | Unit price | Extension  |
+| 1   | Relocate hydrant assembly   | 2   | EA   | $2,437.50  | $4,875.00  |
+| 2   | 8 inch ductile iron main    | 60  | LF   | $206.00    | $12,360.00 |
+| 3   | Extra tee and valve box     | 1   | LS   | $2,190.00  | $2,190.00  |
+|     | TOTAL THIS CHANGE ORDER     |     |      |            | $19,245.00 |
+
+| Original contract    | $356,980.00 |
+| Earlier changes      | $0.00       |
+| This change order    | $19,245.00  |
+| New contract total   | $376,225.00 |
+
+Completion stays June 30, 2025. No days are added by this change.
+
+Approved by the Village Board on March 11, 2025, motion 25-031.
+
+| For the Village     | /s/ Lenora Pask, Village President | 3/12/2025 |
+| For the Firm        | /s/ Dean Sloan                     | 3/13/2025 |
+
+Keep the pink copy on site. Permit SW-3307 must be posted while the trench is open.
+Questons: Village Hall, 555-0119

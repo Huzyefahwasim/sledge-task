@@ -1,0 +1,15 @@
+{
+  "style": "airport change order, three pages",
+  "expected": {
+    "project_name": "Taxiway Bravo Rehabilitation and Lighting",
+    "contract_number": "KRAA-24-1188",
+    "change_order_number": "5",
+    "date": "2024-10-17",
+    "requested_by": "Wendell Achterberg",
+    "description": "Replace the 62 incandescent taxiway edge lights between Taxiway B3 and the east apron with LED fixtures and new isolation transformers. The existing fixtures are no longer made and Operations could not get spare lamps after the June outage.",
+    "amount": 120551.00,
+    "schedule_impact_days": 21,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

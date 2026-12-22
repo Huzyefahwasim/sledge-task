@@ -1,0 +1,15 @@
+{
+  "style": "five line parks department slip",
+  "expected": {
+    "project_name": "Kettle Pond Playground Resurfacing",
+    "contract_number": null,
+    "change_order_number": "1",
+    "date": "2023-10-02",
+    "requested_by": null,
+    "description": "Add 2 inches of poured rubber at the swing bay, 460 sq ft, to meet the fall height for the taller swings.",
+    "amount": 5290.00,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

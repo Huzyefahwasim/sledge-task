@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Orrinsdale Fire Station 3 Addition and Renovation",
+    "value": "Orrinsdale Fire Station 3 Addition and Renovation"
+  },
+  "contract_number": {
+    "quote": "CONTRACT NUMBER          OFD-S3-2025",
+    "value": "OFD-S3-2025"
+  },
+  "change_order_number": {
+    "quote": "No. 12",
+    "value": "12"
+  },
+  "date": {
+    "quote": "DATE OF ISSUE          July 1, 2026",
+    "value": "2026-07-01"
+  },
+  "requested_by": {
+    "quote": "REQUESTER          Chief Anselm Dacre",
+    "value": "Chief Anselm Dacre"
+  },
+  "description": {
+    "quote": "Replace the sealed concrete finish in the apparatus bay with a broadcast quartz epoxy floor",
+    "value": "Replace the sealed concrete finish in the apparatus bay with a broadcast quartz epoxy floor and put in heavier trench drain grates, because the sealer will not stand up to road salt and the new tanker weighs more than the old grates can carry."
+  },
+  "amount": {
+    "quote": "ADD TO CONTRACT SUM          $28,750.00",
+    "value": 28750.0
+  },
+  "schedule_impact_days": {
+    "quote": "11 calendar days (October 16, 2026 becomes October 27, 2026)",
+    "value": 11
+  },
+  "approval_status": {
+    "quote": "Lowell Stannard           July 15, 2026",
+    "value": "approved"
+  }
+}

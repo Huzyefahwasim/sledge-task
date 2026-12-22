@@ -1,0 +1,48 @@
+On Tue, May 19, 2026 at 8:52 AM Priya Haldane <phaldane@colbracewhitmer.example> wrote:
+
+RCO-15 for the rock at Quarrel Creek is rejected. Boring B-4 in the bid set shows rock at
+5.5 feet in that same run, so this was known at bid time. Your form is copied below for
+the file.
+
+Priya Haldane
+Colbrace Whitmer Construction, 555-0108
+
+--------------------------------------------------------------------------------
+
+                      REQUEST FOR CHANGE ORDER     RCO-15
+
+Cutbank Hollow Excavating, Inc.
+P.O. Box 644, Coldwater Fork     555-0133
+
+Submitted by:       Cutbank Hollow Excavating, Inc.
+RCO Date:           May 11, 2026
+Site of Work:       Quarrel Creek Business Park Phase 1
+Sub-Contract #:     CW-26-014-02
+Bids opened:        November 20, 2025
+
+Scope of extra work:
+Rock was hit at 6 feet in the storm sewer trench between MH-3 and MH-5. Break it out with
+a hoe ram, haul it off and bed the pipe in imported stone.
+
+| No. | Item                         |  Qty | Unit | Unit price |  Extension |
+|-----|------------------------------|------|------|------------|------------|
+|  1  | Rock excavation in trench    |  148 | CY   |      92.50 |  13,690.00 |
+|  2  | Haul and dump rock off site  |  192 | TON  |      18.75 |   3,600.00 |
+|  3  | Imported bedding stone       |  110 | TON  |      31.40 |   3,454.00 |
+|  4  | Trench box rental            |    6 | DAY  |     285.00 |   1,710.00 |
+|  5  | Hoe ram rental               |    5 | DAY  |     640.00 |   3,200.00 |
+|  6  | Foreman standby              |   14 | HR   |      88.00 |   1,232.00 |
+|     | Items 1 to 6                 |      |      |            |  26,886.00 |
+|     | Overhead 8%                  |      |      |            |   2,150.88 |
+|     | Cost with overhead           |      |      |            |  29,036.88 |
+|     | Profit 6%                    |      |      |            |   1,742.21 |
+|     | Cost with profit             |      |      |            |  30,779.09 |
+|     | Bond 1.5%                    |      |      |            |     461.69 |
+|     | PRICE OF RCO-15              |      |      |            |  31,240.78 |
+
+Extra days: not known yet. We reserve the right to ask for time once the rock is out.
+
+Other notes
+- Bid item 14, rock at $78.00 per CY, was for the open cut only and not for trench.
+- Pipe for this run was billed on RCO-12 ($9,408.25). It is not billed again here.
+- Our total to date is $512,350.00 with RCO-1 through RCO-14.

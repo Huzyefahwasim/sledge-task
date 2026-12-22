@@ -1,0 +1,15 @@
+{
+  "style": "transit no cost time extension",
+  "expected": {
+    "project_name": "Fourth Street Station Canopy and Platform Lighting",
+    "contract_number": null,
+    "change_order_number": null,
+    "date": "2024-12-09",
+    "requested_by": "Norvane Steelworks",
+    "description": "Move the finish date because the galvanizer is closed for a furnace rebuild and cannot finish the canopy beams until the first week of January. Platform lighting cannot start until the beams are up.",
+    "amount": 0,
+    "schedule_impact_days": 16,
+    "approval_status": null
+  },
+  "problem": null
+}

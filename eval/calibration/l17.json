@@ -1,0 +1,15 @@
+{
+  "style": "mainframe printout of contract modification",
+  "expected": {
+    "project_name": "HARBINGER RIDGE WATER TREATMENT PLANT",
+    "contract_number": "C40-1182-03",
+    "change_order_number": "7",
+    "date": "2025-06-30",
+    "requested_by": "S. MACKILLOP",
+    "description": null,
+    "amount": -12860,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": "The contract value before the modification, CAD 1,322,715.50, less the CAD 12,860.00 credit is CAD 1,309,855.50, but the printout gives CAD 1,309,585.50 as the value after it."
+}

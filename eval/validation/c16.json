@@ -1,0 +1,15 @@
+{
+  "style": "email request, price still open",
+  "expected": {
+    "project_name": "Ashenhurst Dental Arts",
+    "contract_number": "1407-C",
+    "change_order_number": null,
+    "date": "2025-10-09",
+    "requested_by": "Corliss Wend",
+    "description": "The answer to RFI 88 turns the flat gyp ceiling into a three step coffer with light coves, which is a different animal from what we bid in March.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

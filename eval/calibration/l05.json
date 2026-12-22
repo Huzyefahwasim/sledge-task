@@ -1,0 +1,15 @@
+{
+  "style": "construction change directive in markdown",
+  "expected": {
+    "project_name": "Quillon Street Parking Structure",
+    "contract_number": "QSP-GMP-01",
+    "change_order_number": "CCD-06",
+    "date": "2025-09-09",
+    "requested_by": "Farrow Lindqvist Architects",
+    "description": "Reroute the 18 in. storm line around footing C-7 and add one manhole, because the line as drawn runs straight through the footing. Cap the old line at both ends.",
+    "amount": 33869,
+    "schedule_impact_days": 14,
+    "approval_status": null
+  },
+  "problem": "The directive adds 14 days, but the completion date moves from November 3, 2025 to November 24, 2025, which is 21 days."
+}

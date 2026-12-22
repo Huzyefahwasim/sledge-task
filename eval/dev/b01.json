@@ -1,0 +1,15 @@
+{
+  "style": "email asking for a change",
+  "expected": {
+    "project_name": "Tolverton Branch Library",
+    "contract_number": "TBL-2024-117",
+    "change_order_number": "4",
+    "date": "2025-03-11",
+    "requested_by": "Renata Koslowe",
+    "description": "With the paneling off in the east reading room we can see the sill plate is gone from C4 to about C9. We need to shore the wall, cut out the bad plate, put down new pressure treated 2x8 on sill seal with anchor bolts every 4 feet, and sister nine studs that have rotted from the bottom up.",
+    "amount": 11460,
+    "schedule_impact_days": 6,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

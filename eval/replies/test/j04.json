@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Faciiity     Ostrand Hollow Fire Station No. 2",
+    "value": "Ostrand Hollow Fire Station No. 2"
+  },
+  "contract_number": {
+    "quote": "Owncr's contract        OHF-23-02",
+    "value": "OHF-23-02"
+  },
+  "change_order_number": {
+    "quote": "Number       6",
+    "value": "6"
+  },
+  "date": {
+    "quote": "Datc         February 27, 2024",
+    "value": "2024-02-27"
+  },
+  "requested_by": {
+    "quote": "Initiatcd by            Wanda Kisk, clerk of the works",
+    "value": "Wanda Kisk"
+  },
+  "description": {
+    "quote": "5OIL IS TOO SOFT FOR THE SLAB AS DRAWN, SEE SOILS",
+    "value": "Thicken the apparatus bay slab from 8 to 12 inches, add a second mat of No. 5 bars and 6 inches more stone, because the soil is too soft for the slab as drawn."
+  },
+  "amount": {
+    "quote": "Nct increase to the contract pricc                                  $21,680.00",
+    "value": 21680
+  },
+  "schedule_impact_days": {
+    "quote": "Timc          5 calendar days added.",
+    "value": 5
+  },
+  "approval_status": {
+    "quote": "EXECUTED             both copics back in our office 3/4/24    KL",
+    "value": "approved"
+  }
+}

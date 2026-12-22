@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "Sub Agreement No.: 2477-230",
+    "value": "2477-230"
+  },
+  "change_order_number": {
+    "quote": "CHANGE REQUEST No. 18",
+    "value": "18"
+  },
+  "date": {
+    "quote": "Request date: 9 Jan 2025",
+    "value": "2025-01-09"
+  },
+  "requested_by": {
+    "quote": "Proposed by: Zellmark Controls",
+    "value": "Zellmark Controls"
+  },
+  "description": {
+    "quote": "Replace the twelve wired zone sensors on levels 2 and 3 with wireless sensors.",
+    "value": "Replace the twelve wired zone sensors on levels 2 and 3 with wireless sensors. The ceilings are already closed and fishing new cable would mean cutting drywall in finished rooms."
+  },
+  "amount": {
+    "quote": "NET ADD = 3,942.40",
+    "value": 3942.4
+  },
+  "schedule_impact_days": {
+    "quote": "Days added to schedule = 6",
+    "value": 6
+  },
+  "approval_status": {
+    "quote": "(X) Reject",
+    "value": "rejected"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "J0b title:         Sallow Ridqe Credit Union, Tarrowby Branch",
+    "value": "Sallow Ridge Credit Union, Tarrowby Branch"
+  },
+  "contract_number": {
+    "quote": "Contract ref.      5120-GC",
+    "value": "5120-GC"
+  },
+  "change_order_number": {
+    "quote": "CHANGE DIRECTlVE        n0. 15",
+    "value": "15"
+  },
+  "date": {
+    "quote": "Day 0f issue:   12 Novernber 2024",
+    "value": "2024-11-12"
+  },
+  "requested_by": {
+    "quote": "Request rnade by Priya Rarnsundar, branch rnanager, during the walk 0n Novernber 7.",
+    "value": "Priya Ramsundar"
+  },
+  "description": {
+    "quote": "Move the night deposit box from the east wall to the drive-up lane and run new conduit to it",
+    "value": "Move the night deposit box from the east wall to the drive-up lane and run new conduit to it, so that members no longer have to cross the driveway on foot."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "Contractor          _______________________     ________",
+    "value": "pending"
+  }
+}

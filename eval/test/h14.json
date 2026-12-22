@@ -1,0 +1,15 @@
+{
+  "style": "homeowners board meeting minutes",
+  "expected": {
+    "project_name": "Clubhouse Pool Deck Replacement",
+    "contract_number": "2024-02",
+    "change_order_number": "1",
+    "date": "2024-09-09",
+    "requested_by": "Weldrake Sitework LLC",
+    "description": "When the old deck was broken out it turned out that the drain line under the shallow end is crushed for most of its length. Weldrake Sitework LLC has asked to replace 85 feet of it with new PVC pipe before any concrete goes back.",
+    "amount": 13965,
+    "schedule_impact_days": 21,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

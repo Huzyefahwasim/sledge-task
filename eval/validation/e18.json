@@ -1,0 +1,15 @@
+{
+  "style": "voided change order with emails",
+  "expected": {
+    "project_name": "West Dellbrook Township Recreation Center Locker Rooms",
+    "contract_number": "WDT-118-23",
+    "change_order_number": "10",
+    "date": null,
+    "requested_by": null,
+    "description": "Furnish ventilated steel lockers in the team rooms in place of the phenolic lockers specified, same count and same layout. The specified lockers are on back order.",
+    "amount": 0,
+    "schedule_impact_days": 0,
+    "approval_status": "void"
+  },
+  "problem": null
+}

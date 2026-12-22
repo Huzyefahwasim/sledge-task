@@ -1,0 +1,15 @@
+{
+  "style": "library wing change order form",
+  "expected": {
+    "project_name": "Pellwick Free Library Children's Wing",
+    "contract_number": "PFL-2023-07",
+    "change_order_number": "4",
+    "date": "2024-06-11",
+    "requested_by": null,
+    "description": "Remove and replace two rotted roof beams above the story room, uncovered when the plaster ceiling came down. Includes shoring, new laminated beams on the existing pockets and patching of the deck.",
+    "amount": 17940,
+    "schedule_impact_days": 9,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "project system comment notification email",
+  "expected": {
+    "project_name": "Tamsin Court Parking Deck",
+    "contract_number": "7740-02",
+    "change_order_number": "15",
+    "date": "2025-07-14",
+    "requested_by": "Imre Kovalenko",
+    "description": "Imre Kovalenko, the owner's engineer, asked us to take the traffic coating off level 1 and use the same penetrating sealer as the ramps. Level 1 sits on the ground, so he doesn't see a reason to pay for waterproofing there.",
+    "amount": -21350,
+    "schedule_impact_days": 0,
+    "approval_status": "void"
+  },
+  "problem": "The credit is stated as 21,350 but the three lines under it add up to 20,450."
+}

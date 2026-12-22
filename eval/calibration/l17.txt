@@ -1,0 +1,35 @@
+CM0450R              CONTRACT MODIFICATION - SINGLE RECORD               PAGE   1
+RUN 2025/07/04 05:58             OPER 0271             CURR CAD         REGION 40
+
+PROJ NAME . . . . . . :  HARBINGER RIDGE WATER TREATMENT PLANT
+PROJ ID . . . . . . . :  40-1182
+CONTR NO  . . . . . . :  C40-1182-03
+VENDOR  . . . . . . . :  008814 LOCHGARROW MECHANICAL LTD
+MOD NO  . . . . . . . :  0007
+MOD DATE  . . . . . . :  2025/06/30
+CHG INITIATOR . . . . :  S. MACKILLOP
+REASON CD . . . . . . :  22
+REMARKS . . . . . . . :
+
+  LN    COST CD     GL ACCT            AMOUNT
+  001   15-2100     5410.40         9 460.00 CR
+  002   15-4400     5410.40         3 400.00 CR
+                                 --------------
+  NET CHG THIS MOD                 12 860.00 CR
+
+ORIG CONTR VALUE . . . . . . . . . . . . . .    1 284 500.00
+MODS 0001 THRU 0006 NET  . . . . . . . . . .       38 215.50
+CONTR VALUE BEFORE THIS MOD  . . . . . . . .    1 322 715.50
+CONTR VALUE AFTER THIS MOD . . . . . . . . .    1 309 585.50
+HOLDBACK PCT . . . . . . . . . . . . . . . .           10.00
+PAID TO DATE . . . . . . . . . . . . . . . .      702 118.25
+
+TIME CHG  . . . . . . :  NIL
+COMPL DATE  . . . . . :  2025/12/19
+APPR STAT . . . . . . :  APPROVED
+APPR DATE . . . . . . :  2025/07/02
+APPR LVL  . . . . . . :  3 OF 3
+PO NO . . . . . . . . :  4500-88213
+PRINT CNT . . . . . . :  2
+
+*** END OF REPORT ***

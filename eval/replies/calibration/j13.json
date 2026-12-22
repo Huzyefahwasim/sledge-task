@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Proj: Umberfield lnfirmary Central Plant Upgrade",
+    "value": "Umberfield Infirmary Central Plant Upgrade"
+  },
+  "contract_number": {
+    "quote": "Contr. # UMl-4402-M",
+    "value": "UMI-4402-M"
+  },
+  "change_order_number": {
+    "quote": "PCO 031",
+    "value": "PCO 031"
+  },
+  "date": {
+    "quote": "Dt. 04/28/2025",
+    "value": "2025-04-28"
+  },
+  "requested_by": {
+    "quote": "Submi tted by: lvo Brandt",
+    "value": "Ivo Brandt"
+  },
+  "description": {
+    "quote": "Re-route 8 incb cbilled water main around the new elevator pit, with 4 sbutoff valves",
+    "value": "Re-route 8 inch chilled water main around the new elevator pit, with 4 shutoff valves and insulation on the new run. The pit was moved by Bulletin 12 after our pipe drawings were released."
+  },
+  "amount": {
+    "quote": "TOTAL PCO 031    $40,086.33",
+    "value": 40086.33
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "WITHDRAWN 06/02/2025",
+    "value": "void"
+  }
+}

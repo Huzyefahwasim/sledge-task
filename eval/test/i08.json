@@ -1,0 +1,15 @@
+{
+  "style": "rejected request with email on top",
+  "expected": {
+    "project_name": "Quarrel Creek Business Park Phase 1",
+    "contract_number": "CW-26-014-02",
+    "change_order_number": "RCO-15",
+    "date": "2026-05-11",
+    "requested_by": "Cutbank Hollow Excavating, Inc.",
+    "description": "Rock was hit at 6 feet in the storm sewer trench between MH-3 and MH-5. Break it out with a hoe ram, haul it off and bed the pipe in imported stone.",
+    "amount": 31240.78,
+    "schedule_impact_days": null,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

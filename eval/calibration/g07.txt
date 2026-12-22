@@ -1,0 +1,44 @@
+WESTERING STATE UNIVERSITY                                          CHANGE ORDER REQUEST
+Capital Projects Office, 31 Kiln House
+                                                                    COR-0022
+
+TO:     Gwendolyn Amsel, Capital Projects                  Request dated:  03/05/2025
+FROM:   Vosskamp Mechanical Services                       Phone:  555-016-3381
+
+Building and work        Ostrander Hall Lab Renovation
+Rooms                    210 to 224
+University agreement     WES-CP-7306
+Building number          118
+Budget center            55-4410
+
+We request the following change:
+
+   Upsize the exhaust duct serving fume hoods 4 through 9 from 10 inch to 12 inch and furnish a larger
+   fan. The hood submittal shows 1,150 cfm for each hood and the drawings were sized for 800.
+
+Breakdown
+   Sheet metal, 96 LF duct and fittings                   14,380.00
+   Fan EF-6, upgrade                                       8,925.00
+   Controls and air balance                                3,100.00
+   Bond at 2 percent                                         528.10
+   Amount requested, time and material, not to exceed    $26,933.10
+
+Contract time
+   [X] No added time is requested
+   [ ] Added time is requested: ______ days
+
+For the contractor:   Dale Winstrom      3/5/25
+
+--------------------------------------------------------------------------------------------------
+UNIVERSITY RESPONSE                                              responce due in 15 days
+
+   [ ] Agreed, change order to follow
+   [ ] Agreed in part, see remarks
+   [X] Not agreed
+
+Remarks: The hood airflow is in spec section 11 53 13, which every bidder had before the bid date of
+10/8/24. This is contract scope. Request denied in full.
+
+   Gwendolyn Amsel, Project Manager         3/19/25
+
+CPO-14                                                                                    1 of 1

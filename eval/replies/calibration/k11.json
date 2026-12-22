@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Name of project Ellory Court Senior Residences Elevator Modernization",
+    "value": "Ellory Court Senior Residences Elevator Modernization"
+  },
+  "contract_number": {
+    "quote": "Lift contract no. ECR-3307",
+    "value": "ECR-3307"
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER: 009",
+    "value": "9"
+  },
+  "date": {
+    "quote": "Date raised 21-JAN-2026",
+    "value": "2026-01-21"
+  },
+  "requested_by": {
+    "quote": "Put forward by Brannoch Lift Company",
+    "value": "Brannoch Lift Company"
+  },
+  "description": {
+    "quote": "Line both cabs with brushed stainless steel wall panels in place of the plastic laminate panels.",
+    "value": "Line both cabs with brushed stainless steel wall panels in place of the plastic laminate panels. Walkers and carts chip laminate at the corners and it cannot be patched."
+  },
+  "amount": {
+    "quote": "Added by this change 26,480.00",
+    "value": 26480.0
+  },
+  "schedule_impact_days": {
+    "quote": "None added. The panels go in while the cars are already down.",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "( X ) refused",
+    "value": "rejected"
+  }
+}

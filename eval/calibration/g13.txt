@@ -1,0 +1,119 @@
+ELLSMOOR COUNTY HIGHWAY COMMISSION                                                 Page 1 of 3
+Bridge Section                                                              Form BR-40 (7/21)
+
+
+                              ORDER FOR CHANGED WORK
+
+
+Contract #                  Order no.            Order dated               Change proposed by
+H-5528                      9                    April 3, 2024             Marchbank Bridge Company
+
+Work under contract
+Route 47 Bridge over Nettle Creek, Deck and Pier Rehabilitation
+
+Contractor and address                           Bids opened               Notice to proceed
+Marchbank Bridge Company                         June 14, 2023             August 7, 2023
+PO Box 318, Kilder
+
+Design consultant                                Stream permit             Commission project no.
+Halloran Teague Structures                       SP-2023-114               47-0093-R
+
+
+1. CHANGED WORK
+
+Extend the 22 steel H piles at Pier 2 by 15 feet each and splice them. The piles did not reach the
+required bearing at the plan tip elevation.
+
+The temporary shoring bent at Pier 2 is deleted because the new driving sequence does not need it. Pier 1
+and both abutments are not affected.
+
+Reference: Contractor letter MB-061 of March 21, 2024; pile driving logs of March 12 to 14, 2024; revised
+sheets S-11 and S-12.
+
+
+2. PRICE OF THIS ORDER
+
+Line     Work                                    Quantity     Unit          Price             Total
+9.01     HP12x53 pile, furnish and drive              330     LF            64.00         21,120.00
+9.02     Pile splice, welded                           22     EA           585.00         12,870.00
+9.03     Dynamic pile analisys                          4     EA         1,900.00          7,600.00
+9.04     Crane standby                                 38     HR           412.50         15,675.00
+9.05     Delete temporary shoring bent                  1     LS        -6,400.00         -6,400.00
+
+                                                       Added to contract                 $50,865.00
+
+The Contractor first asked for $58,290.00 in letter MB-061. Crane standby was cut from 56 hours to 38 after
+the logs were checked.
+
+Form BR-40                                                               Contract H-5528, Order 9
+                                                                                      Page 2 of 3
+
+3. CONTRACT AMOUNT
+
+     Order      Amount                    Order      Amount
+     1          12,400.00                 5               0.00
+     2          -3,118.20                 6          27,306.45
+     3          44,950.00                 7         -15,000.00
+     4           8,775.00                 8           6,219.00
+
+     a. Amount bid                                                        $3,206,915.75
+     b. Orders 1 through 8                                                   $81,532.25
+     c. Amount before this order (a + b)                                  $3,288,448.00
+     d. This order                                                           $50,865.00
+     e. Amount after this order (c + d)                                   $3,339,313.00
+     f. All orders as a share of the amount bid                           4.13 percent
+
+
+4. TIME
+
+     Completion date in the contract                                      July 26, 2024
+     Calendar days added by orders 1 through 8                            35
+     Completion date before this order                                    August 30, 2024
+     Calendar days added by this order                                    24
+     Completion date after this order                                     September 13, 2024
+
+The Contractor asked for 31 calendar days. The Commission reviewed the schedule update of March 25 and
+found 24 calendar days on the critical path.
+
+
+5. WHERE THE MONEY COMES FROM
+
+     Fund                              Share                 Amount
+     Bridge improvement fund           80 percent            40,692.00
+     County match                      20 percent            10,173.00
+                                                             50,865.00
+
+
+6. CONDITIONS THAT GO WITH THIS ORDER
+
+6.1  The Contractor does the added work under the same specifications as the rest of the contract, unless a
+     revised sheet says otherwise.
+6.2  No pile is cut off until the inspector has recorded the final blow count.
+6.3  No work takes place in the stream between October 15 and March 1, see permit SP-2023-114.
+6.4  One lane of Route 47 stays open in each direction from 6:00 am to 7:00 pm. Flaggers are part of bid
+     item 22 and are not paid again here.
+6.5  Welders on the pile splices must hold a current certificate. Copies go to the resident engineer
+     before the first splice.
+6.6  Retainage is held at 5 percent on this order, the same as on the base bid.
+6.7  The price and days in this order settle everything the Contractor may claim for the Pier 2 pile
+     lengths.
+
+Form BR-40                                                               Contract H-5528, Order 9
+                                                                                      Page 3 of 3
+
+7. SIGNATURES
+
+The people below have read this order and agree to it.
+
+     Contractor                    /s/ Lucille Marchbank, President                     April 8, 2024
+     Resident engineer             /s/ Tobiah Renfrew, P.E.                             April 9, 2024
+     Commission bridge engineer    /s/ Sunniva Dahl-Okafor, P.E.                        April 11, 2024
+     Commission chair              /s/ Everett Quimby-Shaw                              April 17, 2024
+
+Funds are available for this order.
+
+     County comptroller            /s/ Marisela Thackeray                               April 17, 2024
+
+
+FOR COMMISSION USE
+     Entered in ledger: 4/18/24           Voucher group: 2217           Sent to contractor: 4/19/24

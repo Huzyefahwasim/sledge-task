@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "harbor project Tidewrack Marina Fuel Dock Replacement",
+    "value": "Tidewrack Marina Fuel Dock Replacement"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "c/o number 4R1 (takes the place of 4)",
+    "value": "4R1"
+  },
+  "date": {
+    "quote": "order date 11-06-2025",
+    "value": "2025-11-06"
+  },
+  "requested_by": {
+    "quote": "request made by Oarsby Marine Construction",
+    "value": "Oarsby Marine Construction"
+  },
+  "description": {
+    "quote": "Move the finish date for nine days lost to wind and high water and eight days lost waiting for pilings. No work is added or taken out.",
+    "value": "Move the finish date for nine days lost to wind and high water and eight days lost waiting for pilings. No work is added or taken out."
+  },
+  "amount": {
+    "quote": "money no change, price stays $946,200.00",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "time 17 calendar days added",
+    "value": 17
+  },
+  "approval_status": {
+    "quote": "signed, harbor Hesper Lovage 11-13-2025",
+    "value": "approved"
+  }
+}

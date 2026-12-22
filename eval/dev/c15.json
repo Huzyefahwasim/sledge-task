@@ -1,0 +1,15 @@
+{
+  "style": "home remodel change with credit",
+  "expected": {
+    "project_name": "Tarrow Kitchen and Mudroom",
+    "contract_number": null,
+    "change_order_number": "2",
+    "date": "2025-04-22",
+    "requested_by": "Linnet Tarrow",
+    "description": "We will not build the window seat in the mudroom. Linnet wants to keep the old bench, so we will sand it and paint it to match the new cabinets.",
+    "amount": -2470,
+    "schedule_impact_days": -3,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

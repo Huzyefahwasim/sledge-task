@@ -1,0 +1,15 @@
+{
+  "style": "kitchen remodeler change sheet",
+  "expected": {
+    "project_name": "Santiso kitchen + mudroom",
+    "contract_number": null,
+    "change_order_number": "3",
+    "date": "2024-01-09",
+    "requested_by": "June Santiso",
+    "description": "Pot filler over the range (June saw one at her sister's), green glazed tile instead of the white, take out the standard faucet that was in the bid.",
+    "amount": 1575,
+    "schedule_impact_days": 2,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

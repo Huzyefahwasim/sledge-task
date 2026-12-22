@@ -1,0 +1,15 @@
+{
+  "style": "long subcontract amendment with exhibit",
+  "expected": {
+    "project_name": "Corliss Point Ferry Terminal",
+    "contract_number": "2214-07",
+    "change_order_number": "3",
+    "date": "2026-02-03",
+    "requested_by": null,
+    "description": "Sparrow will run a second shift and Saturday crews on the ticket hall level so that the lighting and fire alarm rough-in is done before the ceiling grid goes up.",
+    "amount": 16075,
+    "schedule_impact_days": -10,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

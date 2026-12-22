@@ -1,0 +1,15 @@
+{
+  "style": "superintendent's handwritten weekly notes",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "6",
+    "date": null,
+    "requested_by": "Pete Vandermolen",
+    "description": "wants both skylights over the stair OUT, says every one he ever had leaked. no skylights, no curbs, no flashing, frame the 2 openings solid + shingle over",
+    "amount": -3725,
+    "schedule_impact_days": -2,
+    "approval_status": null
+  },
+  "problem": null
+}

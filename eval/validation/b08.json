@@ -1,0 +1,15 @@
+{
+  "style": "letter denying a change request",
+  "expected": {
+    "project_name": "Veltham Pump Station No. 2 Upgrade",
+    "contract_number": "WU-2023-44",
+    "change_order_number": "9",
+    "date": "2024-10-02",
+    "requested_by": "Lindgaard Excavating",
+    "description": "Break out rock with a hoe ram below elevation 412 at the new wet well. The rock is harder than you expected from the borings and the excavator you have on site could not rip it.",
+    "amount": 18750,
+    "schedule_impact_days": 12,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

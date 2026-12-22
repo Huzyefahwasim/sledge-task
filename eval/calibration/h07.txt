@@ -1,0 +1,58 @@
+#marrowbrook-kitchen        channel log, copied to the job folder
+
+---------------- Thursday, July 25, 2024 ----------------
+
+Juno Albrecht  10:02 AM
+new one for Marrowbrook Manor Kitchen Remodel
+
+Juno Albrecht  10:03 AM
+Clyde Ferrante, their chef, asked us for a floor drain and a trench grate in front of the new tilt kettle. when they dump the kettle the water runs straight across to the dish line
+
+Teo Marchbank  10:05 AM
+thats not on the drawings??
+
+Juno Albrecht  10:06 AM
+nope. the kettle came in with the last addendum and nobody drew a drain for it
+
+Teo Marchbank  10:07 AM
+ok so thats change order seven. six was the walk in box, 12,760, and that one is done and paid
+
+Juno Albrecht  10:07 AM
+yes seven, on contract 24-0093
+
+Teo Marchbank  10:09 AM
+what am i putting for cost
+
+Juno Albrecht  10:11 AM
+leave it empty. Hexcombe Plumbing has not priced it. the guy said "maybe five" on the phone and i am not writing that down as a price
+
+Teo Marchbank  10:12 AM
+and time
+
+Juno Albrecht  10:12 AM
+empty too. depends if they make us scan the slab first, could be nothing could be a week
+
+Priscilla Ondaway  10:15 AM
+can somebody move the lift, its blocking the loading door again
+
+Teo Marchbank  10:16 AM
+on it
+
+Teo Marchbank  10:24 AM
+/log change
+
+log helper  APP  10:24 AM
+Saved to the Marrowbrook change log
+    #7   opened 7/25/2024
+    what      floor drain and trench grate at tilt kettle
+    who wants it      C. Ferrante
+    cost
+    days
+    where it stands      not sent to the client yet, needs a price and their signature
+Plumbing allowance left on this job: 9,500.00
+
+Juno Albrecht  10:31 AM
+thanks. i will send it over to them when Hexcombe gets back to me
+
+Priscilla Ondaway  10:44 AM
+lunch truck is here at 11:30 today not 12

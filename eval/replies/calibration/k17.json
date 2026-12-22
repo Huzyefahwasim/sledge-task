@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "job title | Greyholt Data Hall 2 Cooling Retrofit",
+    "value": "Greyholt Data Hall 2 Cooling Retrofit"
+  },
+  "contract_number": {
+    "quote": "agreement id | GH2-MEP-04",
+    "value": "GH2-MEP-04"
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "issued | August 20, 2026",
+    "value": "2026-08-20"
+  },
+  "requested_by": {
+    "quote": "Please write a change order that takes CRAC 6 out of the job.",
+    "value": "Cormac Whitlow"
+  },
+  "description": {
+    "quote": "text | Take out cooling unit CRAC 6 with its pipe, drain and power.",
+    "value": "Take out cooling unit CRAC 6 with its pipe, drain and power. The tenant is leaving rack row F empty, so the heat it was sized for will not be there."
+  },
+  "amount": {
+    "quote": "credit to owner | $18,300.00",
+    "value": -18300.0
+  },
+  "schedule_impact_days": {
+    "quote": "finish | one week earlier",
+    "value": -7
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

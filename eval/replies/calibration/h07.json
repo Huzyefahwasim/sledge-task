@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "new one for Marrowbrook Manor Kitchen Remodel",
+    "value": "Marrowbrook Manor Kitchen Remodel"
+  },
+  "contract_number": {
+    "quote": "on contract 24-0093",
+    "value": "24-0093"
+  },
+  "change_order_number": {
+    "quote": "ok so thats change order seven.",
+    "value": "7"
+  },
+  "date": {
+    "quote": "#7   opened 7/25/2024",
+    "value": "2024-07-25"
+  },
+  "requested_by": {
+    "quote": "Clyde Ferrante, their chef, asked us for a floor drain and a trench grate",
+    "value": "Clyde Ferrante"
+  },
+  "description": {
+    "quote": "asked us for a floor drain and a trench grate in front of the new tilt kettle. when they dump the kettle the water runs straight across to the dish line",
+    "value": "Floor drain and trench grate at the tilt kettle. When they dump the kettle the water runs straight across to the dish line."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "not sent to the client yet, needs a price and their signature",
+    "value": "pending"
+  }
+}

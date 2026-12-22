@@ -1,0 +1,15 @@
+{
+  "style": "town water main change order",
+  "expected": {
+    "project_name": "Larkspur Avenue Water Main Replacement",
+    "contract_number": "WD-2024-31",
+    "change_order_number": "3",
+    "date": "2025-03-11",
+    "requested_by": "Varnell Oster Excavating",
+    "description": "Move 140 linear feet of the new 8 inch water main to the north side of the street between hydrants 4 and 5, because the line as staked runs over a gas main that was not on the plans.",
+    "amount": 18742.50,
+    "schedule_impact_days": 6,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

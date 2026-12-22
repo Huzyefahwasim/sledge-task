@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Project  title     0ld Ferry R oad  Culv ert  Replace ment",
+    "value": "Old Ferry Road Culvert Replacement"
+  },
+  "contract_number": {
+    "quote": "Contract    RD-1187-B",
+    "value": "RD-1187-B"
+  },
+  "change_order_number": {
+    "quote": "M0d. n0.    10",
+    "value": "10"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "Change  proposed  by     Norma  Krantz,   res ident  engin eer",
+    "value": "Norma Krantz"
+  },
+  "description": {
+    "quote": "Peat  was  found  be l0w  the  east  head wall  that  the  borings  did  n0t  show.",
+    "value": "Peat was found below the east headwall that the borings did not show. This modification pays for undercutting to firm clay, stone backfill over fabric and longer steel sheeting."
+  },
+  "amount": {
+    "quote": "N et  add  this  rnodification     $ 43,589.00",
+    "value": 43589.0
+  },
+  "schedule_impact_days": {
+    "quote": "Working  days         90  at  award           8  added  by  this  modification",
+    "value": 8
+  },
+  "approval_status": {
+    "quote": "APPROVED,  county  engineer          Glen  Motter                  10/11/23",
+    "value": "approved"
+  }
+}

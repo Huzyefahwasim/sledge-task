@@ -1,0 +1,88 @@
+EELWICK HARBOUR TRUST
+Engineer's Office, The Old Ice House, Eelwick Quay                  555-0153
+
+24/02/2026                                                     ref. E/22/206
+
+Hartsedge Marine Works
+Slipway 3, Eelwick
+
+FCO 018, Berth 2 fenders
+
+Dear Sirs,
+
+The Trust has looked at FCO 018 and refuses it. Twelve piles of the right length
+have turned up at Coldspar Timber for 1,610.00 each, against 1,450.00 in the
+tender. The Trust will pay the extra 160.00 a pile, 1,920.00 in all, from the
+materials allowance of 8,000.00. No change order is needed for that.
+
+Please carry on in timber as drawn. The form is returned with this letter. A copy
+of FCO 017, which was agreed in January and is not affected, is at the back for
+your file.
+
+Yours faithfully,
+
+Isolde Farrant
+Trust Engineer
+FIELD CHANGE ORDER
+
+                      * *  REFUSED  24/02/2026  I.F.  * *
+
+FCO 018                                                  Given on 09/02/2026
+Under Contract EHT-2231, Eelwick Ferry Landing Berth 2 Fender Renewal
+
+Contractor          Hartsedge Marine Works
+Prepared by         N. Osei-Lund
+Drawing             B2-104 rev C
+
+Particulars
+   Use steel pipe piles with rubber sleeves in place of the twelve timber fender
+   piles at Berth 2. The mill that priced the timber no longer cuts the length
+   shown on the drawing.
+
+Cost
+   12  steel pipe piles                   4,150.00          49,800.00
+   12  rubber sleeves                       875.00          10,500.00
+   12  driving shoes                        300.00           3,600.00
+   12  timber piles left out             (1,450.00)        (17,400.00)
+       Net cost                                             46,500.00
+
+Price of the works
+       now                                               1,154,750.00
+       with this FCO                                     1,201,250.00
+
+Programme effect
+   15 working days longer, all of it waiting for steel
+
+Engineer       (   ) agreed      ( X ) refused       I. Farrant     24/02/2026
+STANNERY TUBE & PILE                         offer 90-1177          26/01/2026
+for: Hartsedge Marine Works, Eelwick
+
+   12   pipe pile 323.9 x 12.7, 14 m, coated     3,480.00        41,760.00
+    1   barge to Eelwick Quay                                     2,900.00
+                                                                 ---------
+                                                                 44,660.00
+
+   Ready 15 working days from order. Offer closes 17/02/2026.
+   Tax is not included. Offloading by others.
+FIELD CHANGE ORDER                                           (copy for file)
+
+FCO 017                                                  Given on 14/01/2026
+Under Contract EHT-2231, Eelwick Ferry Landing Berth 2 Fender Renewal
+
+Contractor          Hartsedge Marine Works
+Prepared by         N. Osei-Lund
+
+Particulars
+   Leave out the second coat of tar on the landward face of the wall.
+
+Cost
+       Net cost                                             (2,400.00)
+
+Price of the works
+       before                                            1,157,150.00
+       now                                               1,154,750.00
+
+Programme effect
+   2 working days shorter
+
+Engineer       ( X ) agreed      (   ) refused       I. Farrant     21/01/2026

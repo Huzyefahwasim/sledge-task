@@ -1,0 +1,25 @@
+Change Order Worksheet
+CO No.	4R1
+Replaces	CO 4 (net -21,340.00)
+Job Title	Junebrook Flats Office Park Building 2
+Our Contract #	77-1180
+At the request of	Ashby Crandall Properties
+
+Change	Take the brick veneer off the east and south walls and put up metal panel instead. Panel goes up faster than brick and the scaffold can come down early.
+
+Line	Item	Qty	Unit	Unit cost	Line total
+1	Delete face brick	-3,850	SF	21.40	-82,390.00
+2	Delete ties, flashing and weeps	-3,850	SF	2.15	-8,277.50
+3	Add metal panel	3,850	SF	16.90	65,065.00
+4	Add girts and hat channel	3,850	SF	3.35	12,897.50
+5	Scaffold off early	-1	LS	6,200.00	-6,200.00
+				Lines 1 to 5	-18,905.00
+				Fee 4%	-756.20
+				Net change	-19,661.20
+
+Calendar days	-14
+Completion, old	09/19/2025
+Completion, new	08/29/2025
+
+Contract before	4,377,215.00
+Contract after	4,357,553.80

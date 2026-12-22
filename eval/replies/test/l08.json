@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "WORK ORDER FOR   Dalloway Hall Re-Roof, North Wing       BLDG  014",
+    "value": "Dalloway Hall Re-Roof, North Wing"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "WORK ORDER REVISION NO. 2",
+    "value": "2"
+  },
+  "date": {
+    "quote": "REV DATE  6-17-2025",
+    "value": "2025-06-17"
+  },
+  "requested_by": {
+    "quote": "ASKED FOR BY  Dot Ramsdell",
+    "value": "Dot Ramsdell"
+  },
+  "description": {
+    "quote": "Leave the old copper gutters on the north wing and delete the new aluminum gutters.",
+    "value": "Leave the old copper gutters on the north wing and delete the new aluminum gutters."
+  },
+  "amount": {
+    "quote": "rev 2, this one                    (3,180.00)",
+    "value": -3180.0
+  },
+  "schedule_impact_days": {
+    "quote": "Vendor gives back 4 working days.",
+    "value": -4
+  },
+  "approval_status": {
+    "quote": "Vendor   N. Vaskelis  /s/    6-18-2025",
+    "value": "approved"
+  }
+}

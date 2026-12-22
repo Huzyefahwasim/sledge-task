@@ -1,0 +1,15 @@
+{
+  "style": "short email asking for change",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "3",
+    "date": "2025-07-14",
+    "requested_by": "Odalys Brandt",
+    "description": "Please paint the corridor doors dark blue instead of light grey, the tenant has picked a new colour scheme and the grey clashes with it.",
+    "amount": 0,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

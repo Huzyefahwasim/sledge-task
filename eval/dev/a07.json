@@ -1,0 +1,15 @@
+{
+  "style": "airport authority draft contract modification",
+  "expected": {
+    "project_name": "Taxiway Charlie Lighting and Signage Rehab",
+    "contract_number": "CRA-C-2209",
+    "change_order_number": "7A",
+    "date": "2025-01-14",
+    "requested_by": "Airfield Operations",
+    "description": "Replace 22 additional taxiway edge light bases between connectors C2 and C4 and furnish LED fixtures to match. The existing base cans were found cracked and full of water when the old fixtures were pulled.",
+    "amount": 57271.00,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

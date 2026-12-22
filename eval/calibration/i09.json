@@ -1,0 +1,15 @@
+{
+  "style": "long potential change order breakdown",
+  "expected": {
+    "project_name": "Pennick Harbor Ferry Terminal Upgrades",
+    "contract_number": "PHF-2025-003",
+    "change_order_number": "PCO 023",
+    "date": "2026-05-21",
+    "requested_by": "Nils Averbeck",
+    "description": "When the old ticket counter came out, the wall behind it turned out to hold the main conduits for the fire alarm and the gate controls, so it cannot be removed as drawn. This change builds a furred chase to keep the conduits, moves the new ticket counter 3 feet east and patches the terrazzo where the counter moved.",
+    "amount": 55927.75,
+    "schedule_impact_days": 10,
+    "approval_status": "pending"
+  },
+  "problem": "The contract sum if this PCO goes through is printed as 8,684,331.15, but 8,628,385.40 plus 55,927.75 is 8,684,313.15."
+}

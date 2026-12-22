@@ -1,0 +1,15 @@
+{
+  "style": "county road contract change slip",
+  "expected": {
+    "project_name": "Stagecoach Rd Culverts",
+    "contract_number": "RD-5518",
+    "change_order_number": "11",
+    "date": null,
+    "requested_by": "Wade Purcell",
+    "description": "Use the two concrete box units already in the county yard instead of the 36 inch metal pipe on the bid form.",
+    "amount": 0,
+    "schedule_impact_days": 0,
+    "approval_status": null
+  },
+  "problem": null
+}

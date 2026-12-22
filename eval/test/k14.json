@@ -1,0 +1,15 @@
+{
+  "style": "dental office email and form",
+  "expected": {
+    "project_name": "Fenwether Dental Suite 210 Fit-Out",
+    "contract_number": null,
+    "change_order_number": "2",
+    "date": "2026-09-02",
+    "requested_by": "Amabel Rourke",
+    "description": "Take out the half wall at the front desk and put in a glass wall with a sliding door, so patients in the waiting room cannot hear the phone calls.",
+    "amount": null,
+    "schedule_impact_days": 10,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

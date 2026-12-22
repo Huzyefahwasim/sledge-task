@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "The Works               Wrackmoor Quay Flood Wall and Slipway repairs",
+    "value": "Wrackmoor Quay Flood Wall and Slipway repairs"
+  },
+  "contract_number": {
+    "quote": "Contract Ref            TEL/CW/2231",
+    "value": "TEL/CW/2231"
+  },
+  "change_order_number": {
+    "quote": "No. 07",
+    "value": "7"
+  },
+  "date": {
+    "quote": "Date of Order           04/06/2025",
+    "value": "2025-06-04"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Break out and recast 14 lin m of the existing toe beam between ch. 62 and ch. 76, where trial pits showed the old concrete to be undermined and the reinforcement exposed.",
+    "value": "Break out and recast 14 lin m of the existing toe beam between ch. 62 and ch. 76, where trial pits showed the old concrete to be undermined and the reinforcement exposed."
+  },
+  "amount": {
+    "quote": "Value of this Variation, addition                           26,568.08",
+    "value": 26568.08
+  },
+  "schedule_impact_days": {
+    "quote": "3 weeks granted with this Order.",
+    "value": 21
+  },
+  "approval_status": {
+    "quote": "Contract Administrator     C. Rundle  (signed)     04/06/2025",
+    "value": "approved"
+  }
+}

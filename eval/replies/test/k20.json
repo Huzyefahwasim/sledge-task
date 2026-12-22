@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "CO-15    9/22/26    contract 7740-R",
+    "value": "7740-R"
+  },
+  "change_order_number": {
+    "quote": "CO-15",
+    "value": "15"
+  },
+  "date": {
+    "quote": "CO-15    9/22/26    contract 7740-R",
+    "value": "2026-09-22"
+  },
+  "requested_by": {
+    "quote": "Wenna Castellane asked for it.",
+    "value": "Wenna Castellane"
+  },
+  "description": {
+    "quote": "Swap the lobby floor tile from Moorland Grey to Moorland Sand.",
+    "value": "Swap the lobby floor tile from Moorland Grey to Moorland Sand. The grey is back ordered until December."
+  },
+  "amount": {
+    "quote": "Same price.",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "Takes 5 days off the schedule.",
+    "value": -5
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

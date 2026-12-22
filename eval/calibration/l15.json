@@ -1,0 +1,15 @@
+{
+  "style": "bilingual Spanish and English change order",
+  "expected": {
+    "project_name": "Mercado Tres Garzas Food Hall",
+    "contract_number": null,
+    "change_order_number": "5",
+    "date": null,
+    "requested_by": "Rigoberto Valdovinos",
+    "description": "Use gray porcelain tile in the dining area in place of the red clay tile. The clay tile is out of stock at the supplier until spring.",
+    "amount": 0,
+    "schedule_impact_days": 7,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

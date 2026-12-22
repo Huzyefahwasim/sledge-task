@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "no.   CO-014",
+    "value": "14"
+  },
+  "date": {
+    "quote": "dale    11/30/23",
+    "value": "2023-11-30"
+  },
+  "requested_by": {
+    "quote": "req. by     Thea  Marchett i",
+    "value": "Thea Marchett i"
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "[x] add    [ ] credit        am t   $  865.00",
+    "value": 865
+  },
+  "schedule_impact_days": {
+    "quote": "d ays   +  l   ( one )",
+    "value": 1
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

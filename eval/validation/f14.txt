@@ -1,0 +1,33 @@
+## Change Order 9A (replaces Change Order 9)
+
+| Development | Contract | Issue date | Put forward by | Builder |
+|:--|:--|:--|:--|:--|
+| Cobblers Yard Townhomes, Phase 3 | CYT 031 | May 22, 2025 | Hallam Priestley | Orrin Rusk Homes |
+
+> Change Order 9 of May 2, 2025 was priced from the wrong drawing set. It is void and nothing under it is payable. This change order stands in its place.
+
+### Work
+
+Pave the lane behind units 21 to 28 with permeable pavers in place of asphalt. The city storm water reviewer would not accept the extra runoff from asphalt.
+
+### Price (Canadian dollars, HST extra)
+
+| | 9 (void) | 9A (this one) |
+|---|--:|--:|
+| Pavers and bedding | 21,400.00 | 24,180.00 |
+| Underdrain | | 3,655.00 |
+| Less asphalt not used | (6,450.00) | (6,450.00) |
+| **Net add** | 14,950.00 | **21,385.00** |
+
+Contract before 9A was CAD 2,960,140.00. With 9A it is CAD 2,981,525.00.
+
+### Days
+
+6 working days are added. Working days are Monday to Friday.
+
+### Signed
+
+| For | Name | Signature | On |
+|---|---|---|---|
+| Owner | Beatriz Colquhoun | *B. Colquhoun* | May 27, 2025 |
+| Builder | Hallam Priestley | *H. Priestley* | May 23, 2025 |

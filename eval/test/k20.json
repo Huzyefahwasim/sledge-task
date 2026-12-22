@@ -1,0 +1,15 @@
+{
+  "style": "short forwarded tile change",
+  "expected": {
+    "project_name": null,
+    "contract_number": "7740-R",
+    "change_order_number": "15",
+    "date": "2026-09-22",
+    "requested_by": "Wenna Castellane",
+    "description": "Swap the lobby floor tile from Moorland Grey to Moorland Sand. The grey is back ordered until December.",
+    "amount": 0,
+    "schedule_impact_days": -5,
+    "approval_status": null
+  },
+  "problem": null
+}

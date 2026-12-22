@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Developrnent            Fallowrnere Court Senior Apartrnents",
+    "value": "Fallowmere Court Senior Apartments"
+  },
+  "contract_number": {
+    "quote": "Agreernent nurnber      2209-04",
+    "value": "2209-04"
+  },
+  "change_order_number": {
+    "quote": "Order 22",
+    "value": "22"
+  },
+  "date": {
+    "quote": "Made this 2nd day of May, 2023",
+    "value": "2023-05-02"
+  },
+  "requested_by": {
+    "quote": "Requesting party        Thornquist Door & Hardware",
+    "value": "Thornquist Door & Hardware"
+  },
+  "description": {
+    "quote": "Lever sets by the second listed rnaker rnay be used in place of the first, who O cann ot ship before Auqust.",
+    "value": "Lever sets by the second listed maker may be used in place of the first, who cannot ship before August. Finish and lock function are as specified. Doors 101 to 148, building C."
+  },
+  "amount": {
+    "quote": "COST EFFECT             None.  The price is the sarne.",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "CoMPLETlON DATE         N0t affected.",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "VOID  5/16/23    Replaced by Order 23,",
+    "value": "void"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "withdrawn potential change notice",
+  "expected": {
+    "project_name": "Henslow Crossing Retail Pads",
+    "contract_number": "HB-MS-5583",
+    "change_order_number": "PCN 12",
+    "date": "2026-06-04",
+    "requested_by": "Keiko Dunnavant",
+    "description": "The tenant drawings for pad C show a dropped soffit over the sales counter that is not on our set. Framing, drywall and six more downlights would be needed.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "void"
+  },
+  "problem": null
+}

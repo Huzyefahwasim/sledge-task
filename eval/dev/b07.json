@@ -1,0 +1,15 @@
+{
+  "style": "subcontractor letter proposing a credit",
+  "expected": {
+    "project_name": "Ashgrave Medical Plaza Third Floor Buildout",
+    "contract_number": "AMP-S-0914",
+    "change_order_number": "2",
+    "date": "2025-06-03",
+    "requested_by": "Ingrid Penhallow",
+    "description": "We propose to leave the welded sheet vinyl out of corridors 301 through 306 and lay the same carpet tile that is going in the offices. The vinyl is already down on the second floor and you can hear every cart go by from inside the exam rooms.",
+    "amount": -6215,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": "148,900 less the 6,215 credit is 142,685, but the letter gives the new subcontract total as 143,685."
+}

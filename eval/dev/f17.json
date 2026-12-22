@@ -1,0 +1,15 @@
+{
+  "style": "Contractor letter with refusal stamp",
+  "expected": {
+    "project_name": "Burrandool Creek Bridge Widening",
+    "contract_number": "C2291/04",
+    "change_order_number": "VR 19",
+    "date": "2025-08-06",
+    "requested_by": "Stuart Eddleston",
+    "description": "We ask for a variation for rock excavation at Abutment B. We have had to break out and cart away about 95 cubic metres of sandstone that sits well above the rock level shown on the bore logs of 19/03/2025, and none of it was in our tender quantity.",
+    "amount": 67450,
+    "schedule_impact_days": null,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

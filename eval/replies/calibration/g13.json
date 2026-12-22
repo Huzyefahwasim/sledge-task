@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Route 47 Bridge over Nettle Creek, Deck and Pier Rehabilitation",
+    "value": "Route 47 Bridge over Nettle Creek, Deck and Pier Rehabilitation"
+  },
+  "contract_number": {
+    "quote": "Contract # H-5528",
+    "value": "H-5528"
+  },
+  "change_order_number": {
+    "quote": "Order no. 9",
+    "value": "9"
+  },
+  "date": {
+    "quote": "Order dated April 3, 2024",
+    "value": "2024-04-03"
+  },
+  "requested_by": {
+    "quote": "Change proposed by Marchbank Bridge Company",
+    "value": "Marchbank Bridge Company"
+  },
+  "description": {
+    "quote": "Extend the 22 steel H piles at Pier 2 by 15 feet each and splice them. The piles did not reach the required bearing at the plan tip elevation.",
+    "value": "Extend the 22 steel H piles at Pier 2 by 15 feet each and splice them, because the piles did not reach the required bearing at the plan tip elevation. The temporary shoring bent at Pier 2 is deleted."
+  },
+  "amount": {
+    "quote": "Added to contract $50,865.00",
+    "value": 50865.0
+  },
+  "schedule_impact_days": {
+    "quote": "Calendar days added by this order 24",
+    "value": 24
+  },
+  "approval_status": {
+    "quote": "Contractor /s/ Lucille Marchbank, President April 8, 2024",
+    "value": "approved"
+  }
+}

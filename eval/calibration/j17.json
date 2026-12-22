@@ -1,0 +1,15 @@
+{
+  "style": "harbour board variation order",
+  "expected": {
+    "project_name": "Corran Mouth Slipway and Drainage",
+    "contract_number": "CM/DS/118",
+    "change_order_number": "VO-06",
+    "date": "2024-09-04",
+    "requested_by": null,
+    "description": "Omit the two precast headwalls at the lower outfall, which the August levels show is not needed. The last 64 metres of pipe are to be 150 instead of 225, with marker posts along the line.",
+    "amount": -5840,
+    "schedule_impact_days": -3,
+    "approval_status": "pending"
+  },
+  "problem": "The listed omissions and additions come to a net omission of 5,024.00, but the variation states a net omission of 5,840.00."
+}

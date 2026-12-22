@@ -1,0 +1,15 @@
+{
+  "style": "taproom change sheet with quotes",
+  "expected": {
+    "project_name": "Saltmarrow Brewing Taproom",
+    "contract_number": null,
+    "change_order_number": "3",
+    "date": "2026-06-08",
+    "requested_by": "Imre Valcourt",
+    "description": "Make the front bar 31 feet long instead of 22, with the same oak top, and add a second trough drain and tap wall. Imre wants to pour 24 beers at opening, not 12.",
+    "amount": 22489.6,
+    "schedule_impact_days": 14,
+    "approval_status": null
+  },
+  "problem": null
+}

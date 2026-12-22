@@ -1,0 +1,15 @@
+{
+  "style": "college district multipart change package",
+  "expected": {
+    "project_name": "Science Building Fire Alarm Upgrade",
+    "contract_number": "CH-24-1120",
+    "change_order_number": "5",
+    "date": "2025-10-03",
+    "requested_by": "Dovrell Fire Prevention Bureau",
+    "description": "Add 38 voice speakers, a second amplifier and the wiring to serve them on floors 2 and 3. The fire bureau would not accept horn only alarms in the lecture rooms when it met with the design team on September 9.",
+    "amount": 121505.00,
+    "schedule_impact_days": 45,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

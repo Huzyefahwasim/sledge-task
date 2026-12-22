@@ -1,0 +1,47 @@
+DUNMARROW BUILDERS LLC
+1175 Foundry Loop, Suite 200, Dunlin Point
+Tel 555-0106
+
+SUBCONTRACT CHANGE ORDER (DEDUCT)
+
+Project Title
+Copperline Hollow Apartments, Phase II
+
+Subcontractor                            Subcontract Agreement #
+Yarrowfield Landscape Co.                S-1422-32
+
+C.O. #              Issue Date           Initiated by
+002                 March 19, 2026       Ines Carraway
+
+Scope Deleted
+Delete the drip irrigation for the two courtyard planters. The planters are now precast
+boxes with self watering liners, so the drip lines, valves and controller are not needed.
+
+Credit breakdown
+Item                          Qty     Unit         Rate            Credit
+Drip line and fittings          1     lot      3,150.00        (3,150.00)
+Zone valve with box             4     ea         185.00          (740.00)
+Controller, 8 station           1     ea       1,285.00        (1,285.00)
+Labor                          46     hr          58.00        (2,668.00)
+                                  Credits before markup        (7,843.00)
+                              Overhead and profit at 8%          (627.44)
+                          Total credit this change order      ($8,470.44)
+
+Subcontract value
+Original subcontract                                            96,300.00
+C.O. 001, sod at the east lawn                                   4,120.00
+Value before this change                                       100,420.00
+This change                                                     (8,470.44)
+Value after this change                                         91,949.56
+
+Subcontract time
+Shortened by 7 calendar days. Planting finish moves from August 28, 2026 to
+August 21, 2026.
+
+Retainage stays at 10%. Billed to date: 22,140.00.
+
+Signed by
+Dunmarrow Builders LLC          Ines Carraway, Project Manager        3-19-2026
+Yarrowfield Landscape Co.       Oren Fallstrom, President             3-24-2026
+
+Fully executed. Original to file, copy to accounting.

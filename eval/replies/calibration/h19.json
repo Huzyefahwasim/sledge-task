@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "at Saltmarsh Row Townhomes, units 1 to 6",
+    "value": "Saltmarsh Row Townhomes"
+  },
+  "contract_number": {
+    "quote": "That takes our subcontract (no. 318-22) from",
+    "value": "318-22"
+  },
+  "change_order_number": {
+    "quote": "I have this down as COR 09.",
+    "value": "COR 09"
+  },
+  "date": {
+    "quote": "On Tue, 3 Dec 2024 at 13:37, Ona Threlwick wrote:",
+    "value": "2024-12-03"
+  },
+  "requested_by": {
+    "quote": "I would like to change the siding on the rear elevations",
+    "value": "Ona Threlwick"
+  },
+  "description": {
+    "quote": "The mill now says no cedar until February and I dont want your buildings standing in wrap all winter.",
+    "value": "Change the siding on the rear elevations of units 1 to 6 from cedar lap to primed fiber cement, because the mill now says no cedar until February and the buildings should not stand in wrap all winter."
+  },
+  "amount": {
+    "quote": "so you get a credit of $7,480.00.",
+    "value": -7480
+  },
+  "schedule_impact_days": {
+    "quote": "You also get five days back since nobody has to come and stain it.",
+    "value": -5
+  },
+  "approval_status": {
+    "quote": "Please withdraw COR 09.",
+    "value": "void"
+  }
+}

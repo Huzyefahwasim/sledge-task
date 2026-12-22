@@ -1,0 +1,15 @@
+{
+  "style": "port authority form with captions below",
+  "expected": {
+    "project_name": "Berth 6 Fender and Bollard Renewal",
+    "contract_number": "PHA/MW/24/17",
+    "change_order_number": "3A",
+    "date": "2024-11-05",
+    "requested_by": "Skerrow Marine Civils",
+    "description": "Replace 14 of the cast iron bollards with new 75 tonne ductile iron bollards instead of refurbishing them. Crack inspection found that 14 of the 20 bollards cannot be made good.",
+    "amount": 62720.00,
+    "schedule_impact_days": null,
+    "approval_status": "void"
+  },
+  "problem": null
+}

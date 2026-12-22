@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Capital project              Fourth Street Station Canopy and Platform Lighting",
+    "value": "Fourth Street Station Canopy and Platform Lighting"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "Change order date            12/09/2024",
+    "value": "2024-12-09"
+  },
+  "requested_by": {
+    "quote": "Asked for by                 Norvane Steelworks",
+    "value": "Norvane Steelworks"
+  },
+  "description": {
+    "quote": "Move the finish date because the galvanizer is closed for a furnace rebuild and cannot finish the canopy beams until the first week of January. Platform lighting cannot start until the beams are up.",
+    "value": "Move the finish date because the galvanizer is closed for a furnace rebuild and cannot finish the canopy beams until the first week of January. Platform lighting cannot start until the beams are up."
+  },
+  "amount": {
+    "quote": "Cost effect        None. The contract stays at $986,415.00",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "Time effect        Add 16 calendar days.",
+    "value": 16
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

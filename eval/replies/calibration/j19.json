@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "[1] Project Upper Ketterby Tank Access Road",
+    "value": "Upper Ketterby Tank Access Road"
+  },
+  "contract_number": {
+    "quote": "[2] Contract ID KWD-0077",
+    "value": "KWD-0077"
+  },
+  "change_order_number": {
+    "quote": "[5] Request nurnber 26",
+    "value": "26"
+  },
+  "date": {
+    "quote": "[3] Date 0f request 7/1/2024",
+    "value": "2024-07-01"
+  },
+  "requested_by": {
+    "quote": "[4] Requested by Lowell Stanq",
+    "value": "Lowell Stang"
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "[8] Days added t0 the contract none",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "REFUSED.",
+    "value": "rejected"
+  }
+}

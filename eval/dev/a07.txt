@@ -1,0 +1,117 @@
+CAWDREY REGIONAL AIRPORT AUTHORITY                                                 Page 1 of 3
+Planning and Development                                                           Form PD 140
+
+                             CONSTRUCTION CONTRACT MODIFICATION
+
+                                   DRAFT FOR STAFF REVIEW
+
+
+AIRPORT PROJECT TITLE            ORDER REF.          DATE OF ISSUE           AUTHORITY PROJECT
+Taxiway Charlie Lighting and     CO 7A               January 14, 2025        22-14
+Signage Rehab
+
+AUTHORITY CONTRACT               GRANT NO.           NOTICE TO PROCEED       REQUESTING PARTY
+CRA-C-2209                       GR-0041-38          May 6, 2024             Airfield Operations
+
+PRIME CONTRACTOR                 ENGINEER OF RECORD                          AUTHORITY PM
+Tolliver Kray Electric           Lathrop Quill Engineers                     P. Venkataswamy
+4 Hangar Loop                    18 Weir Plaza                               555-0102 ext 4
+555-0171                         555-0188
+
+
+A.  SCOPE OF CHANGE
+
+    Replace 22 additional taxiway edge light bases between connectors C2 and C4 and furnish LED
+    fixtures to match. The existing base cans were found cracked and full of water when the old
+    fixtures were pulled.
+
+B.  BACKGROUND
+
+    The contractor reported the cracked cans on December 9, 2024 and stopped work in that run.
+    Operations walked the area two days later and wants every base in the run replaced before
+    the taxiway goes back in service. Order 7 covered the homerun conduit only. The bases and
+    fixtures were split out as 7A so the two orders can be funded separately.
+
+C.  UNIT PRICES
+
+    ITEM      DESCRIPTION                                UNIT     QTY    UNIT PRICE        AMOUNT
+
+    E-5.1R    Remove existing light base                 EA        22        185.00      4,070.00
+    E-5.2R    New light base, 24 inch deep, installed    EA        22      1,140.00     25,080.00
+    E-5.3R    LED edge fixture, blue, w/ transformer     EA        22        612.50     13,475.00
+    E-5.4R    Concrete collar and joint seal             EA        22        298.00      6,556.00
+    E-5.5R    Night work premium                         SHIFT      6      1,475.00      8,850.00
+    E-5.6R    Salvage credit for old fixtures            LS         1       -760.00       -760.00
+
+                                                 NET COST OF THIS ORDER                $57,271.00
+
+
+CAWDREY REGIONAL AIRPORT AUTHORITY                                                 Page 2 of 3
+Planning and Development                                                           Form PD 140
+
+D.  COST SHARE
+
+    Grant participation, 90 percent                         51,543.90
+    Authority match, 10 percent                              5,727.10
+
+E.  PRICE TO DATE
+
+    Awarded price                                        1,918,340.00
+    Orders 1 through 7                                      86,912.35
+    Price going into this order                          2,005,252.35
+    This order                                              57,271.00
+    Price with this order                                2,062,523.35
+
+F.  COMPLETION
+
+    Time adjustment for this order (calendar days)       ____________
+    Revised completion date                              ____________
+
+    Authority PM fills in section F after the time impact reveiw.
+
+G.  ORDERS TO DATE
+
+    NO.     DATE           SUBJECT                                         AMOUNT
+    1       06/11/2024     Duct bank reroute at C1                      18,204.00
+    2       07/02/2024     Sign panel legend corrections                 3,960.00
+    3       07/30/2024     Rock excavation, vault pad                   21,775.50
+    4       08/20/2024     Delete spare regulator                       -9,400.00
+    5       09/17/2024     Temporary lighting, added nights             14,300.00
+    6       10/22/2024     Vault HVAC relocation                        11,672.85
+    7       12/17/2024     Homerun conduit, C2 to C4                    26,400.00
+                                                            Total       86,912.35
+
+H.  CONDITIONS
+
+    1.  The contractor will do the changed work under the same specifications, wage decision and
+        closure rules that apply to the base contract.
+    2.  The price in section C is full payment for the changed work, including supervision, small
+        tools, bond and insurance.
+    3.  Material certificates are due before any fixture is set.
+    4.  The contractor will keep the taxiway closure limits on drawing G-004 at all times and
+        will clear the safety area by 0530 each morning.
+    5.  Weekly payroll reports must list the night shift as a separate entry.
+
+
+CAWDREY REGIONAL AIRPORT AUTHORITY                                                 Page 3 of 3
+Planning and Development                                                           Form PD 140
+
+I.  FUNDS (Finance use)
+
+    BUDGET LINE        BALANCE             THIS ORDER          LEFT
+    55-7710            212,400.00          57,271.00           155,129.00
+
+J.  SIGNATURES         (draft copies are not to be signed)
+
+    CONTRACTOR                       ENGINEER OF RECORD               AIRPORT DIRECTOR
+
+    __________________________       __________________________       __________________________
+    Name                             Name                             Name
+
+    __________________________       __________________________       __________________________
+    Date                             Date                             Date
+
+
+    Route to:   [X] Airfield Operations    [X] Grants    [ ] Finance    [ ] Records
+
+    Comments on this draft go to P. Venkataswamy by January 24, 2025.

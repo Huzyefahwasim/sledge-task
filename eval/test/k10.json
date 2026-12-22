@@ -1,0 +1,15 @@
+{
+  "style": "withdrawn PCO with enclosures",
+  "expected": {
+    "project_name": "Dunmarrow Community Pool Mechanical Upgrade",
+    "contract_number": "26-0415-DM",
+    "change_order_number": "PCO 021",
+    "date": null,
+    "requested_by": "Haverlock Mechanical Services",
+    "description": "Make boiler B-2 1,000 MBH instead of 750 MBH and run a bigger gas line to it. The heat load on the drawings left out the new spray deck.",
+    "amount": 14976.74,
+    "schedule_impact_days": null,
+    "approval_status": "void"
+  },
+  "problem": null
+}

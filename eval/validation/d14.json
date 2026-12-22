@@ -1,0 +1,15 @@
+{
+  "style": "council variation order, day first",
+  "expected": {
+    "project_name": "Kurrabee Community Hall Refurbishment",
+    "contract_number": "KC-2025-014",
+    "change_order_number": "12",
+    "date": "2025-09-04",
+    "requested_by": "Neville Oakhurst",
+    "description": "Take out the asbestos cement sheeting found behind the stage lining and replace it with fibre cement board. The sheeting was not listed in the hazardous materials register.",
+    "amount": 19640.00,
+    "schedule_impact_days": 21,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

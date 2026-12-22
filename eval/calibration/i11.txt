@@ -1,0 +1,27 @@
+QUORUM RIDGE CONSTRUCTION SERVICES              RUN 07/31/24 08:14       PAGE   1
+SC410R                 SUBCONTRACT CHANGE ORDER POSTING
+
+VENDOR         11840   IRONMOOR STEEL ERECTORS
+JOB            2407
+PROJ           LOT 14 DISTRIBUTION WAREHOUSE
+CONTRACT NBR   2407-05120-A                     CONTRACT DATE   01/15/24
+CHG ORDER      SEVEN                            C.O. DATE       07/30/24
+REMARKS
+
+COST TYPE          ORIGINAL     PRIOR CHGS        THIS CHG            REVISED
+LABOR            148,200.00       3,640.00        2,180.00 CR      149,660.00
+MATERIAL         402,750.00      11,915.00        9,364.50 CR      405,300.50
+EQUIPMENT         61,400.00            .00        1,120.00 CR       60,280.00
+FEE 5 PCT         30,617.50         777.75          633.23 CR       30,762.02
+              -------------  -------------   -------------      -------------
+TOTAL            642,967.50      16,332.75       13,297.73 CR      646,002.52
+
+COMPLETION DATE  10/30/24       DAYS THIS CHG         0
+RETAINAGE PCT    5.00           RETAINAGE HELD        24,117.80
+                                PAID TO DATE         458,238.20
+
+SIGNED FOR VENDOR          R TESSMER                 07/30/24
+SIGNED FOR QUORUM RIDGE    A VILLAREAL KNOTT         07/31/24
+STATUS                     APPROVED, POSTED TO LEDGER 07/31/24
+
+*** END OF REPORT ***

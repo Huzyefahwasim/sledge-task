@@ -1,0 +1,15 @@
+{
+  "style": "refused water district request form",
+  "expected": {
+    "project_name": "Upper Ketterby Tank Access Road",
+    "contract_number": "KWD-0077",
+    "change_order_number": "26",
+    "date": "2024-07-01",
+    "requested_by": "Lowell Stang",
+    "description": null,
+    "amount": null,
+    "schedule_impact_days": 0,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

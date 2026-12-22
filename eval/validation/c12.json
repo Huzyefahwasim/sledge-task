@@ -1,0 +1,15 @@
+{
+  "style": "extra work order with cost cap",
+  "expected": {
+    "project_name": "Skerrow Bay Breakwater Repair",
+    "contract_number": null,
+    "change_order_number": "EWO-22",
+    "date": "2025-11-04",
+    "requested_by": "Isla Fennimore",
+    "description": "Take out and rebuild the undermined toe stone between stations 1+40 and 2+15. Divers found a void under the toe that could not be seen when the job was tendered, and the armour stone above it cannot go back until the toe is sound.",
+    "amount": 48500,
+    "schedule_impact_days": 21,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

@@ -1,0 +1,46 @@
+City of New Caldry                                            Office of the City Engineer
+                                                              CE 204  (10/2019)
+
+CHANGE ORDER ROUTING FORM
+
+
+Harbour Lane Retaining Wall                                   T-2023-57
+______________________________________________                ____________________________
+Contract Title                                                City Contract Number
+
+12                                                            05/03/2024
+______________________________________________                ____________________________
+Order Number                                                  This order dated (DD/MM/YYYY)
+
+Penhallow and Rusk Ltd.                                       S. Oyelaran
+______________________________________________                ____________________________
+Contractor                                                    Inspector
+
+
+
+__________________________________________________________________________________________
+
+__________________________________________________________________________________________
+Reason and description of change (attach a sheet if you need more room)
+
+
+CONTRACT VALUE                                    CONTRACT DAYS
+
+At signing                  $1,150,000.00         Before this order              240
+Orders 1 to 11                 $93,285.60         Added by this order             15
+Value of this order, add       $27,640.00         Contract days now              265
+Value now                   $1,270,925.60
+
+
+ROUTING
+
+Step      Office               Initials       In                Out
+1         Inspector            SO             05/03/2024        06/03/2024
+2         Contractor           PR             06/03/2024        11/03/2024
+3         City Engineer        ML             11/03/2024        12/03/2024
+4         Comptroller                         12/03/2024
+5         City Manager
+
+Form is now with:    Comptroller, waiting for signature
+
+Do not release payment against this order until step 5 is complete.

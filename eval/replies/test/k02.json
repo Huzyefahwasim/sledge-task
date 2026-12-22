@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Job                              Marrowby Medical Office Building, Level 3 Tenant Work",
+    "value": "Marrowby Medical Office Building, Level 3 Tenant Work"
+  },
+  "contract_number": {
+    "quote": "Subcontract number               1180-09-S",
+    "value": "1180-09-S"
+  },
+  "change_order_number": {
+    "quote": "Subcontract Change Order No.     0004",
+    "value": "4"
+  },
+  "date": {
+    "quote": "Issue date                       02/11/2026",
+    "value": "2026-02-11"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Add a floor sink with trap primer in Soiled Utility 318 and run 1-1/2 inch",
+    "value": "Add a floor sink with trap primer in Soiled Utility 318 and run 1-1/2 inch indirect waste to it from the ice machine. The ice machine was put on the equipment list after the rough-in drawings went out."
+  },
+  "amount": {
+    "quote": "This change (add) .............................     7,184.10",
+    "value": 7184.1
+  },
+  "schedule_impact_days": {
+    "quote": "Subcontract completion date: no change (0 days)",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "by    Orson Nettlebarrow  (signed)",
+    "value": "approved"
+  }
+}

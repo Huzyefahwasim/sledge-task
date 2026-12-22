@@ -1,0 +1,38 @@
+Tarrowby College    Facilities Portal                              signed in as: t.rourke
+
+Home  /  Contracts  /  Change requests  /  View
+
+
+CHANGE REQUEST                                                                   DECLINED
+
+Submission ID 48213   |   Change order no.: not assigned   |   3 comments
+
+
+PART A   THE JOB
+
+Project or site *              [ Tarrowby Hall boiler replacement                          ]
+Contract or agreement no. *    [ TC 2025 339        ]   Purchase order  [ PO 118846        ]
+Original contract amount       [ $625,400.00        ]
+
+
+PART B   THE CHANGE
+
+Requesting party *             [ Ashgrave Thermal Services                                 ]
+Date of request *              [ January 28, 2026   ]
+What do you want to change? *  [ Swap both 1,500 MBH boilers for 2,000 MBH units so the    ]
+                               [ west wing can be tied in later without another shutdown.  ]
+Added or (reduced) cost *      [ $46,900.00         ]   Share of original contract  [ 7.5% ]
+Added days                     [                    ]
+Quote attached?                (x) yes   ( ) no
+
+
+PART C   REVIEW
+
+02/03/2026   T. Rourke     Asked finance for a buget check.
+02/09/2026   Finance       Only $19,200.00 left in the contingency line.
+02/11/2026   Committee     Not approved. The west wing is not funded before 2028. Contractor
+                           to install the boilers as bid.
+
+
+Fields marked * are required.
+Page 1 of 1                                                     printed 02/12/2026 08:15

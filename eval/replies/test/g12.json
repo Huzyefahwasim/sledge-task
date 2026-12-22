@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "JOB NAME: WILLOWMERE HIGH BOILER REPLACEMENT",
+    "value": "WILLOWMERE HIGH BOILER REPLACEMENT"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER C/O #6",
+    "value": "6"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "REQUEST BY: RENATA QUIST, ASST SUPT",
+    "value": "RENATA QUIST"
+  },
+  "description": {
+    "quote": "DELETE THE CHEMICAL FEED POT AND THE 2 INCH MAKE UP WATER METER AT BOILER 2. DISTRICT WILL REUSE THE ONES WE HAVE.",
+    "value": "Delete the chemical feed pot and the 2 inch make up water meter at boiler 2. The district will reuse the ones it has."
+  },
+  "amount": {
+    "quote": "DEDUCT $3,415.00 FROM CONTRACT",
+    "value": -3415.0
+  },
+  "schedule_impact_days": {
+    "quote": "NO EXTENSION OF TIME",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

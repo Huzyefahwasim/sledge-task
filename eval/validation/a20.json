@@ -1,0 +1,15 @@
+{
+  "style": "utility board scope attachment",
+  "expected": {
+    "project_name": "Orley Point Water Tower Repaint",
+    "contract_number": "NL-517",
+    "change_order_number": null,
+    "date": "2025-07-29",
+    "requested_by": null,
+    "description": "Strip the inside wet surfaces to bare metal and apply a three coat epoxy system in place of the spot repair shown in the bid. The drain down inspection found the old lining had failed over more than half of the shell.",
+    "amount": null,
+    "schedule_impact_days": 10,
+    "approval_status": null
+  },
+  "problem": null
+}

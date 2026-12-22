@@ -1,0 +1,15 @@
+{
+  "style": "Long work order revision",
+  "expected": {
+    "project_name": "Level 1 Corridor Ceilings and Lighting",
+    "contract_number": "TP-SA-0077",
+    "change_order_number": "3",
+    "date": null,
+    "requested_by": "Noreen Vandermast",
+    "description": "Take corridors 1E and 1F out of the work and add four access panels in corridor 1C. Both corridors will be torn out for the imaging project next spring, and the valve crew needs a way to reach the shutoffs above 1C.",
+    "amount": -11980,
+    "schedule_impact_days": -9,
+    "approval_status": "approved"
+  },
+  "problem": "The net deduct is $11,980.00 in figures, but the words under it say eleven thousand eight hundred ninety dollars."
+}

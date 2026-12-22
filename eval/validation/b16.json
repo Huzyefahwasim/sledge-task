@@ -1,0 +1,15 @@
+{
+  "style": "superintendent's daily site log",
+  "expected": {
+    "project_name": "Sorrel Flats Booster Station",
+    "contract_number": "30-6612",
+    "change_order_number": "4R1",
+    "date": "2024-08-19",
+    "requested_by": null,
+    "description": null,
+    "amount": -8140,
+    "schedule_impact_days": 1,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

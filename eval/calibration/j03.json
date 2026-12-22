@@ -1,0 +1,15 @@
+{
+  "style": "county road contract modification",
+  "expected": {
+    "project_name": "Old Ferry Road Culvert Replacement",
+    "contract_number": "RD-1187-B",
+    "change_order_number": "10",
+    "date": null,
+    "requested_by": "Norma Krantz",
+    "description": "Peat was found below the east headwall that the borings did not show. This modification pays for undercutting to firm clay, stone backfill over fabric and longer steel sheeting.",
+    "amount": 43589,
+    "schedule_impact_days": 8,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

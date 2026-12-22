@@ -1,0 +1,15 @@
+{
+  "style": "village form with piped tables",
+  "expected": {
+    "project_name": "Front Street Water Main and Hydrants",
+    "contract_number": "24-PM-06",
+    "change_order_number": "1",
+    "date": "2025-03-04",
+    "requested_by": null,
+    "description": "Move two hydrants and add 60 feet of 8 inch main on the north side of Front Street. The move clears the new curb ramps at Alder Avenue, which were not on the original plans.",
+    "amount": 19245.00,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": "The three priced items add up to $19,425.00, but the change order total is printed as $19,245.00."
+}

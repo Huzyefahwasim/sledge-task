@@ -1,0 +1,15 @@
+{
+  "style": "German and English change order",
+  "expected": {
+    "project_name": "Logistikzentrum Birkenthor, Halle 2",
+    "contract_number": "LB-H2-4410",
+    "change_order_number": "5",
+    "date": "2025-07-11",
+    "requested_by": null,
+    "description": "Base plates at column rows 7 to 12 to be 40 mm thick instead of 25 mm, with eight anchors per plate instead of four. The racking supplier raised the floor loads after award, see structural calculation rev. C of 23.06.2025.",
+    "amount": 48912.6,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": "The new contract sum is printed as 2.356.392,60 EUR, but the old sum plus this change comes to 2.365.392,60 EUR."
+}

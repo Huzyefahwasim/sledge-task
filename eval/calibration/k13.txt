@@ -1,0 +1,115 @@
+PENRUDD TERRACE HOLDINGS
+Draw request no. 6                                                July 13, 2026
+
+to      Merriwick Savings, construction loans, attn. Tansy Merriwick
+from    Rosamund Penrudd
+loan    no. 30-5512
+
+     work in place to date ................   332,650.00
+     held back, 10 percent ................    33,265.00
+     paid on draws 1 to 5 .................   241,075.00
+     this draw ............................    58,310.00
+
+enclosed
+     A   change order 3A, signed by everybody
+     B   cost sheet for 3A
+     C   lumber quote
+     D   changes so far
+     E   moisture readings
+
+The insurance claim, 77-40918, is still open. The adjuster has set aside 480,000.00
+and our deductable is 25,000.00.
+
+==============================================================================
+A
+
+CHANGE ORDER 3A
+
+Change order date:
+
+In connection with the Penrudd Terrace Building 2 Fire Repair, the Owner and the
+Contractor change their agreement, numbered PT2-0616 and made on November 3, 2025,
+in these ways and no others.
+
+     THE WORK. Replace rotted floor joists and sheathing in units 2C and 2D. The
+     rot came from the fire hoses and did not show until the burned flooring was
+     lifted.
+
+     THE PRICE. The contract price goes up by $31,885.70, from $402,660.00 to
+     $434,545.70.
+
+     THE TIME. The Contractor gets 14 more calendar days. The finish date moves
+     from October 2, 2026 to October 23, 2026.
+
+By signing, the Contractor agrees that the price and the time above cover everything
+this change does to its work and to the work of its subcontractors. The 10 percent
+holdback applies to this change like any other work.
+
+     OWNER             Penrudd Terrace Holdings
+                       Rosamund Penrudd              July 8, 2026
+
+     CONTRACTOR        Coldwharf Restoration
+                       Eskil Brandreth               July 7, 2026
+
+     LENDER CONSENT    Merriwick Savings
+                       Tansy Merriwick               July 10, 2026
+
+==============================================================================
+B
+
+Coldwharf Restoration
+cost sheet, joists and floor in 2C and 2D
+
+     demo and haul                                                  4,180.00
+     joists, replace or sister        38 ea      142.50             5,415.00
+     3/4 T&G sheathing             1,120 sf        4.85             5,432.00
+     mold treatment                1,120 sf        2.25             2,520.00
+     shoring, rent and set                                          2,650.00
+     lead carpenter                   80 hr       78.00             6,240.00
+     dumpsters                         2 ea      495.00               990.00
+     kitchens out and back in          2 ea      780.00             1,560.00
+                                                                   ---------
+                                                                   28,987.00
+     overhead and profit, 10 percent                                2,898.70
+                                                                   ---------
+                                                                   31,885.70
+
+==============================================================================
+C
+
+SPRUCEWICK LUMBER & MILLWORK           quote 118840            6/25/2026
+sold to Coldwharf Restoration          clerk mj                555-0143
+
+     2x10x16 no. 2              38 pc          41.20        1,565.60
+     3/4 T&G 4x8                35 sht         58.75        2,056.25
+     subfloor glue               1 cs          94.00           94.00
+     deck screws 3 in            2 bx          67.50          135.00
+     truck, drop in yard                                       65.00
+                                                           ---------
+                                                            3,915.85
+     good for 10 days, no returns on cut lumber
+
+==============================================================================
+D
+
+changes so far, building 2
+
+     as signed                                  371,400.00    finish Sept 22, 2026
+     1     12/15/2025    asbestos floor tile      5,900.00    0 days
+     2     02/09/2026    roof trusses             7,215.00    0 days
+     3     05/18/2026    rebuild stair 2         18,145.00    10 days
+     after 3                                    402,660.00    finish Oct 2, 2026
+     3A                  joists, 2C and 2D       31,885.70
+     after 3A                                   434,545.70
+
+==============================================================================
+E
+
+moisture readings, June 22, 2026 (percent, under 15 is dry)
+
+     2C kitchen      31          2D kitchen      34
+     2C bath         28          2D bath         27
+     2C bedroom      12          2D bedroom      19
+     2C hall         22          2D hall         24
+
+meter no. 2 used, checked against the block that morning

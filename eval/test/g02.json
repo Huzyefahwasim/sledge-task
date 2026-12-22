@@ -1,0 +1,15 @@
+{
+  "style": "county road quantity adjustment modification",
+  "expected": {
+    "project_name": "County Road 9 Overlay and Guardrail",
+    "contract_number": "LCR 24-036",
+    "change_order_number": "2",
+    "date": "2025-06-11",
+    "requested_by": null,
+    "description": "Final field measurement shows less milling and overlay than the plan quantity because the county crew had already patched MP 5.2 to 5.6. Guardrail is lengthened at the Dry Fork culvert to cover the full drop off.",
+    "amount": -13350.00,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

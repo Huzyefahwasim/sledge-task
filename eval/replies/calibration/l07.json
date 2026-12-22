@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Job:  Larch Gully Bottling, Line 3 addition",
+    "value": "Larch Gully Bottling, Line 3 addition"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "10/22/25   7:10 am",
+    "value": "2025-10-22"
+  },
+  "requested_by": {
+    "quote": "Per request of Noor Halvorsen (architects field rep)",
+    "value": "Noor Halvorsen"
+  },
+  "description": {
+    "quote": "Shift both mezzanine stair stringers",
+    "value": "Shift both mezzanine stair stringers 8 in south so they clear the new conveyor leg. Re-weld clips in place, touch up with zinc primer."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "Authorized to proceed:   Gil Arcenault, supt.  (signed)",
+    "value": "approved"
+  }
+}

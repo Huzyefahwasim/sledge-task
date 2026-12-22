@@ -1,0 +1,15 @@
+{
+  "style": "refused harbour field change order",
+  "expected": {
+    "project_name": "Eelwick Ferry Landing Berth 2 Fender Renewal",
+    "contract_number": "EHT-2231",
+    "change_order_number": "FCO 018",
+    "date": "2026-02-09",
+    "requested_by": null,
+    "description": "Use steel pipe piles with rubber sleeves in place of the twelve timber fender piles at Berth 2. The mill that priced the timber no longer cuts the length shown on the drawing.",
+    "amount": 46500,
+    "schedule_impact_days": 15,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

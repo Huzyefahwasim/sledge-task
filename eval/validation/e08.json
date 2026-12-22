@@ -1,0 +1,15 @@
+{
+  "style": "hospital field change order packet",
+  "expected": {
+    "project_name": "Halden Ridge Hospital Chiller Plant Renewal",
+    "contract_number": null,
+    "change_order_number": "FCO-012",
+    "date": "2025-09-18",
+    "requested_by": "Martha Okonjo",
+    "description": "Install a temporary chilled water bypass around pump P-3 so the seized isolation valve can be cut out without shutting off cooling to the operating rooms.",
+    "amount": 27500,
+    "schedule_impact_days": 10,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

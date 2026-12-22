@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Room            Pellinore Street Parking Deck",
+    "value": "Pellinore Street Parking Deck"
+  },
+  "contract_number": {
+    "quote": "contract PSD-118",
+    "value": "PSD-118"
+  },
+  "change_order_number": {
+    "quote": "CO-0012 is in the folder, dated today. this is the stud rail one,",
+    "value": "12"
+  },
+  "date": {
+    "quote": "Day             Thursday, August 14, 2025",
+    "value": "2025-08-14"
+  },
+  "requested_by": {
+    "quote": "for Cressida who was not on the call, Nadia asked us to put stud rails",
+    "value": "Nadia Ferrouk"
+  },
+  "description": {
+    "quote": "put stud rails around the six columns on line F at level 3, because the punching shear",
+    "value": "Stud rails around the six columns on line F at level 3, F2 through F7, because the punching shear came out over once the thicker topping slab went in the model."
+  },
+  "amount": {
+    "quote": "36,480.00 added",
+    "value": 36480
+  },
+  "schedule_impact_days": {
+    "quote": "and five calendar days.",
+    "value": 5
+  },
+  "approval_status": {
+    "quote": "Read it and signed it. This one is approved on our end.",
+    "value": "approved"
+  }
+}

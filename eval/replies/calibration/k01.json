@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Project:            Hollin Street Water Main Renewal, Phase 2",
+    "value": "Hollin Street Water Main Renewal, Phase 2"
+  },
+  "contract_number": {
+    "quote": "Contract ID:        PW-25-117",
+    "value": "PW-25-117"
+  },
+  "change_order_number": {
+    "quote": "Change Order No. 03",
+    "value": "3"
+  },
+  "date": {
+    "quote": "Date of this order: June 9, 2026",
+    "value": "2026-06-09"
+  },
+  "requested_by": {
+    "quote": "Originating party:  Kestrow Utility Contractors LLC",
+    "value": "Kestrow Utility Contractors LLC"
+  },
+  "description": {
+    "quote": "Move 212 linear feet of the new 8 inch main out of the north curb line and into the parking lane between Orchard Street and Vane Street.",
+    "value": "Move 212 linear feet of the new 8 inch main out of the north curb line and into the parking lane between Orchard Street and Vane Street. A brick storm drain that is not on the Town maps sits in the planned trench."
+  },
+  "amount": {
+    "quote": "This order, ADD ....................................... $   48,736.50",
+    "value": 48736.5
+  },
+  "schedule_impact_days": {
+    "quote": "This order adds 12 calendar days.",
+    "value": 12
+  },
+  "approval_status": {
+    "quote": "Town          /s/ Odalys Renfrew               June 10, 2026",
+    "value": "approved"
+  }
+}

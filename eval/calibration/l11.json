@@ -1,0 +1,15 @@
+{
+  "style": "Australian variation request with determination",
+  "expected": {
+    "project_name": "Kurrawinda Silo 5 and Conveyor Gallery",
+    "contract_number": "KGC-HC-0092",
+    "change_order_number": "VR-019",
+    "date": "2025-11-07",
+    "requested_by": "Stobie Laing Constructions Pty Ltd",
+    "description": "Change the conveyor gallery footings from pads to bored piers at grid lines 3 to 6. Soft clay was struck at 1.8 m, deeper than the geotechnical report allowed for.",
+    "amount": 42295,
+    "schedule_impact_days": 10,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

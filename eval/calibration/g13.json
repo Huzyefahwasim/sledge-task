@@ -1,0 +1,15 @@
+{
+  "style": "county highway bridge order, long",
+  "expected": {
+    "project_name": "Route 47 Bridge over Nettle Creek, Deck and Pier Rehabilitation",
+    "contract_number": "H-5528",
+    "change_order_number": "9",
+    "date": "2024-04-03",
+    "requested_by": "Marchbank Bridge Company",
+    "description": "Extend the 22 steel H piles at Pier 2 by 15 feet each and splice them. The piles did not reach the required bearing at the plan tip elevation. The temporary shoring bent at Pier 2 is deleted because the new driving sequence does not need it.",
+    "amount": 50865.00,
+    "schedule_impact_days": 24,
+    "approval_status": "approved"
+  },
+  "problem": "The completion date after this order is printed as September 13, 2024, only 14 days after the earlier date of August 30, 2024, but the order adds 24 calendar days."
+}

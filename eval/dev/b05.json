@@ -1,0 +1,15 @@
+{
+  "style": "printed email thread, request refused",
+  "expected": {
+    "project_name": "Eskerfield Middle School Gym Addition",
+    "contract_number": "24-0318",
+    "change_order_number": "COR 022",
+    "date": "2024-09-18",
+    "requested_by": "Marguerite Oyelaran",
+    "description": "We want to add six recessed floor boxes with power and data, four at center court and two at the scorer's table, with conduit back to panel LP3. They are not on the drawings and the scoreboard company can't hook up its controls without them.",
+    "amount": 10281,
+    "schedule_impact_days": 4,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

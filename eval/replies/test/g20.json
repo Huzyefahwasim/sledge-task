@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "Prime contract no. FMT-1047-R",
+    "value": "FMT-1047-R"
+  },
+  "change_order_number": {
+    "quote": "RCO-17",
+    "value": "RCO-17"
+  },
+  "date": {
+    "quote": "Request date January 12, 2026",
+    "value": "2026-01-12"
+  },
+  "requested_by": {
+    "quote": "Requesting party Ulmstead Kerr Rail",
+    "value": "Ulmstead Kerr Rail"
+  },
+  "description": {
+    "quote": "Add a second shift for track and signal work from Switch 14 to Switch 22 so the line can reopen before the summer service change.",
+    "value": "Add a second shift for track and signal work from Switch 14 to Switch 22 so the line can reopen before the summer service change."
+  },
+  "amount": {
+    "quote": "Total                                $83,100.00",
+    "value": 83100.0
+  },
+  "schedule_impact_days": {
+    "quote": "Calendar days:  -15",
+    "value": -15
+  },
+  "approval_status": {
+    "quote": "[X] Refused",
+    "value": "rejected"
+  }
+}

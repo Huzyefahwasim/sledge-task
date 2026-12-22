@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "the project called Corliss Point Ferry Terminal",
+    "value": "Corliss Point Ferry Terminal"
+  },
+  "contract_number": {
+    "quote": "Subcontract Agreement No. 2214-07",
+    "value": "2214-07"
+  },
+  "change_order_number": {
+    "quote": "AMENDMENT NUMBER THREE",
+    "value": "3"
+  },
+  "date": {
+    "quote": "This Amendment Number Three is dated the third day of February, two thousand twenty-six",
+    "value": "2026-02-03"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Sparrow will run a second shift and Saturday crews on the ticket hall level so that the lighting and fire alarm rough-in is done before the ceiling grid goes up.",
+    "value": "Sparrow will run a second shift and Saturday crews on the ticket hall level so that the lighting and fire alarm rough-in is done before the ceiling grid goes up. No work is added or taken out. This is premium time only."
+  },
+  "amount": {
+    "quote": "The Subcontract Sum is increased by Sixteen Thousand Seventy-Five Dollars ($16,075.00)",
+    "value": 16075.0
+  },
+  "schedule_impact_days": {
+    "quote": "Sparrow's completion date is brought forward by ten (10) calendar days",
+    "value": -10
+  },
+  "approval_status": {
+    "quote": "It has no effect until both parties have signed it.",
+    "value": "pending"
+  }
+}

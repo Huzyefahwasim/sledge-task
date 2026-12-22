@@ -1,0 +1,15 @@
+{
+  "style": "short rejected change order packet",
+  "expected": {
+    "project_name": null,
+    "contract_number": "1047-F",
+    "change_order_number": "2",
+    "date": "2023-08-29",
+    "requested_by": null,
+    "description": "Set the last eleven line posts in drilled rock sockets in place of driven sleeves. Ledge is only a foot down along the east side.",
+    "amount": 4620,
+    "schedule_impact_days": 3,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

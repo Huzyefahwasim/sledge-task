@@ -1,0 +1,15 @@
+{
+  "style": "one line billing email",
+  "expected": {
+    "project_name": "Ambry Street Clinic",
+    "contract_number": "4402-E",
+    "change_order_number": "15",
+    "date": "2025-10-27",
+    "requested_by": null,
+    "description": null,
+    "amount": 6215,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

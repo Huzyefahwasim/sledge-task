@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "FILE UNDER:    Osprey Ledge Boat Ramp Improvements / changes",
+    "value": "Osprey Ledge Boat Ramp Improvements"
+  },
+  "contract_number": {
+    "quote": "straight off our own bid sheet for contract 7741-C",
+    "value": "7741-C"
+  },
+  "change_order_number": {
+    "quote": "CO 08 brings that down to 563,575.00.",
+    "value": "8"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "Emeka Rudd, the Town's engineer, asked us to leave out the second courtesy dock.",
+    "value": "Emeka Rudd"
+  },
+  "description": {
+    "quote": "Emeka Rudd, the Town's engineer, asked us to leave out the second courtesy dock. The lake has been low three summers in a row and that dock would sit on mud from July on.",
+    "value": "Leave out the second courtesy dock. The lake has been low three summers in a row and that dock would sit on mud from July on."
+  },
+  "amount": {
+    "quote": "24,400.00 less 1,760.00 is 22,640.00, and that is what goes back to the Town as a deduct.",
+    "value": -22640.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

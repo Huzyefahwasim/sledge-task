@@ -1,0 +1,15 @@
+{
+  "style": "long executed subcontract change order",
+  "expected": {
+    "project_name": "Wrenhallow Senior Living Center",
+    "contract_number": "31-0094",
+    "change_order_number": "6",
+    "date": "2026-05-14",
+    "requested_by": null,
+    "description": "Soft soil was found under grade beams GB-4 through GB-9. The Subcontractor will dig out the soft soil, fill with lean concrete up to the bottom of the beams, and add the #5 bars shown on sketch SSK-11.",
+    "amount": 25074.50,
+    "schedule_impact_days": 5,
+    "approval_status": "approved"
+  },
+  "problem": "The five lines in Schedule A add up to 21,795.00, but the subtotal is printed as 22,795.00 and the markup and total are figured from that number."
+}

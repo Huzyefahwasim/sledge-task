@@ -1,0 +1,15 @@
+{
+  "style": "short credit note from glazier",
+  "expected": {
+    "project_name": "Tamsin Row Townhomes",
+    "contract_number": "5512-B",
+    "change_order_number": "12",
+    "date": null,
+    "requested_by": "Odile Renwick",
+    "description": "Odile Renwick from the HOA board asked us to leave out the beveled vanity mirrors in bldg 4 (22 units), they are buying stock ones on their own.",
+    "amount": -1480,
+    "schedule_impact_days": 1,
+    "approval_status": null
+  },
+  "problem": null
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Name of Project:        Hollin Street Community Center Reroof",
+    "value": "Hollin Street Community Center Reroof"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "Change Order Number:    TWO",
+    "value": "2"
+  },
+  "date": {
+    "quote": "Date of Change Order:   August 5, 2025",
+    "value": "2025-08-05"
+  },
+  "requested_by": {
+    "quote": "Requesting Party:       Corvane Roofing & Sheet Metal",
+    "value": "Corvane Roofing & Sheet Metal"
+  },
+  "description": {
+    "quote": "The gray 60 mil membrane in the specs is back ordered until the middle of",
+    "value": "Switch the roof membrane from the gray 60 mil to the white 60 mil from the same maker, because the gray is back ordered until the middle of September. Warranty, insulation and attachment stay the same."
+  },
+  "amount": {
+    "quote": "white costs the same per square as gray",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "[X]  Add  3 weeks  (lead time on the white)",
+    "value": 21
+  },
+  "approval_status": {
+    "quote": "[X]  Approved",
+    "value": "approved"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "Printed portal page, declined request",
+  "expected": {
+    "project_name": "Tarrowby Hall boiler replacement",
+    "contract_number": "TC 2025 339",
+    "change_order_number": null,
+    "date": "2026-01-28",
+    "requested_by": "Ashgrave Thermal Services",
+    "description": "Swap both 1,500 MBH boilers for 2,000 MBH units so the west wing can be tied in later without another shutdown.",
+    "amount": 46900,
+    "schedule_impact_days": null,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

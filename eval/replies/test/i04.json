@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Copperline Hollow Apartments, Phase II",
+    "value": "Copperline Hollow Apartments, Phase II"
+  },
+  "contract_number": {
+    "quote": "Subcontract Agreement # S-1422-32",
+    "value": "S-1422-32"
+  },
+  "change_order_number": {
+    "quote": "C.O. # 002",
+    "value": "2"
+  },
+  "date": {
+    "quote": "March 19, 2026",
+    "value": "2026-03-19"
+  },
+  "requested_by": {
+    "quote": "Initiated by Ines Carraway",
+    "value": "Ines Carraway"
+  },
+  "description": {
+    "quote": "Delete the drip irrigation for the two courtyard planters.",
+    "value": "Delete the drip irrigation for the two courtyard planters. The planters are now precast boxes with self watering liners, so the drip lines, valves and controller are not needed."
+  },
+  "amount": {
+    "quote": "Total credit this change order ($8,470.44)",
+    "value": -8470.44
+  },
+  "schedule_impact_days": {
+    "quote": "Shortened by 7 calendar days.",
+    "value": -7
+  },
+  "approval_status": {
+    "quote": "Fully executed. Original to file, copy to accounting.",
+    "value": "approved"
+  }
+}

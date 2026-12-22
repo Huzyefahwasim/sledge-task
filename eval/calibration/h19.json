@@ -1,0 +1,15 @@
+{
+  "style": "plain text email reply chain",
+  "expected": {
+    "project_name": "Saltmarsh Row Townhomes",
+    "contract_number": "318-22",
+    "change_order_number": "COR 09",
+    "date": "2024-12-03",
+    "requested_by": "Ona Threlwick",
+    "description": "Change the siding on the rear elevations at Saltmarsh Row Townhomes, units 1 to 6, from cedar lap to primed fiber cement. The mill now says no cedar until February and I dont want your buildings standing in wrap all winter.",
+    "amount": -7480,
+    "schedule_impact_days": -5,
+    "approval_status": "void"
+  },
+  "problem": null
+}

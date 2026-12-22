@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "CM Project / Larkspindle Public Library Addition",
+    "value": "Larkspindle Public Library Addition"
+  },
+  "contract_number": {
+    "quote": "Prime Agreement # / LLT-0093-A",
+    "value": "LLT-0093-A"
+  },
+  "change_order_number": {
+    "quote": "C.O. #6 / Owner Change Order",
+    "value": "6"
+  },
+  "date": {
+    "quote": "Drawn Up / Mar 19, 2026",
+    "value": "2026-03-19"
+  },
+  "requested_by": {
+    "quote": "Proposed By / Ferrowby Ceilings Inc.",
+    "value": "Ferrowby Ceilings Inc."
+  },
+  "description": {
+    "quote": "Narrative / Delete the linear wood ceiling in Reading Room B and hang 2x4 lay-in acoustical tile in its place. The saving lets the Trust keep the rooftop terrace.",
+    "value": "Delete the linear wood ceiling in Reading Room B and hang 2x4 lay-in acoustical tile in its place. The saving lets the Trust keep the rooftop terrace."
+  },
+  "amount": {
+    "quote": "Price Effect / (11,920.00)",
+    "value": -11920.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "State / Approved",
+    "value": "approved"
+  }
+}

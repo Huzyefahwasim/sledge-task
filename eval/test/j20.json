@@ -1,0 +1,15 @@
+{
+  "style": "parking deck time material authorization",
+  "expected": {
+    "project_name": "Lantern Quay Parking Deck Repairs",
+    "contract_number": "LQ-3320",
+    "change_order_number": "4A",
+    "date": null,
+    "requested_by": "Fenwick Auberon Engineers",
+    "description": "Chip out and patch loose concrete on the underside of the level 2 ramp, found when the ramp was washed down. Replace any bar that has lost more than a quarter of its thickness.",
+    "amount": 48000,
+    "schedule_impact_days": 10,
+    "approval_status": "approved"
+  },
+  "problem": "The contract stood at 905,600.00 before this change and the limit is 48,000.00, which makes 953,600.00, but the form states 958,900.00."
+}

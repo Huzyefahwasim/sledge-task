@@ -1,0 +1,15 @@
+{
+  "style": "forwarded email with workbook tabs",
+  "expected": {
+    "project_name": "Candlewick Plaza Lobby Refresh",
+    "contract_number": "CWP-0562",
+    "change_order_number": "3A",
+    "date": "2025-02-21",
+    "requested_by": "Nadia Ferrante",
+    "description": "Walnut veneer wall panels at the elevator lobby in place of the plastic laminate shown on A-401. The laminate mockup looked too orange under the new lights.",
+    "amount": 8424,
+    "schedule_impact_days": 0,
+    "approval_status": null
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "voicemail transcript about a stair",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": null,
+    "date": "2026-02-04",
+    "requested_by": "Hadrian Cole",
+    "description": "The treads that came in are red oak and your drawings say white oak. What I want to do is send those back, go with the white oak, and then while the stair's apart I'd like to close in the risers too because the inspector is not gonna like that gap.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

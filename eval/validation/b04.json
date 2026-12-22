@@ -1,0 +1,15 @@
+{
+  "style": "exported text message log",
+  "expected": {
+    "project_name": "Roark Residence Addition",
+    "contract_number": "2025-14",
+    "change_order_number": "5",
+    "date": "2025-05-06",
+    "requested_by": "Owen Thackery",
+    "description": "I'd like to swap the cedar lap on the north and west walls for prefinished fiber cement. The cedar I can get right now is full of knots and the yard won't take it back once the bundles are open.",
+    "amount": 4310,
+    "schedule_impact_days": null,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "county facilities price and time revision",
+  "expected": {
+    "project_name": "Annex Roof and Chiller Replacement",
+    "contract_number": "FM-2210-B",
+    "change_order_number": "2",
+    "date": "2024-11-06",
+    "requested_by": "Kessler Brandt Mechanical LLC",
+    "description": "Final completion is moved out because the chiller manufacturer slipped its factory ship date from November 18, 2024 to December 20, 2024. Roofing is finished and is not affected.",
+    "amount": 0,
+    "schedule_impact_days": 32,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

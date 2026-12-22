@@ -1,0 +1,22 @@
+CHANGE NOTICE;;;;
+Notice ref;CN-0031;;;
+Job name;Tiefenach Ferry Terminal waiting room fit out;;;
+Purchase order;PO 77120;;;
+Contract no;;;;
+Raised on;;;;
+Site meeting;2025-11-18;;;
+Raised at the request of;Harbour Office;;;
+Change;"Supply and fit heating mats under the vinyl behind the ticket counters; staff have complained about the cold draught from the ramp door";;;
+Programme effect;1 week longer;;;
+;;;;
+Line;Item;Qty;Rate EUR;Total EUR
+1;Heating mat 1.2 x 3.0 m;4;612.00;2'448.00
+2;Thermostat with floor sensor;2;189.50;379.00
+3;Electrician, per hour;22;94.00;2'068.00
+4;Lift and relay vinyl;1;1'150.00;1'150.00
+;;;Addition to contract;6'245.00
+;;;;
+Contractor;Innenbau Kestner;;;
+Quote no;LQ 2206;;;
+Site contact;W. Tamm;;;
+Fit out budget (for info);48'500.00;;;

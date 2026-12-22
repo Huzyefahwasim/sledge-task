@@ -1,0 +1,55 @@
+#marrow-creek-clinic
+Topic: Marrow Creek Clinic, job 2416. Gate code changed 4/28, ask Wes
+
+               Thursday, May 8, 2025
+
+Wes Tarrant  7:12 AM
+storefront at the pharmacy pickup is going to be a problem
+the frame on the drawings is 6'0 and the counter behind it is 7'4. youd have 16 inches of counter behind a wall
+
+Juno Abara  7:15 AM
+which one is wrong
+
+Wes Tarrant  7:16 AM
+the frame. counter has to be that long for two registers
+I want to widen the storefront to 7'4 so it matches the counter
+
+Juno Abara  7:20 AM
+ok open a change so we have it on the list
+
+ChangeLog  APP  7:41 AM
+PCO 031 opened 05/08/2025
+originator: Wes Tarrant
+contract:
+amount:
+days:
+status: open, needs pricing
+
+Priya Lindholm  8:03 AM
+Is 031 going to the owner this week? My monthly report is due tomorrow
+
+Juno Abara  8:05 AM
+not without a price. glass guy says he'll have one tuesday
+
+Priya Lindholm  8:06 AM
+The glass allowance is $22,500 and 19,100 of it is spent, so there is 3,400 left if you want to use that
+
+Juno Abara  8:09 AM
+wont be enough. leave the amount blank for now
+
+Wes Tarrant  8:31 AM
+fyi the last frame took 3 weeks to get here. no idea on this one, depends if they have it or have to make it
+
+Juno Abara  8:33 AM
+so no days yet either. Priya just put 031 down as waiting. owner has to ok it once we have the numbers
+
+Priya Lindholm  8:34 AM
+Will do
+
+               Friday, May 9, 2025
+
+Wes Tarrant  6:50 AM
+who has the key to the roof hatch
+
+Priya Lindholm  7:02 AM
+Me, sorry, it's in my coat

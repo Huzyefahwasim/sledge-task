@@ -1,0 +1,15 @@
+{
+  "style": "subcontract change order with deduct",
+  "expected": {
+    "project_name": "Wexholme Library Renovation",
+    "contract_number": "CV-1190-0841",
+    "change_order_number": "3",
+    "date": "2025-08-07",
+    "requested_by": null,
+    "description": "Leave out the glazed partition at Study Room 2 (frame type F7, about 96 sf) and patch the track pockets that are already cast. The room stays open to the stacks on the revised furniture plan.",
+    "amount": -5910,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": "The revised subcontract value is shown as 227,040.00, but 221,130.00 less the 5,910.00 deduct is 215,220.00."
+}

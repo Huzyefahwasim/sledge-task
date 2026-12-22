@@ -1,0 +1,74 @@
+CORVANE COUNTY FLOOD CONTROL DISTRICT
+CONTRACT MODIFICATION                                                        PAGE 1 OF 2
+________________________________________________________________________________________
+1. CONTRACT TYPE            2. MODIFICATION NUMBER       3. DATE OF THIS MODIFICATION
+   Firm fixed price            P00007                       06 MAY 2025
+________________________________________________________________________________________
+4. CONTRACT NUMBER BEING MODIFIED                        5. AWARD DATE
+   FCD 23 C 0418                                            19 SEP 2023
+________________________________________________________________________________________
+6. REQUISITION NO.          7. PROJECT NO.
+   RQ 25 1140                  88212
+________________________________________________________________________________________
+8. ISSUED BY                                             9. CONTRACTOR
+   Contracts Branch                                         Tull & Arrowood Mechanical Inc.
+   410 Levee Road, Room 12                                  77 Cannery Spur
+   555.0142                                                 555.0177   fax 555.0178
+________________________________________________________________________________________
+10. PROJECT NAME AND PLACE OF WORK
+    Lower Sallow Creek Pump Station No. 3
+    End of Basin Road (gate code from the duty operator)
+________________________________________________________________________________________
+11. AUTHORITY FOR THIS MODIFICATION (mark one)
+    [ ] Changes clause, issued by the District alone
+    [X] Agreement of both parties
+    [ ] Administrative correction, no effect on price or time
+________________________________________________________________________________________
+12. ACCOUNTING DATA
+    Fund 4410   Object 6230   Activity PS3
+    Net increase by this action: $64,260.00
+________________________________________________________________________________________
+13. DESCRIPTION OF MODIFICATION (continue on page 2 if needed)
+
+    a. Replace the two specified 400 amp manual transfer switches in the motor control
+    room with automatic transfer switches, including control wiring to the station PLC
+    and revised one line diagrams. The change is needed because the standby generator
+    will now have to start unattended during high water.
+
+    b. The contract price is changed as follows:
+         Price before this modification .............. $7,204,955.00
+         Increase .................................... $   64,260.00
+         Price after this modification ............... $7,269,215.00
+
+    c. The contract completion date is extended by 30 calendar days, from 12 NOV 2025
+    to 12 DEC 2025.
+
+    d. Modifications P00001 through P00006 added a net $311,455.00 to the award price of
+    $6,893,500.00. They are not affected by this action.
+
+DISTRICT FORM 30 (REV 4/19)                                 Previous edition may be used
+
+
+CONTINUATION SHEET       Contract FCD 23 C 0418       Mod P00007             PAGE 2 OF 2
+
+    e. Price breakdown as negotiated 22 APR 2025:
+
+         Transfer switches, 400A service rated, 2 ea         38,740.00
+         Installation labor, 212 hrs at 69.00                14,628.00
+         Conduit, control wire, PLC input card                4,165.00
+         Engineering and drawing updates                      1,967.00
+                                                             _________
+         Subtotal                                            59,500.00
+         Overhead and profit, 8%                              4,760.00
+         Total                                               64,260.00
+
+    f. Liquidated damages stay at $1,150.00 per day, counted from the new date.
+
+    g. The Contractor releases the District from any further claim for this change. Except
+    as changed here, every term of the contract named in block 4 stays in effect.
+
+14A. SIGNED FOR THE CONTRACTOR                           14B. DATE SIGNED
+     /s/ Renata Tull, President                               09 MAY 2025
+
+15A. SIGNED FOR THE DISTRICT                             15B. DATE SIGNED
+     /s/ Omar Pettigrove, Contracting Officer                 13 MAY 2025

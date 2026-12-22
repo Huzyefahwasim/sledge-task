@@ -1,0 +1,15 @@
+{
+  "style": "Web form entry received by email",
+  "expected": {
+    "project_name": "Orchard Court Senior Center, kitchen and dining",
+    "contract_number": null,
+    "change_order_number": null,
+    "date": "2025-10-07",
+    "requested_by": "Priya Ostrowe",
+    "description": "We would like to use Ashen Mist quartz instead of Calder Grey on the serving counters. our supplier is out of Calder Grey until january and the two are the same thickness and the same price",
+    "amount": 0,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

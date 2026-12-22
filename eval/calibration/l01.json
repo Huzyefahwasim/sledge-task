@@ -1,0 +1,15 @@
+{
+  "style": "UK variation order with priced schedule",
+  "expected": {
+    "project_name": "Wrackmoor Quay Flood Wall and Slipway repairs",
+    "contract_number": "TEL/CW/2231",
+    "change_order_number": "7",
+    "date": "2025-06-04",
+    "requested_by": null,
+    "description": "Break out and recast 14 lin m of the existing toe beam between ch. 62 and ch. 76, where trial pits showed the old concrete to be undermined and the reinforcement exposed.",
+    "amount": 26568.08,
+    "schedule_impact_days": 21,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

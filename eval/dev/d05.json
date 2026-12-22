@@ -1,0 +1,15 @@
+{
+  "style": "carbon copy extra work ticket",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "7",
+    "date": "2024-08-19",
+    "requested_by": "Corwin Finch",
+    "description": "Put in a floor drain with a trap primer in the laundry room and patch the slab where it was cut.",
+    "amount": 1485.00,
+    "schedule_impact_days": 1,
+    "approval_status": "approved"
+  },
+  "problem": "The new total of $37,865.00 does not equal the old total of $36,200.00 plus the $1,485.00 extra, which comes to $37,685.00."
+}

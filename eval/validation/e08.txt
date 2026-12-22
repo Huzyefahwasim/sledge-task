@@ -1,0 +1,54 @@
+ROUTING SLIP                                                  document control no. 5561
+subject: FCO-012, bypass at P-3
+
+   stop                                   in             out            initials
+   1  plant engineering, M. Okonjo        2025-09-18     2025-09-18     mo
+   2  capital projects, S. Varley         2025-09-18     2025-09-19     sv
+   3  accounts payable                    2025-09-22
+original goes back to capital projects, room B07
+
+
+HALDEN RIDGE HOSPITAL       Facilities and Capital Projects
+FIELD CHANGE ORDER                                                             FCO-012
+
+issued               2025-09-18
+for                  Halden Ridge Hospital Chiller Plant Renewal
+job / PO             job HRH-1140, PO 4500071822
+contract number
+contractor           Wendt Callow Mechanical
+originator           Martha Okonjo
+drawing              M-601 rev 2
+
+work to be done      Install a temporary chilled water bypass around pump P-3 so the seized
+                     isolation valve can be cut out without shutting off cooling to the operating rooms.
+how it is paid       time and material, NOT TO EXCEED $27,500.00. Stop and call before going over.
+schedule             10 calendar days added
+value of the job     $688,200.00 before, up to $715,700.00 after
+
+decision             [x] approved     [ ] approved with comments     [ ] refused
+                     Simone Varley, Director, Capital Projects           2025-09-19
+
+
+HOW THE CAP WAS FIGURED                                        Wendt Callow estimate 3307
+
+   pipefitter              120 h    x     98.00       11,760.00
+   foreman                  40 h    x    112.00        4,480.00
+   pipe, hose, fittings                                6,940.00
+   pump rental               2 wk   x  1,150.00        2,300.00
+                                                      25,480.00
+   markup 7.5%                                         1,911.00
+                                                      27,391.00
+   cap rounded up to                                  27,500.00
+
+
+From: Tim Callow
+Sent: 2025-09-26 16:55
+To: Simone Varley
+Subject: FCO-012 spend so far
+
+Signed tickets thru tonight come to $9,812.40. Bypass is running and holding 44 degrees. Valve cut is set
+for Saturday the 4th, start 0500, about 6 hours. The rental outfit wants its pump back by 2025-10-10.
+Do you want the leftover hose or should we take it?
+
+Tim
+555-0129

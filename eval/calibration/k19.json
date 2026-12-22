@@ -1,0 +1,15 @@
+{
+  "style": "scanned parks board routing slip",
+  "expected": {
+    "project_name": "Tumblewood Splash Pad Replacement",
+    "contract_number": "GPB-2617",
+    "change_order_number": "1",
+    "date": "2026-07-01",
+    "requested_by": "Windle & Sorrell Landscape",
+    "description": null,
+    "amount": 6312,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

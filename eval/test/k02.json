@@ -1,0 +1,15 @@
+{
+  "style": "subcontract change order with quotes",
+  "expected": {
+    "project_name": "Marrowby Medical Office Building, Level 3 Tenant Work",
+    "contract_number": "1180-09-S",
+    "change_order_number": "4",
+    "date": "2026-02-11",
+    "requested_by": null,
+    "description": "Add a floor sink with trap primer in Soiled Utility 318 and run 1-1/2 inch indirect waste to it from the ice machine. The ice machine was put on the equipment list after the rough-in drawings went out.",
+    "amount": 7184.1,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

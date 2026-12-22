@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "contract 5512-C",
+    "value": "5512-C"
+  },
+  "change_order_number": {
+    "quote": "CHG ORDER \"TWO\"",
+    "value": "2"
+  },
+  "date": {
+    "quote": "11-18-25",
+    "value": "2025-11-18"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Pump room block walls get 2 coats of filler and 1 coat of epoxy. Spec only had primer and that wont hold up to washdown.",
+    "value": "Pump room block walls get 2 coats of filler and 1 coat of epoxy. Spec only had primer and that wont hold up to washdown."
+  },
+  "amount": {
+    "quote": "add $1,150.00 to the contract",
+    "value": 1150.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

@@ -1,0 +1,70 @@
+From: Hollis Quist
+Sent: Tuesday, March 24, 2026 4:41 PM
+To: Renata Lisle
+Subject: RE: RE: RE: ceiling credit, Library
+Attachments: CO6_signed.pdf; ferrowby_rev2.xls
+
+Signed. Thanks for pushing on the number.
+
+Hollis Quist
+Larkspindle Library Trust, 555-0114
+
+> From: Renata Lisle
+> Sent: Thursday, March 19, 2026 10:05 AM
+> To: Hollis Quist
+> Subject: RE: RE: ceiling credit, Library
+>
+> Hollis, change order 6 is attached for you to sign, with Ferrowby's second sheet.
+> They went from 9,400 to 11,920 once they counted the blocking and fixed the tile rate.
+>
+>> From: Renata Lisle
+>> Sent: Monday, March 16, 2026 2:30 PM
+>> To: Caspian Ferrowby
+>> Subject: RE: ceiling credit, Library
+>>
+>> Caspian, 9,400 is light. You left out the wall blocking and your tile rate looks
+>> high to me. Please redo it.
+>>
+>>> From: Caspian Ferrowby
+>>> Sent: Friday, March 13, 2026 9:18 AM
+>>> To: Renata Lisle
+>>> Subject: ceiling credit, Library
+>>>
+>>> Renata, we can drop the wood ceiling in Reading Room B and hang regular tile.
+>>> I get a credit of 9,400.00. Let me know.
+
+This message is meant for the person it is addressed to. If it came to you by mistake
+please delete it and tell the sender.
+
+
+CO6_signed.pdf
+
+Merriday Construction Managers
+C.O. #6 / Owner Change Order
+
+CM Project / Larkspindle Public Library Addition
+CM Job Code / 25-118
+Prime Agreement # / LLT-0093-A
+Drawn Up / Mar 19, 2026
+Proposed By / Ferrowby Ceilings Inc.
+Narrative / Delete the linear wood ceiling in Reading Room B and hang 2x4 lay-in acoustical tile in its place. The saving lets the Trust keep the rooftop terrace.
+Price Effect / (11,920.00)
+Time Effect /
+Contract Value Before / 2,418,655.00
+Contract Value After / 2,406,735.00
+State / Approved
+
+For the Trust / Hollis Quist, 3/24/26
+For Merriday / Renata Lisle, 3/19/26
+
+
+ferrowby_rev2.xls
+
+Ferrowby Ceilings Inc.	rev 2	3/18/2026
+Reading Room B
+item	qty	unit	price	ext
+linear wood ceiling, delete	1280	sf	-13.75	-17600.00
+wall blocking, delete	1	ls	-1040.00	-1040.00
+2x4 lay-in tile and grid, add	1280	sf	5.25	6720.00
+			net	-11920.00
+takes the place of the sheet sent 3/13/2026 (-9400.00)

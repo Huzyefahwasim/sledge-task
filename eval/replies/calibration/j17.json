@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Corran Mouth Slipway andDrainage",
+    "value": "Corran Mouth Slipway and Drainage"
+  },
+  "contract_number": {
+    "quote": "Contract reference CM/DS/118",
+    "value": "CM/DS/118"
+  },
+  "change_order_number": {
+    "quote": "Variation VO-06",
+    "value": "VO-06"
+  },
+  "date": {
+    "quote": "Date of issue 04/09/2024",
+    "value": "2024-09-04"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Omit the twoprecast headwalls at thelower outfall, which the August levels show is notneeded.",
+    "value": "Omit the two precast headwalls at the lower outfall, which the August levels show is not needed. The last 64 metres of pipe are to be 150 instead of 225, with marker posts along the line."
+  },
+  "amount": {
+    "quote": "NET OMISSlON 5,840.00",
+    "value": -5840.0
+  },
+  "schedule_impact_days": {
+    "quote": "Thetirne for cornpletion is shortened by 3 days",
+    "value": -3
+  },
+  "approval_status": {
+    "quote": "lssued in two copies forsignature.",
+    "value": "pending"
+  }
+}

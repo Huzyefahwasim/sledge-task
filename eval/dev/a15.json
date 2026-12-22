@@ -1,0 +1,15 @@
+{
+  "style": "irrigation district denied change request",
+  "expected": {
+    "project_name": "Lateral 7 Check Structure Replacement",
+    "contract_number": "23-204C",
+    "change_order_number": null,
+    "date": "2024-07-08",
+    "requested_by": "Quarry Bend Concrete Works",
+    "description": "Use precast wall panels in place of cast in place concrete at both check structures. Precast would let us keep working through irrigation season without dewatering the lateral.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

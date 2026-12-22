@@ -1,0 +1,15 @@
+{
+  "style": "withdrawn change log card",
+  "expected": {
+    "project_name": "Penhallow Row Houses",
+    "contract_number": null,
+    "change_order_number": "SCO-021",
+    "date": "2025-07-02",
+    "requested_by": "Caspar Thorn",
+    "description": null,
+    "amount": -1915,
+    "schedule_impact_days": 2,
+    "approval_status": "void"
+  },
+  "problem": null
+}

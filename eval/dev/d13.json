@@ -1,0 +1,15 @@
+{
+  "style": "architect form for lab work",
+  "expected": {
+    "project_name": "Alderman Hall Laboratory Renovation",
+    "contract_number": null,
+    "change_order_number": "9A",
+    "date": "2025-07-30",
+    "requested_by": "Philippa Roswell",
+    "description": "Move two fume hoods in Lab 118 to the east wall, extend the exhaust duct to reach them, and add a 208 volt circuit for the cold room compressor. The west wall can not hold the hoods because a new window goes there.",
+    "amount": 37940.00,
+    "schedule_impact_days": 10,
+    "approval_status": "pending"
+  },
+  "problem": "The four priced items add up to $37,540.00, but the total is given as $37,940.00."
+}

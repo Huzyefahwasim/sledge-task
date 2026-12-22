@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Project: Pellwick Free Library Chi1dren's Wing",
+    "value": "Pellwick Free Library Children's Wing"
+  },
+  "contract_number": {
+    "quote": "Contract No: PFL-2023-07",
+    "value": "PFL-2023-07"
+  },
+  "change_order_number": {
+    "quote": "Change Order No: 004",
+    "value": "4"
+  },
+  "date": {
+    "quote": "Dated: June 11, 2024",
+    "value": "2024-06-11"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Remove and replace tw0 rotted roof beams above the story room, uncovered when the plaster ceiling carne down.",
+    "value": "Remove and replace two rotted roof beams above the story room, uncovered when the plaster ceiling came down. Includes shoring, new laminated beams on the existing pockets and patching of the deck."
+  },
+  "amount": {
+    "quote": "This change (add) $ 17,940.00",
+    "value": 17940.0
+  },
+  "schedule_impact_days": {
+    "quote": "Days added by this change: 9 calendar",
+    "value": 9
+  },
+  "approval_status": {
+    "quote": "N0t binding until all three parties below have signed.",
+    "value": "pending"
+  }
+}

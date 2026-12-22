@@ -1,0 +1,83 @@
+RIDGELEY MARSH ENGINEERS
+318 Toller Street, Suite 4            phone 555-0117            fax 555-0118
+
+                                  LETTER OF TRANSMITTAL
+
+To:      Cutbank Underground LLC                       December 3, 2024
+         PO Box 1160                                   our file P-4417
+Attn:    Pete Lindqvist
+
+Pete,
+
+Enclosed for your use on the Sable Hollow sewer, phase 2:
+
+    copies    dated       what it is
+    2         11/14/24    Change Order 2, signed by everybody
+    1         11/12/24    quantity sheet that goes with it
+    1         10/29/24    Tamber Pipe quote, your copy back
+
+Please keep one change order in the field office set. The new manhole schedule comes next week with
+revised sheet C-14. Pay request 5 is still missing the certified payrolls for October.
+
+T. Abernethy
+cc: District office, file
+
+SABLE HOLLOW SANITARY DISTRICT
+
+CHANGE ORDER NUMBER TWO
+
+NAME OF WORK       Sable Hollow Interceptor Sewer, Phase 2
+CONTRACT           No. 22-08-S
+CONTRACTOR         Cutbank Underground LLC
+PREPARED BY        Ridgeley Marsh Engineers
+DATE               November 14, 2024
+
+What changes and why
+
+Rock was hit above the elevations shown in the borings between stations 12+40 and 15+10. This order
+pays for the additional rock excavation at the bid unit price, adds 118 feet of 12 inch PVC sewer to
+carry the line past the outcrop, and deletes manhole 9, which is no longer needed.
+
+Effect on contract price
+
+      Price in the signed contract              $2,417,350.00
+      Change Order One                             (18,200.00)
+      Price before this order                    2,399,150.00
+      This order, add                               55,801.00
+      Price after this order                    $2,454,951.00
+
+Effect on contract time
+
+      Working days in the contract                        180
+      Added by Change Order One                             0
+      Added by this order                                  15
+      Working days now allowed                            195
+
+The rest of the contract is not changed by this order.
+
+Engineer       Tobias Abernethy (signed)                       11/18/2024
+Contractor     P. Lindqvist (signed)                           11/20/2024
+District       Corinne Mabry, Board President (signed)         11/26/2024
+
+Quantity sheet, Change Order 2                                                  11/12/24
+
+Bid item   Description                         Unit      Qty     Unit price      Extension
+14         Rock excavation in trench           CY        640          86.00      55,040.00
+22         12 inch PVC sewer, SDR 35           LF        118          64.50       7,611.00
+31         Standard manhole, delete no. 9      EA         -1       6,850.00      (6,850.00)
+                                                                        Net      55,801.00
+
+Rock was measured on 11/6/24 by the inspector and the contractor together. Bid quantity for item 14
+was 210 CY and is used up.
+
+TAMBER PIPE & SUPPLY                                              QUOTATION  50933
+
+Date 10/29/24        Good until 11/28/24        Terms net 30        Our truck
+Quoted to: Cutbank Underground, Sable Hollow job
+
+   126 ft    12 in. SDR 35 gasketed sewer pipe, 14 ft lengths      41.20      5,191.20
+     4 ea    flexible manhole connectors, 12 in.                  212.00        848.00
+     1       freight                                                            385.00
+                                              Total, tax exempt               $6,424.20
+
+   Stock item. About 3 weeks from order.

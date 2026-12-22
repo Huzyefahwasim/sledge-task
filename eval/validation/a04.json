@@ -1,0 +1,15 @@
+{
+  "style": "water district fill in agreement form",
+  "expected": {
+    "project_name": "Booster Station 4 Suction Main",
+    "contract_number": "DV-1187",
+    "change_order_number": "2",
+    "date": "2025-02-12",
+    "requested_by": "Skarsten Underground Co.",
+    "description": "Delete 180 linear feet of 24 inch steel casing at the Orchard Lane crossing. The crossing will be open cut instead of bored because the road is already closed for paving.",
+    "amount": -21950.00,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

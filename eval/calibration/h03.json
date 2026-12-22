@@ -1,0 +1,15 @@
+{
+  "style": "forwarded email thread with quote",
+  "expected": {
+    "project_name": "Fallowmere Fire Station No. 3",
+    "contract_number": "2024-FM-031",
+    "change_order_number": "6",
+    "date": "2026-06-24",
+    "requested_by": "Chief Darnell Osgrove",
+    "description": "Move the standby generator from the west side to behind the apparatus bay, so the exhaust is not blowing in under the bunk room windows. The new spot needs a 10 by 14 concrete pad, sixty feet of conduit trench and four bollards.",
+    "amount": 17109.4,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": "The reply approves the change at $17,190.40, but the change order itself comes to $17,109.40."
+}

@@ -1,0 +1,15 @@
+{
+  "style": "faxed change request, price open",
+  "expected": {
+    "project_name": "Grebe Landing Clubhouse",
+    "contract_number": null,
+    "change_order_number": "PCO 017",
+    "date": "2025-06-05",
+    "requested_by": "Tamsin Achterberg",
+    "description": "The deck joists on the lake side need to be doubled at 12 inches on center because the hot tub was moved onto the deck after the framing package was bought.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

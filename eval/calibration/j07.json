@@ -1,0 +1,15 @@
+{
+  "style": "carbon copy extra slip",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "9",
+    "date": "2023-04-18",
+    "requested_by": "Tobias Renner",
+    "description": "Run 2 extra circuits to the walk-in cooler. Panel B is full so add a 12 space sub panel.",
+    "amount": 2185,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

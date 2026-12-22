@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "CARRlCK FEN HARBOR COMMISSION",
+    "value": "North Pier Decking Renewal"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "REQUEST F0R CHANGE       CR-18",
+    "value": "CR-18"
+  },
+  "date": {
+    "quote": "DATE SENT       5 Sept. 2023",
+    "value": "2023-09-05"
+  },
+  "requested_by": {
+    "quote": "FROM            Tidewrack Marine Works",
+    "value": "Tidewrack Marine Works"
+  },
+  "description": {
+    "quote": "We found the caps 0n bents 4 throuqh 9 split along the grain and they will not hold the deck screws.",
+    "value": "The caps on bents 4 through 9 are split along the grain and will not hold the deck screws. The contractor proposes to replace all six with new treated caps before decking resumes."
+  },
+  "amount": {
+    "quote": "$58,300.00",
+    "value": 58300.0
+  },
+  "schedule_impact_days": {
+    "quote": "12 calendar days",
+    "value": 12
+  },
+  "approval_status": {
+    "quote": "[X] REJECTED",
+    "value": "rejected"
+  }
+}

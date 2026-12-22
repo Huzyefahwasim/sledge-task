@@ -1,0 +1,15 @@
+{
+  "style": "school board roofing packet",
+  "expected": {
+    "project_name": "Quillhaven Middle School Gym Roof Replacement",
+    "contract_number": "QCS-2025-44",
+    "change_order_number": "2",
+    "date": "2026-04-17",
+    "requested_by": null,
+    "description": "Take out and replace 1,390 square feet of rusted steel roof deck and wet insulation over the east bleachers. The damage was hidden until the old roof was torn off.",
+    "amount": 19460,
+    "schedule_impact_days": 8,
+    "approval_status": "pending"
+  },
+  "problem": "The total going out is printed as 639,375.00, but the 620,275.00 coming in plus this change of 19,460.00 is 639,735.00."
+}

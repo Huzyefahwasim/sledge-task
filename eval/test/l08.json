@@ -1,0 +1,15 @@
+{
+  "style": "work order revision with deduct",
+  "expected": {
+    "project_name": "Dalloway Hall Re-Roof, North Wing",
+    "contract_number": null,
+    "change_order_number": "2",
+    "date": "2025-06-17",
+    "requested_by": "Dot Ramsdell",
+    "description": "Leave the old copper gutters on the north wing and delete the new aluminum gutters. Gutters were hosed out and checked 6-10 and they are sound.",
+    "amount": -3180,
+    "schedule_impact_days": -4,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

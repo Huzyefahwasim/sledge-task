@@ -1,0 +1,15 @@
+{
+  "style": "flooring extra work slip",
+  "expected": {
+    "project_name": "Dunmarrow Dental Remodel",
+    "contract_number": null,
+    "change_order_number": "12",
+    "date": "2024-08-22",
+    "requested_by": "Colm Haverty",
+    "description": "Tear out sheet vinyl in the lab and float the slab, it is 3/4 inch low at the north wall. New plank to match operatory 2.",
+    "amount": 1564.4,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

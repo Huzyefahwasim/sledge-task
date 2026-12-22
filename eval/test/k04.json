@@ -1,0 +1,15 @@
+{
+  "style": "email chain with signed credit",
+  "expected": {
+    "project_name": "Larkspindle Public Library Addition",
+    "contract_number": "LLT-0093-A",
+    "change_order_number": "6",
+    "date": "2026-03-19",
+    "requested_by": "Ferrowby Ceilings Inc.",
+    "description": "Delete the linear wood ceiling in Reading Room B and hang 2x4 lay-in acoustical tile in its place. The saving lets the Trust keep the rooftop terrace.",
+    "amount": -11920,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

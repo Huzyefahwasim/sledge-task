@@ -1,0 +1,15 @@
+{
+  "style": "Irish architect's site variation sheet",
+  "expected": {
+    "project_name": "Ballyorrin Bakery New Dispatch Bay",
+    "contract_number": "DPA/C/418",
+    "change_order_number": "6A",
+    "date": "2025-10-09",
+    "requested_by": "Ballyorrin Bakery Ltd",
+    "description": "Widen the dispatch bay opening from 3.2 m to 4.6 m and fit a second roller shutter, so that two vans can load at the same time.",
+    "amount": null,
+    "schedule_impact_days": 14,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

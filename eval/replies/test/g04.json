@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Re:              Hatchery Road Pump Station Upgrades",
+    "value": "Hatchery Road Pump Station Upgrades"
+  },
+  "contract_number": {
+    "quote": "Agreement No.:   2022-WS-58",
+    "value": "2022-WS-58"
+  },
+  "change_order_number": {
+    "quote": "PCO 031",
+    "value": "PCO 031"
+  },
+  "date": {
+    "quote": "Date of PCO:     4 Feb 2025",
+    "value": "2025-02-04"
+  },
+  "requested_by": {
+    "quote": "Submitted by:    Strandmoor Utility Contractors",
+    "value": "Strandmoor Utility Contractors"
+  },
+  "description": {
+    "quote": "Add wellpoints along the north wall of the wet well and run them around the clock until the base slab",
+    "value": "Add wellpoints along the north wall of the wet well and run them around the clock until the base slab is poured. Groundwater was met at elevation 412, about six feet higher than the boring logs show."
+  },
+  "amount": {
+    "quote": "",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "(X) Adds  12  calendar days",
+    "value": 12
+  },
+  "approval_status": {
+    "quote": "(X) Under review, waiting on the quote",
+    "value": "pending"
+  }
+}

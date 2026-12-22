@@ -1,0 +1,15 @@
+{
+  "style": "transit request refused by agency",
+  "expected": {
+    "project_name": null,
+    "contract_number": "FMT-1047-R",
+    "change_order_number": "RCO-17",
+    "date": "2026-01-12",
+    "requested_by": "Ulmstead Kerr Rail",
+    "description": "Add a second shift for track and signal work from Switch 14 to Switch 22 so the line can reopen before the summer service change. The first shift alone cannot recover the days lost to the December ice storm.",
+    "amount": 83100.00,
+    "schedule_impact_days": -15,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

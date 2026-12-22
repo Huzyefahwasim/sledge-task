@@ -1,0 +1,118 @@
+THORNQUAY CONTRACTING GROUP
+Potential Change Order                                                  PCO 023
+===============================================================================
+
+Project Name & Location:   Pennick Harbor Ferry Terminal Upgrades
+                           1 Slip Road, Pennick Harbor
+Contract Number:           PHF-2025-003
+Issued:                    05/21/2026
+Originator:                Nils Averbeck
+Owner:                     Pennick Harbor Ferry Authority
+Architect:                 Studio Grebe
+See also:                  RFI 061, field sketch FS-12, progress meeting of 05/07/2026
+Cost code:                 01-9023
+Carried in our forecast:   $65,000.00
+
+Narrative
+---------
+When the old ticket counter came out, the wall behind it turned out to hold the
+main conduits for the fire alarm and the gate controls, so it cannot be removed as
+drawn. This change builds a furred chase to keep the conduits, moves the new ticket
+counter 3 feet east and patches the terrazzo where the counter moved.
+
+Work is limited to the ticket hall between grids 4 and 6. Nothing changes on the
+dock side or in the waiting room.
+
+Subcontractor pricing
+---------------------
+Quoted is the price on the sub's letter. Carried is what we settled on after the
+scope review on 05/18/2026, and it is the figure used in this PCO.
+
+Trade         Firm                          Quote         Quoted        Carried
+Electrical    Orrin Tack Electric           Q-1187     14,220.00      13,650.00
+Drywall       Plumbline & Fitch Interiors   26-0441     8,965.00       8,965.00
+Fire alarm    Cresset Alarm & Signal        5520        3,480.00       3,480.00
+Terrazzo      Ledgemont Terrazzo            T-309      11,875.00      11,200.00
+Painting      Wexcombe Painting             1764        2,150.00       2,150.00
+                                                       ---------      ---------
+                                                       40,690.00      39,445.00
+
+Thornquay Contracting Group              PCO 023                    Page 1 of 3
+
+
+Our own forces
+--------------
+                                     Qty   Unit          Rate         Amount
+Carpenter foreman                     24   hr           94.00       2,256.00
+Carpenter                             56   hr           82.50       4,620.00
+Laborer                               40   hr           61.25       2,450.00
+Dust wall, mats and air scrubber       1   lot       1,140.00       1,140.00
+Dumpster, 20 yard                      2   ea          585.00       1,170.00
+                                                                   ---------
+                                                                   11,636.00
+
+Markup and total
+----------------
+Subcontractors, carried                                            39,445.00
+Our own forces                                                     11,636.00
+Cost                                                               51,081.00
+Fee on subcontractors, 5%                                           1,972.25
+Overhead and profit on our own forces, 15%                          1,745.40
+Running total                                                      54,798.65
+Liability insurance, 0.95%                                            520.59
+Running total                                                      55,319.24
+Payment and performance bond, 1.1%                                    608.51
+
+TOTAL PCO 023                                                     $55,927.75
+
+Priced but not included
+-----------------------
+Option A, replace the whole terrazzo bay instead of patching    add 22,400.00
+Option B, do the demolition at night                            add  6,850.00
+
+These are for the Owner's information. They are not in the total above and can be
+added by a seperate PCO until 06/19/2026.
+
+Time
+----
+This change adds 10 calendar days to the contract time. The terrazzo needs 7 days
+to cure before it can be ground, and those 7 days are inside the 10.
+
+Thornquay Contracting Group              PCO 023                    Page 2 of 3
+
+
+Where the contract stands
+-------------------------
+Original contract sum                                           8,416,000.00
+Approved change orders 1 through 14                               212,385.40
+Contract sum before this PCO                                    8,628,385.40
+This PCO                                                           55,927.75
+Contract sum if this PCO goes through                           8,684,331.15
+
+Other PCOs still open, not counted above:
+   PCO 019   gate motor upgrade                                    17,650.00
+   PCO 022   relocate bike racks                                    4,118.20
+
+Retainage is held at 5% on change order work, the same as the base contract.
+
+Backup attached
+---------------
+(a) The five sub letters listed on page 1
+(b) Photos of the wall, taken 05/05/2026
+(c) Field sketch FS-12
+(d) Labor rate sheet in effect since 01/01/2026
+
+Owner review
+------------
+Please mark one and return. The work above does not start until this is signed.
+
+   [ ] Approved        [ ] Not approved        [ ] Revise and send back
+
+Signature: ____________________________     Signed on: ____________________
+
+Comments:
+
+
+Questions: Nils Averbeck, 555-0124, ext. 17
+
+Thornquay Contracting Group              PCO 023                    Page 3 of 3

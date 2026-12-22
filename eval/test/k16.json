@@ -1,0 +1,15 @@
+{
+  "style": "fire district board packet",
+  "expected": {
+    "project_name": "Orrinsdale Fire Station 3 Addition and Renovation",
+    "contract_number": "OFD-S3-2025",
+    "change_order_number": "12",
+    "date": "2026-07-01",
+    "requested_by": "Chief Anselm Dacre",
+    "description": "Replace the sealed concrete finish in the apparatus bay with a broadcast quartz epoxy floor and put in heavier trench drain grates. The sealer will not stand up to road salt, and the new tanker weighs more than the old grates can carry.",
+    "amount": 28750,
+    "schedule_impact_days": 11,
+    "approval_status": "approved"
+  },
+  "problem": "The board memo asks for 27,850.00, but the change order form and the contractor's proposal both say 28,750.00."
+}

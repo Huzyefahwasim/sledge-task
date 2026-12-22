@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "on the Oxbow Ferry Apartments job",
+    "value": "Oxbow Ferry Apartments"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "Rhea Sundberg wants the two laundry room doors",
+    "value": "Rhea Sundberg"
+  },
+  "description": {
+    "quote": "Rhea Sundberg wants the two laundry room doors on the Oxbow Ferry Apartments job switched to 90 minute fire rated ones.",
+    "value": "Switch the two laundry room doors to 90 minute fire rated doors, hung with closers, because the inspector wrote up the plain doors that were on the plans."
+  },
+  "amount": {
+    "quote": "say not to exceed $2,200 for both, hung, with closers",
+    "value": 2200.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "Rhea says thats approved go ahead and order",
+    "value": "approved"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "style": "Flat key equals value export",
+  "expected": {
+    "project_name": "Old Quarry Road Water Treatment Plant",
+    "contract_number": "WTP 1907 A",
+    "change_order_number": "21",
+    "date": "2025-02-28",
+    "requested_by": null,
+    "description": "Delete the second coat of epoxy on the clearwell walkway and leave a broom finish. The operators prefer the grip when it is wet.",
+    "amount": -6210,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

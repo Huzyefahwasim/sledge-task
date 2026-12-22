@@ -1,0 +1,15 @@
+{
+  "style": "county library draft change order",
+  "expected": {
+    "project_name": null,
+    "contract_number": "6LIB20-09A",
+    "change_order_number": "4",
+    "date": "2023-11-06",
+    "requested_by": "Thea Grunewald",
+    "description": "Replace the two sliding entry doors with swinging doors and low energy operators. The sliders stick in cold weather and patrons have been caught in them twice this fall.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

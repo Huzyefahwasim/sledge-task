@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Scheme: Ballyorrin Bakery New Dispatch Bay.",
+    "value": "Ballyorrin Bakery New Dispatch Bay"
+  },
+  "contract_number": {
+    "quote": "Building contract no. DPA/C/418.",
+    "value": "DPA/C/418"
+  },
+  "change_order_number": {
+    "quote": "SITE VARIATION SHEET 6A",
+    "value": "6A"
+  },
+  "date": {
+    "quote": "Sheet dated 09/10/2025.",
+    "value": "2025-10-09"
+  },
+  "requested_by": {
+    "quote": "Variation sought by Ballyorrin Bakery Ltd.",
+    "value": "Ballyorrin Bakery Ltd"
+  },
+  "description": {
+    "quote": "Widen the dispatch bay opening from 3.2 m to 4.6 m and fit a second roller shutter, so that two vans can load at the same time.",
+    "value": "Widen the dispatch bay opening from 3.2 m to 4.6 m and fit a second roller shutter, so that two vans can load at the same time. New lintel to engineer's sketch SK 12. Make good the render both sides. Keep the old stone sill for the client and store it separately."
+  },
+  "amount": {
+    "quote": "Not agreed yet.",
+    "value": null
+  },
+  "schedule_impact_days": {
+    "quote": "Two weeks are added.",
+    "value": 14
+  },
+  "approval_status": {
+    "quote": "Please do not start on site until the builder and the client have both signed.",
+    "value": "pending"
+  }
+}

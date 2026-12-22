@@ -1,0 +1,53 @@
+HAVERLOCK STROUD CONSTRUCTORS
+TRANSMITTAL 2318-061                                                     22-APR-24
+
+TO        OSTERHAGEN MASONRY CO., ATTN LOU OSTERHAGEN
+RE        TESSALY RIDGE MOB, SCO 07, SIGNED COPY
+
+ONE COPY FOR YOUR RECORDS. SHOW THE CREDIT AS ITS OWN LINE ON THE APRIL PAY APP. RETAINAGE STAYS
+AT 10 PERCENT UNTIL THE PUNCH LIST IS DONE. THE INSURANCE CERT WE HAVE RUNS OUT 30-JUN-24, PLEASE
+SEND A NEW ONE.
+
+                                                                         J. TILLERY
+                                                                         PROJECT ACCOUNTANT
+=================================================================================================
+                                 SUBCONTRACT CHANGE ORDER
+
+SCO NO.          SCO 07                                   SCO DATE       09-APR-24
+JOB              TESSALY RIDGE MEDICAL OFFICE BUILDING    JOB NO.        2318
+SUBCONTRACT #    2318-04200                               PREPARED BY    J. TILLERY
+SUBCONTRACTOR    OSTERHAGEN MASONRY CO.                   REQUESTED BY
+
+SCOPE OF THIS CHANGE
+DELETE THE BRICK VENEER AND BLOCK BACKUP AT THE LOADING DOCK SCREEN WALL, GRID F FROM 7 TO 9. A
+CHAIN LINK ENCLOSURE BY OTHERS TAKES ITS PLACE UNDER BULLETIN 5.
+
+                                                DEDUCT                   (12,480.00)
+
+ORIGINAL SUBCONTRACT                                                     418,900.00
+SCO 01 THROUGH 06                                                          9,675.00
+SUBCONTRACT BEFORE THIS CHANGE                                           428,575.00
+REVISED SUBCONTRACT                                                      441,055.00
+
+SCHEDULE: NO CHANGE. MASONRY COMPLETE STAYS AT 14-JUN-24.
+
+HAVERLOCK STROUD CONSTRUCTORS      RUSSELL STROUD      SIGNED 11-APR-24
+OSTERHAGEN MASONRY CO.             LOU OSTERHAGEN      SIGNED 17-APR-24
+=================================================================================================
+COST DETAIL, SCO 07                                                      RUN 08-APR-24
+
+CODE         ITEM                         QTY         RATE                 CREDIT
+04-2100      FACE BRICK                   1,040 SF    7.50               7,800.00
+04-2200      BLOCK BACKUP                   520 SF    6.25               3,250.00
+04-2900      SCAFFOLD, DOCK ONLY              1 LS                       1,430.00
+                                                                        12,480.00
+=================================================================================================
+SCO REGISTER          SUBCONTRACT 2318-04200          OSTERHAGEN MASONRY CO.
+
+01     30-OCT-23     ADDED CONTROL JOINTS                                1,850.00
+02     14-NOV-23     WINTER ENCLOSURE AND HEAT                           6,200.00
+03     05-DEC-23     COLOR CHANGE, PRECAST SILLS                         2,310.00
+04     16-JAN-24     DELETE PLANTER WALL                                (5,485.00)
+05     06-FEB-24     REWORK LINTELS AT STAIR 2                           3,420.00
+06     12-MAR-24     OVERTIME, TWO SATURDAYS                             1,380.00
+                     TOTAL 01 THROUGH 06                                 9,675.00

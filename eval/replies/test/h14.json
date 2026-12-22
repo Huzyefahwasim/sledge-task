@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Change Order No. 1 to Contract 2024-02, Clubhouse Pool Deck Replacement, dated September 9, 2024.",
+    "value": "Clubhouse Pool Deck Replacement"
+  },
+  "contract_number": {
+    "quote": "Change Order No. 1 to Contract 2024-02",
+    "value": "2024-02"
+  },
+  "change_order_number": {
+    "quote": "Change Order No. 1 to Contract 2024-02",
+    "value": "1"
+  },
+  "date": {
+    "quote": "Change Order No. 1 to Contract 2024-02, Clubhouse Pool Deck Replacement, dated September 9, 2024.",
+    "value": "2024-09-09"
+  },
+  "requested_by": {
+    "quote": "Weldrake Sitework LLC has asked to replace 85 feet of it",
+    "value": "Weldrake Sitework LLC"
+  },
+  "description": {
+    "quote": "the drain line under the shallow end is crushed for most of its length.",
+    "value": "When the old deck was broken out it turned out that the drain line under the shallow end is crushed for most of its length. Weldrake Sitework LLC has asked to replace 85 feet of it with new PVC pipe before any concrete goes back."
+  },
+  "amount": {
+    "quote": "Their price is $13,965.00, which takes the contract from $148,200.00 to $162,165.00.",
+    "value": 13965
+  },
+  "schedule_impact_days": {
+    "quote": "They also need three more weeks, so the finish moves from October 4 to October 25.",
+    "value": 21
+  },
+  "approval_status": {
+    "quote": "It passed 4 to 1, Lyle against. Adela signed it right after the vote.",
+    "value": "approved"
+  }
+}

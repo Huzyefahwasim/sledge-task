@@ -1,0 +1,15 @@
+{
+  "style": "three page packet with draft form",
+  "expected": {
+    "project_name": "Quarrel Hill Booster Pump Station Improvements",
+    "contract_number": "TUD-2025-09",
+    "change_order_number": "3A",
+    "date": "2025-11-17",
+    "requested_by": "Tarnfield Utility District",
+    "description": "Furnish and install two 75 hp variable frequency drives for pumps 1 and 2 in place of the soft starters. The District wants to hold steady pressure at night when demand is low, and soft starters can only run the pumps at full speed.",
+    "amount": 31463.22,
+    "schedule_impact_days": 30,
+    "approval_status": "pending"
+  },
+  "problem": "The contract price with this order is shown as 2,449,736.22, but 2,418,300.00 plus the 31,463.22 increase is 2,449,763.22."
+}

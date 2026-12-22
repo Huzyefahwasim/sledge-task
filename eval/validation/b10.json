@@ -1,0 +1,15 @@
+{
+  "style": "village committee meeting minutes",
+  "expected": {
+    "project_name": "Quillby Free Library Roof and Masonry Repairs",
+    "contract_number": "QFL-2024-07",
+    "change_order_number": "4",
+    "date": null,
+    "requested_by": null,
+    "description": "It replaces 310 square feet of rotted roof boards on the north slope and puts new copper flashing around the chimney. The boards could not be seen until the slate came off, and the flashing was left off the original drawings.",
+    "amount": 7860,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

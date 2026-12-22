@@ -1,0 +1,15 @@
+{
+  "style": "voided trade contract change order",
+  "expected": {
+    "project_name": "Millrace Cold Storage Building B",
+    "contract_number": "RA-7730-13",
+    "change_order_number": "3A",
+    "date": null,
+    "requested_by": "Owen Lathbury",
+    "description": "Add two insulated coiling doors with heated tracks between the dock and freezer 2. The strip curtains on the drawings will not hold temperature with the forklift traffic.",
+    "amount": 11867.20,
+    "schedule_impact_days": 0,
+    "approval_status": "void"
+  },
+  "problem": null
+}

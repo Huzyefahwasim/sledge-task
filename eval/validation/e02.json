@@ -1,0 +1,15 @@
+{
+  "style": "engineer transmittal with sewer change order",
+  "expected": {
+    "project_name": "Sable Hollow Interceptor Sewer, Phase 2",
+    "contract_number": "22-08-S",
+    "change_order_number": "2",
+    "date": "2024-11-14",
+    "requested_by": null,
+    "description": "Rock was hit above the elevations shown in the borings between stations 12+40 and 15+10. This order pays for the additional rock excavation at the bid unit price, adds 118 feet of 12 inch PVC sewer to carry the line past the outcrop, and deletes manhole 9, which is no longer needed.",
+    "amount": 55801,
+    "schedule_impact_days": 15,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

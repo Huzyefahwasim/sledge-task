@@ -1,0 +1,15 @@
+{
+  "style": "school board agenda change order",
+  "expected": {
+    "project_name": "Wrenfield Middle School Roof Phase 2",
+    "contract_number": "24-0613",
+    "change_order_number": "1",
+    "date": "2024-09-12",
+    "requested_by": null,
+    "description": "Reduce the wet insulation allowance from 9,000 square feet to 5,200 square feet to match the moisture survey done after tear off.",
+    "amount": -24700.00,
+    "schedule_impact_days": -5,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

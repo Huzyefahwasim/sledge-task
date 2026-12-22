@@ -1,0 +1,33 @@
+CHAT TRANSCRIPT
+Room            Pellinore Street Parking Deck
+Day             Thursday, August 14, 2025
+In the room     Cressida Monk (owner), Nadia Ferrouk (structural), Tobin Eastlake (cost),
+                Wendell Strake (builder)
+Files shared in the room are not part of this printout.
+
+
+ 8:52   Strake      CO-0012 is in the folder, dated today. this is the stud rail one,
+                    contract PSD-118
+ 8:53   Strake      for Cressida who was not on the call, Nadia asked us to put stud rails
+                    around the six columns on line F at level 3, because the punching shear
+                    came out over once the thicker topping slab went in the model
+ 8:55   Ferrouk     Correct. F2 through F7 only. The other lines are fine.
+ 8:58   Eastlake    how much
+ 8:59   Strake      36,480.00 added
+ 8:59   Strake      and five calendar days. rails are a two week lead but we can form the
+                    next bay while we wait
+ 9:06   Eastlake    ok so with the first eleven in it the contract was 2,914,650.00 and
+                    CO-0012 takes it to 2,951,130.00. putting that in the cost report
+ 9:07   Eastlake    and with the five days in, completion goes from Nov 21 to Dec 1
+ 9:08   Eastlake    also are we still carrying 85,000 for the elevator pit or did that go
+                    away
+ 9:10   Strake      still carrying it
+ 9:31   Monk        Read it and signed it. This one is approved on our end.
+ 9:32   Strake      thanks. mine and Nadia's signatures were on there already so that is
+                    everybody. i will release the rails today
+ 9:33   Ferrouk     Please send me the mill certs when they come.
+ 9:40   Eastlake    did anyone answer the parking people about the Cardinal St closure
+ 9:41   Monk        I did, they gave us through the 29th. Permit ST-2291.
+
+
+Printed 8/15/2025 by T. Eastlake                                             page 1 of 1

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Jobsite: Millrace Cold Storage Building B",
+    "value": "Millrace Cold Storage Building B"
+  },
+  "contract_number": {
+    "quote": "Trade Contract No.: RA-7730-13",
+    "value": "RA-7730-13"
+  },
+  "change_order_number": {
+    "quote": "Trade Contract Change Order 3A",
+    "value": "3A"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "Change requested by: Owen Lathbury",
+    "value": "Owen Lathbury"
+  },
+  "description": {
+    "quote": "Add two insulated coiling doors with heated tracks between the dock and freezer 2. The strip curtains on the drawings will not hold temperature with the forklift traffic.",
+    "value": "Add two insulated coiling doors with heated tracks between the dock and freezer 2. The strip curtains on the drawings will not hold temperature with the forklift traffic."
+  },
+  "amount": {
+    "quote": "Added to trade contract price                          11,867.20",
+    "value": 11867.2
+  },
+  "schedule_impact_days": {
+    "quote": "SCHEDULE EFFECT: none",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "Voided 5/1/2026 by K. Sandifer. Replaced by Change Order 3B",
+    "value": "void"
+  }
+}

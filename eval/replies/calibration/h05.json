@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "",
+    "value": null
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "yep 3.",
+    "value": "3"
+  },
+  "date": {
+    "quote": "From: Abel Yarnold   Sent: 6/10/25",
+    "value": "2025-06-10"
+  },
+  "requested_by": {
+    "quote": "Hattie Lindqvist wants 4 more can lights over the island and a dimmer for them.",
+    "value": "Hattie Lindqvist"
+  },
+  "description": {
+    "quote": "Hattie Lindqvist wants 4 more can lights over the island and a dimmer for them. says its too dark w just the pendants.",
+    "value": "4 more can lights over the island and a dimmer for them. says its too dark w just the pendants."
+  },
+  "amount": {
+    "quote": "735 on top all in",
+    "value": 735
+  },
+  "schedule_impact_days": {
+    "quote": "and it puts me out one more day",
+    "value": 1
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

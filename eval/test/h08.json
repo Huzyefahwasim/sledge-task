@@ -1,0 +1,15 @@
+{
+  "style": "printed group chat transcript",
+  "expected": {
+    "project_name": "Pellinore Street Parking Deck",
+    "contract_number": "PSD-118",
+    "change_order_number": "12",
+    "date": "2025-08-14",
+    "requested_by": "Nadia Ferrouk",
+    "description": "Put stud rails around the six columns on line F at level 3, because the punching shear came out over once the thicker topping slab went in the model.",
+    "amount": 36480,
+    "schedule_impact_days": 5,
+    "approval_status": "approved"
+  },
+  "problem": "The change order adds five calendar days, but the completion date given moves ten days, from November 21 to December 1."
+}

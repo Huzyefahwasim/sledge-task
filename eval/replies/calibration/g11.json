@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Job: Kettle Pond Playground Resurfacing",
+    "value": "Kettle Pond Playground Resurfacing"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER 1",
+    "value": "1"
+  },
+  "date": {
+    "quote": "10/2/23",
+    "value": "2023-10-02"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Add 2 inches of poured rubber at the swing bay, 460 sq ft, to meet the fall height for the taller swings.",
+    "value": "Add 2 inches of poured rubber at the swing bay, 460 sq ft, to meet the fall height for the taller swings."
+  },
+  "amount": {
+    "quote": "Add to contract $5,290.00",
+    "value": 5290.0
+  },
+  "schedule_impact_days": {
+    "quote": "",
+    "value": null
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

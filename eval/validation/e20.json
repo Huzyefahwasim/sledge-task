@@ -1,0 +1,15 @@
+{
+  "style": "home remodel binder sheets",
+  "expected": {
+    "project_name": "Foss Residence Second Floor Remodel",
+    "contract_number": "0418",
+    "change_order_number": "6B",
+    "date": "2026-02-06",
+    "requested_by": "Geraldine Foss",
+    "description": null,
+    "amount": -3275,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

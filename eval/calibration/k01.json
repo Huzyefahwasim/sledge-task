@@ -1,0 +1,15 @@
+{
+  "style": "council packet with contractor letter",
+  "expected": {
+    "project_name": "Hollin Street Water Main Renewal, Phase 2",
+    "contract_number": "PW-25-117",
+    "change_order_number": "3",
+    "date": "2026-06-09",
+    "requested_by": "Kestrow Utility Contractors LLC",
+    "description": "Move 212 linear feet of the new 8 inch main out of the north curb line and into the parking lane between Orchard Street and Vane Street. A brick storm drain that is not on the Town maps sits in the planned trench.",
+    "amount": 48736.5,
+    "schedule_impact_days": 12,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "time and material tickets with recap",
+  "expected": {
+    "project_name": "Harrow Point Building C Fitout",
+    "contract_number": "HPC-21-130",
+    "change_order_number": "9",
+    "date": null,
+    "requested_by": "Mirren Castellaw",
+    "description": "Move 31 sprinkler heads and two branch lines on the second floor to suit the new ceiling layout. The tenant moved the conference rooms after our pipe was already hung.",
+    "amount": 8142.06,
+    "schedule_impact_days": 4,
+    "approval_status": null
+  },
+  "problem": null
+}

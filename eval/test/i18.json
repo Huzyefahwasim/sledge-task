@@ -1,0 +1,15 @@
+{
+  "style": "field memo without a price",
+  "expected": {
+    "project_name": "Corbel Hall Dormitory Refresh",
+    "contract_number": "25-CH-0417",
+    "change_order_number": "RFC 09",
+    "date": "2025-07-10",
+    "requested_by": "Ramona Tibbs",
+    "description": "Ramona Tibbs, the housing director, asked us to change the locks on all 64 bedroom doors from keyed levers to card readers. The college lost 41 keys last year and is tired of rekeying.",
+    "amount": null,
+    "schedule_impact_days": 10,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

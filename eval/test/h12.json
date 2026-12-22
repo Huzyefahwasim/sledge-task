@@ -1,0 +1,15 @@
+{
+  "style": "estimator memo to file",
+  "expected": {
+    "project_name": "Osprey Ledge Boat Ramp Improvements",
+    "contract_number": "7741-C",
+    "change_order_number": "8",
+    "date": null,
+    "requested_by": "Emeka Rudd",
+    "description": "Leave out the second courtesy dock. The lake has been low three summers in a row and that dock would sit on mud from July on.",
+    "amount": -22640,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

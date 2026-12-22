@@ -1,0 +1,52 @@
+RFI 058, ANSWERED                                                        returned 6/13/25
+Cardle Point ferry terminal
+
+Asked by Wayland Strand Contracting on 6/6/25
+   Footing F7 lands right on top of an old timber pile. S-103 has nothing for this. What do you
+   want us to do?
+
+Answered by Eddowes Structural
+   Cut the pile 18 inches below the bottom of the footing and bridge over it with the thickened pad
+   on SK-12. If there is cost or time in it put it on a PCO.
+
+                                                                         C. Eddowes, P.E.
+PCO 022
+
+Cardle Point Ferry Terminal Waiting Room Addition
+
+Contract No.        CPA-411
+Date
+Submitted by        Wayland Strand Contracting
+See also            RFI 058, SK-12
+
+DESCRIPTION
+Cut off the abandoned timber pile under footing F7 and pour a thickened pad over it per SK-12. The pile
+is not shown on any of the drawings we bid from.
+
+COST
+   Crew to dig out and saw the pile      2 days     2,640.00        5,280.00
+   Shoring and road plates               1 ls                       1,857.00
+   Concrete                              9 cy         212.00        1,908.00
+   Rebar in place                    1,150 lb           1.90        2,185.00
+   Pump truck                            1 trip                     1,250.00
+   Direct cost                                                     12,480.00
+   Markup 15%                                                       1,872.00
+   ADD                                                            $14,352.00
+
+TIME
+   ADD 2 weeks
+HOLLIN REBAR                                   quote 7719                    6/17/25
+Wayland Strand, Cardle Point
+
+   1,150 lb   #5 and #6, grade 60, cut and bent          1.34          1,541.00
+   delivery, one drop                                                    175.00
+                                                                       1,716.00
+
+   allow 5 working days, firm till 7/3/25                       ph 555-0188
+PCO LOG, CONTRACT CPA-411                                                 as of 6/20/25
+
+   no.    sent       what                                amount    days    went into
+   018    4/2/25     Move under slab drain             6,118.00       0    CO 5
+   019    4/22/25    Fire caulk at tenant wall         2,045.00       0    CO 5
+   020    5/8/25     Delete bike lockers              (3,300.00)      0    CO 6
+   021    5/29/25    Shutters at ticket windows       11,870.00       7    CO 7

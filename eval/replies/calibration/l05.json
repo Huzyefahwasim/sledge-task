@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Building | Quillon Street Parking Structure",
+    "value": "Quillon Street Parking Structure"
+  },
+  "contract_number": {
+    "quote": "Contract # | QSP-GMP-01",
+    "value": "QSP-GMP-01"
+  },
+  "change_order_number": {
+    "quote": "Directive | CCD-06",
+    "value": "CCD-06"
+  },
+  "date": {
+    "quote": "Issued on | Sept 9, 2025",
+    "value": "2025-09-09"
+  },
+  "requested_by": {
+    "quote": "Initiated by | Farrow Lindqvist Architects",
+    "value": "Farrow Lindqvist Architects"
+  },
+  "description": {
+    "quote": "Reroute the 18 in. storm line around footing C-7 and add one manhole",
+    "value": "Reroute the 18 in. storm line around footing C-7 and add one manhole, because the line as drawn runs straight through the footing. Cap the old line at both ends."
+  },
+  "amount": {
+    "quote": "total add | _ | _ | $33,869.00",
+    "value": 33869
+  },
+  "schedule_impact_days": {
+    "quote": "14 | November 3, 2025 | November 24, 2025",
+    "value": 14
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

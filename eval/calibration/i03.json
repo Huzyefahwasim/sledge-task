@@ -1,0 +1,15 @@
+{
+  "style": "T&M ticket summary change order",
+  "expected": {
+    "project_name": "Fallowmere Public Library Renovation",
+    "contract_number": null,
+    "change_order_number": "9",
+    "date": "2026-06-03",
+    "requested_by": null,
+    "description": "Dug out and hauled off an old brick foundation found under the new stair footing at the north entry, then backfilled with structural fill so the footing could be poured.",
+    "amount": 9888.63,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

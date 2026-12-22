@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Worksite Saltmarsh Street Parking Deck, 214 Saltmarsh Street",
+    "value": "Saltmarsh Street Parking Deck"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "Order no.                     003",
+    "value": "3"
+  },
+  "date": {
+    "quote": "Written up                    05/03/2026",
+    "value": "2026-03-05"
+  },
+  "requested_by": {
+    "quote": "Person asking for the work    Bram Ockerlund, site superintendent",
+    "value": "Bram Ockerlund"
+  },
+  "description": {
+    "quote": "Chipped out and patched loose concrete on the level 2 ramp where the drain was moved.",
+    "value": "Chipped out and patched loose concrete on the level 2 ramp where the drain was moved. The old topping had let go over about 19 m2, a much bigger area than the drawings show."
+  },
+  "amount": {
+    "quote": "TOTAL OF THIS ORDER                                        6,617.55",
+    "value": 6617.55
+  },
+  "schedule_impact_days": {
+    "quote": "Days to add to the schedule: 2",
+    "value": 2
+  },
+  "approval_status": {
+    "quote": "",
+    "value": null
+  }
+}

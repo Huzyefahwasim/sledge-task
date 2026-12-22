@@ -1,0 +1,15 @@
+{
+  "style": "superintendent pocket notebook page",
+  "expected": {
+    "project_name": "Kelderby Cold Storage Addition",
+    "contract_number": null,
+    "change_order_number": null,
+    "date": "2025-10-09",
+    "requested_by": "Nils Overbruk",
+    "description": "He wants the 2 bollards at door 6 moved out 3 ft and 1 more added, forklifts keep clipping the door track.",
+    "amount": 1960,
+    "schedule_impact_days": 2,
+    "approval_status": null
+  },
+  "problem": null
+}

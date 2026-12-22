@@ -1,0 +1,15 @@
+{
+  "style": "city public works change order form",
+  "expected": {
+    "project_name": "Sutter Lane Reconstruction Phase 2",
+    "contract_number": "PW-2023-0417",
+    "change_order_number": "3",
+    "date": "2024-09-18",
+    "requested_by": "Corvane Paving & Grade, Inc.",
+    "description": "Remove and replace 340 LF of collapsed 8 inch clay sanitary sewer between Sta 14+20 and Sta 17+60. The broken pipe was not shown on the record drawings and was uncovered during roadway excavation on 8/27.",
+    "amount": 47035.00,
+    "schedule_impact_days": 9,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "school kitchen credit change",
+  "expected": {
+    "project_name": "Thistlemere Middle School Kitchen Refit",
+    "contract_number": "TU-2024-019",
+    "change_order_number": "2",
+    "date": "2025-03-19",
+    "requested_by": null,
+    "description": "Delete new walk-in freezer, compressor and roof curb. Existing freezer to stay, it was checked in February and found good.",
+    "amount": -8980,
+    "schedule_impact_days": -4,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "formal written credit change order",
+  "expected": {
+    "project_name": "Hollowmere Operations Yard",
+    "contract_number": "HWC 2231",
+    "change_order_number": "7",
+    "date": "2025-09-22",
+    "requested_by": "Hollowmere Water Cooperative",
+    "description": "The brick screen wall at the service yard is deleted and a vinyl coated chain link fence with privacy slats takes its place. The wall footing would sit right on top of the new fiber duct and the yard needs the room for trucks to turn.",
+    "amount": -18873.10,
+    "schedule_impact_days": -5,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

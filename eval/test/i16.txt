@@ -1,0 +1,39 @@
+CHANGE ORDER, EXTRA WORK SUMMARY              Pitchstone Concrete Repair Ltd.
+
+Order no.                     003
+Written up                    05/03/2026
+Worksite                      Saltmarsh Street Parking Deck, 214 Saltmarsh Street
+Contract no. (if any)
+Person asking for the work    Bram Ockerlund, site superintendent
+
+Details of extra
+Chipped out and patched loose concrete on the level 2 ramp where the drain was moved.
+The old topping had let go over a much bigger area than the drawings show, about 19 m2.
+
+Labour
+Sheet     Day            Who           Hrs       Rate          Cost
+218       27/02/2026     finisher      9.0      68.00        612.00
+219       02/03/2026     finishers    24.0      68.00      1,632.00
+221       03/03/2026     finishers    16.0      68.00      1,088.00
+221       03/03/2026     helper        8.0      47.50        380.00
+222       04/03/2026     finisher      6.0      68.00        408.00
+                                      63.0                 4,120.00
+
+Materials
+Repair mortar, 14 bags @ 33.85                               473.90
+Bonding agent, 2 pails @ 78.50                               157.00
+Blades and bits                                              162.35
+                                                             793.25
+
+Labour                                                     4,120.00
+     20% on labour                                           824.00
+Materials                                                    793.25
+     15% on materials                                        118.99
+Before tax                                                 5,856.24
+HST 13%                                                      761.31
+TOTAL OF THIS ORDER                                        6,617.55
+
+Days to add to the schedule: 2
+
+Sheet 220 (1,148.00) is for the stair nosings and goes on a seperate order.
+Quote to seal the whole ramp, if you want it, is 9,350.00 plus tax. Not included here.

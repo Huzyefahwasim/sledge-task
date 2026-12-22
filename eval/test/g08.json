@@ -1,0 +1,15 @@
+{
+  "style": "hospital district change, partly signed",
+  "expected": {
+    "project_name": "Emergency Department Expansion",
+    "contract_number": "HVHD-C-2291",
+    "change_order_number": "11",
+    "date": "2025-08-14",
+    "requested_by": "Jorun Strandquist",
+    "description": "Relocate the medical gas zone valve box at Trauma 2, add two lead lined doors at CT control, delete the wall protection in Corridor E118 and add steel under rooftop unit 4. The final equipment drawings came in after bid and did not match the contract drawings.",
+    "amount": 48310.00,
+    "schedule_impact_days": 5,
+    "approval_status": "pending"
+  },
+  "problem": "The line items come to a net of $47,310.00 (adds of $50,660.00 less a deduct of $3,350.00), but the net change is printed as $48,310.00."
+}

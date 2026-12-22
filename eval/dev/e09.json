@@ -1,0 +1,15 @@
+{
+  "style": "RFI answer with proposed change order",
+  "expected": {
+    "project_name": "Cardle Point Ferry Terminal Waiting Room Addition",
+    "contract_number": "CPA-411",
+    "change_order_number": "PCO 022",
+    "date": null,
+    "requested_by": "Wayland Strand Contracting",
+    "description": "Cut off the abandoned timber pile under footing F7 and pour a thickened pad over it per SK-12. The pile is not shown on any of the drawings we bid from.",
+    "amount": 14352,
+    "schedule_impact_days": 14,
+    "approval_status": null
+  },
+  "problem": null
+}

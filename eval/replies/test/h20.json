@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Conversation:   Ferrous Yard Taproom",
+    "value": "Ferrous Yard Taproom"
+  },
+  "contract_number": {
+    "quote": "agreement FY-2025-7",
+    "value": "FY-2025-7"
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "Patrice Embrow, Thursday 05/02/2026 14:10",
+    "value": "2026-02-05"
+  },
+  "requested_by": {
+    "quote": "Patrice Embrow, Thursday 05/02/2026 14:10",
+    "value": "Patrice Embrow"
+  },
+  "description": {
+    "quote": "change the floor behind the bar from poured terrazzo to the red quarry tile left over from the toilets",
+    "value": "Change the floor behind the bar from poured terrazzo to the red quarry tile left over from the toilets."
+  },
+  "amount": {
+    "quote": "nothing to add to agreement FY-2025-7 and nothing to take off it",
+    "value": 0
+  },
+  "schedule_impact_days": {
+    "quote": "which takes four working days off the programme",
+    "value": -4
+  },
+  "approval_status": {
+    "quote": "I can't say yes yet.",
+    "value": "pending"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Re: Marlwick Branch Library Roof Replacement",
+    "value": "Marlwick Branch Library Roof Replacement"
+  },
+  "contract_number": {
+    "quote": "Agreement MBL-6620",
+    "value": "MBL-6620"
+  },
+  "change_order_number": {
+    "quote": "Change Order 3A is dated October 2, 2025.",
+    "value": "3A"
+  },
+  "date": {
+    "quote": "Change Order 3A is dated October 2, 2025.",
+    "value": "2025-10-02"
+  },
+  "requested_by": {
+    "quote": "Kestrelmoor Roofing requested it",
+    "value": "Kestrelmoor Roofing"
+  },
+  "description": {
+    "quote": "Kestrelmoor Roofing requested it, and it was for an additional $18,240.00 and ten more calendar days.",
+    "value": "Additional work for $18,240.00 and ten more calendar days, requested by Kestrelmoor Roofing. The Trust cancelled it, and it is void."
+  },
+  "amount": {
+    "quote": "it was for an additional $18,240.00",
+    "value": 18240.0
+  },
+  "schedule_impact_days": {
+    "quote": "and ten more calendar days",
+    "value": 10
+  },
+  "approval_status": {
+    "quote": "The Trust cancelled it last week. It is void",
+    "value": "void"
+  }
+}

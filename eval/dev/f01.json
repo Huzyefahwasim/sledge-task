@@ -1,0 +1,15 @@
+{
+  "style": "Numbered block contract modification form",
+  "expected": {
+    "project_name": "Lower Sallow Creek Pump Station No. 3",
+    "contract_number": "FCD 23 C 0418",
+    "change_order_number": "P00007",
+    "date": "2025-05-06",
+    "requested_by": null,
+    "description": "Replace the two specified 400 amp manual transfer switches in the motor control room with automatic transfer switches, including control wiring to the station PLC and revised one line diagrams. The change is needed because the standby generator will now have to start unattended during high water.",
+    "amount": 64260,
+    "schedule_impact_days": 30,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

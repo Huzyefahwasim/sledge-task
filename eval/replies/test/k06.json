@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Title of work           Hangar 4 Fire Protection Upgrade",
+    "value": "Hangar 4 Fire Protection Upgrade"
+  },
+  "contract_number": {
+    "quote": "Contract no.            CRA-2207-FP",
+    "value": "CRA-2207-FP"
+  },
+  "change_order_number": {
+    "quote": "",
+    "value": null
+  },
+  "date": {
+    "quote": "Prepared on             May 29, 2026",
+    "value": "2026-05-29"
+  },
+  "requested_by": {
+    "quote": "Change initiated by     Vesper Dunholt",
+    "value": "Vesper Dunholt"
+  },
+  "description": {
+    "quote": "Move the foam room riser to the east wall, relocate the air compressor and put heat trace on the exposed wet pipe.",
+    "value": "Move the foam room riser to the east wall, relocate the air compressor and put heat trace on the exposed wet pipe. The new tug door takes up the wall where the riser was drawn."
+  },
+  "amount": {
+    "quote": "Total added by this change                              36,875.00",
+    "value": 36875.0
+  },
+  "schedule_impact_days": {
+    "quote": "30 calendar days are added.",
+    "value": 30
+  },
+  "approval_status": {
+    "quote": "DRAFT",
+    "value": "pending"
+  }
+}

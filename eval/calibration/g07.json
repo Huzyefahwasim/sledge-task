@@ -1,0 +1,15 @@
+{
+  "style": "university change order request, denied",
+  "expected": {
+    "project_name": "Ostrander Hall Lab Renovation",
+    "contract_number": "WES-CP-7306",
+    "change_order_number": "COR-0022",
+    "date": "2025-03-05",
+    "requested_by": "Vosskamp Mechanical Services",
+    "description": "Upsize the exhaust duct serving fume hoods 4 through 9 from 10 inch to 12 inch and furnish a larger fan. The hood submittal shows 1,150 cfm for each hood and the drawings were sized for 800.",
+    "amount": 26933.10,
+    "schedule_impact_days": 0,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

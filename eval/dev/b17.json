@@ -1,0 +1,15 @@
+{
+  "style": "five line approval email",
+  "expected": {
+    "project_name": "Orrin Lake Boathouse",
+    "contract_number": "24-119",
+    "change_order_number": "4",
+    "date": "2024-09-10",
+    "requested_by": null,
+    "description": null,
+    "amount": 2300,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

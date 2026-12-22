@@ -1,0 +1,15 @@
+{
+  "style": "superintendent weekly typed notes",
+  "expected": {
+    "project_name": "Sedgewater Pump Station No. 2",
+    "contract_number": "1180-PS",
+    "change_order_number": "11R1",
+    "date": "2026-02-03",
+    "requested_by": null,
+    "description": "Bypass pumps around the station for the whole valve swap, since the old gate valve wont hold and we cant shut the main.",
+    "amount": 9425,
+    "schedule_impact_days": 6,
+    "approval_status": null
+  },
+  "problem": "The three pieces listed, 5,150.00, 2,375.00 and 1,800.00, add up to 9,325.00, not the 9,425.00 given as the price of the change."
+}

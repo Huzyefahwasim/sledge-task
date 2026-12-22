@@ -1,0 +1,15 @@
+{
+  "style": "town potential change order form",
+  "expected": {
+    "project_name": "Mill Pond Spillway Repair",
+    "contract_number": null,
+    "change_order_number": "PCO 014",
+    "date": "2025-06-20",
+    "requested_by": "Penrick Soils Group",
+    "description": "Voids were found under the left training wall when the toe drain trench was opened. Prime is to fill the voids with cement grout, tracked on daily tickets signed by the Town inspector.",
+    "amount": 38500.00,
+    "schedule_impact_days": 10,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

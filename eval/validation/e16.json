@@ -1,0 +1,15 @@
+{
+  "style": "city council packet with quotes",
+  "expected": {
+    "project_name": "Eldersby Wastewater Treatment Plant Headworks Improvements",
+    "contract_number": "C-2287",
+    "change_order_number": "17",
+    "date": "2026-01-09",
+    "requested_by": "Eldersby Public Works",
+    "description": "Furnish and install a shaftless screw conveyor for screenings in place of the belt conveyor shown on sheet M-204, with new supports, controls and wiring. Wet rags foul the belt conveyors at the existing headworks.",
+    "amount": 127731.5,
+    "schedule_impact_days": 30,
+    "approval_status": "approved"
+  },
+  "problem": "The change order adds 30 calendar days but moves final completion from March 20, 2026 to April 29, 2026, which is 40 days."
+}

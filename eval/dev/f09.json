@@ -1,0 +1,15 @@
+{
+  "style": "Project software export, voided record",
+  "expected": {
+    "project_name": "Marlough Elementary School Gym Addition",
+    "contract_number": null,
+    "change_order_number": "8",
+    "date": "2025-08-12",
+    "requested_by": "Dorsey Quill",
+    "description": "Change the flat polyiso over the gym to tapered insulation at 1/4 inch per foot so water runs to the two roof drains. Ponding was seen after the July storms.",
+    "amount": null,
+    "schedule_impact_days": 0,
+    "approval_status": "void"
+  },
+  "problem": null
+}

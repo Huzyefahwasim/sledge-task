@@ -1,0 +1,15 @@
+{
+  "style": "irrigation district form, columns split",
+  "expected": {
+    "project_name": "Main Canal Lining, Mile 4 to Mile 6",
+    "contract_number": "SH-118-C",
+    "change_order_number": "4R1",
+    "date": "2024-04-16",
+    "requested_by": "Bram Eskildsen",
+    "description": null,
+    "amount": -12640.00,
+    "schedule_impact_days": -7,
+    "approval_status": "void"
+  },
+  "problem": null
+}

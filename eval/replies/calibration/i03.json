@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Job name ............ Fallowmere Public Library Renovation",
+    "value": "Fallowmere Public Library Renovation"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "Change Order No. .... 09",
+    "value": "9"
+  },
+  "date": {
+    "quote": "Dated ............... June 3, 2026",
+    "value": "2026-06-03"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "Dug out and hauled off an old brick foundation found under the new stair footing at the north entry, then backfilled with structural fill so the footing could be poured.",
+    "value": "Dug out and hauled off an old brick foundation found under the new stair footing at the north entry, then backfilled with structural fill so the footing could be poured."
+  },
+  "amount": {
+    "quote": "AMOUNT OF CHANGE ORDER NO. 09                $9,888.63",
+    "value": 9888.63
+  },
+  "schedule_impact_days": {
+    "quote": "Contract time: no change.",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "ACCEPTED",
+    "value": "approved"
+  }
+}

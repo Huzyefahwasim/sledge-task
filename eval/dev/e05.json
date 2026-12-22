@@ -1,0 +1,15 @@
+{
+  "style": "council minutes with time extension",
+  "expected": {
+    "project_name": "Larkmoor Community Pool Pump Room Electrical Upgrade",
+    "contract_number": null,
+    "change_order_number": "3",
+    "date": "2025-05-12",
+    "requested_by": "Quillmark Electric",
+    "description": "The new motor control center slipped at the factory and will not ship until late June. The contractor needs more time to receive it, set it and start it up.",
+    "amount": 0,
+    "schedule_impact_days": 45,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

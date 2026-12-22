@@ -1,0 +1,15 @@
+{
+  "style": "rejected pier change request",
+  "expected": {
+    "project_name": "North Pier Decking Renewal",
+    "contract_number": null,
+    "change_order_number": "CR-18",
+    "date": "2023-09-05",
+    "requested_by": "Tidewrack Marine Works",
+    "description": "We found the caps on bents 4 through 9 split along the grain and they will not hold the deck screws. We propose to replace all six with new treated caps before decking resumes.",
+    "amount": 58300,
+    "schedule_impact_days": 12,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

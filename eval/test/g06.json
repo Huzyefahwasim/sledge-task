@@ -1,0 +1,15 @@
+{
+  "style": "housing authority itemized change order",
+  "expected": {
+    "project_name": "Birchwood Terrace Kitchens and Baths",
+    "contract_number": null,
+    "change_order_number": "4",
+    "date": "2024-07-08",
+    "requested_by": null,
+    "description": "Replace rotted subfloor under the tubs in 23 units, found when the old tubs were pulled. Add sheet vinyl in the same 23 bathrooms.",
+    "amount": 15226.00,
+    "schedule_impact_days": null,
+    "approval_status": null
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "short all caps school form",
+  "expected": {
+    "project_name": "WILLOWMERE HIGH BOILER REPLACEMENT",
+    "contract_number": null,
+    "change_order_number": "6",
+    "date": null,
+    "requested_by": "RENATA QUIST",
+    "description": "DELETE THE CHEMICAL FEED POT AND THE 2 INCH MAKE UP WATER METER AT BOILER 2. DISTRICT WILL REUSE THE ONES WE HAVE.",
+    "amount": -3415.00,
+    "schedule_impact_days": 0,
+    "approval_status": null
+  },
+  "problem": null
+}

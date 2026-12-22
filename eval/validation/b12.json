@@ -1,0 +1,15 @@
+{
+  "style": "site group chat export",
+  "expected": {
+    "project_name": "Merriwick Terrace Stage 2",
+    "contract_number": "MT2/0047",
+    "change_order_number": "VO 06",
+    "date": "2025-04-03",
+    "requested_by": "Mrs Haldane",
+    "description": "Mrs Haldane has asked for the laundry and the downstairs bathroom in lot 5 to swap places. Waste and water points move, the 820 door goes to the hall side and the slab gets cut for the new floor waste.",
+    "amount": 5640,
+    "schedule_impact_days": 7,
+    "approval_status": null
+  },
+  "problem": null
+}

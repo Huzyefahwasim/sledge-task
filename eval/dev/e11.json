@@ -1,0 +1,15 @@
+{
+  "style": "draft change order for committee",
+  "expected": {
+    "project_name": "Vantry Arts Center Atrium Glazing",
+    "contract_number": null,
+    "change_order_number": "9",
+    "date": "2025-06-17",
+    "requested_by": "Vantry Arts Center building committee",
+    "description": "Change the clear glass in the atrium south wall to fritted glass. The paintings are fading and the room gets too hot in the afternoon.",
+    "amount": null,
+    "schedule_impact_days": 5,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

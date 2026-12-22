@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "DUNMARROW FILTER BUILDING",
+    "value": "DUNMARROW FILTER BUILDING"
+  },
+  "contract_number": {
+    "quote": "CONTRACT 2023-114-B",
+    "value": "2023-114-B"
+  },
+  "change_order_number": {
+    "quote": "Change Order 18, dated 03/06/2025",
+    "value": "18"
+  },
+  "date": {
+    "quote": "dated 03/06/2025",
+    "value": "2025-06-03"
+  },
+  "requested_by": {
+    "quote": "in which Brackenwold Construction Ltd",
+    "value": "Brackenwold Construction Ltd"
+  },
+  "description": {
+    "quote": "Your case is that rock was met in the backwash trench between grids 3 and 7 and had to be broken out by machine instead of being dug.",
+    "value": "Your case is that rock was met in the backwash trench between grids 3 and 7 and had to be broken out by machine instead of being dug."
+  },
+  "amount": {
+    "quote": "You put the extra cost at $61,300.00",
+    "value": 61300.0
+  },
+  "schedule_impact_days": {
+    "quote": "you ask for twelve working days to be added to the contract.",
+    "value": 12
+  },
+  "approval_status": {
+    "quote": "Change Order 18 is therefore refused.",
+    "value": "rejected"
+  }
+}

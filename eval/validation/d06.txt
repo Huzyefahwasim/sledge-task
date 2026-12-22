@@ -1,0 +1,90 @@
+DUNMARROW COUNTY HlGHWAY DEPARTMENT                                           sheet 1 of 3
+2200 Fairground Road                                                          555-0120
+
+CHANGE ORDER
+
+ORDER NUMBER            5
+NAME OF WORK            County Road 19 Cu1vert and Shoulder Repair
+CONTRACT ID             DM-2207
+CONTRACTOR              Wickersley Paving & Bridge Co.
+DATE OF THIS ORDER      July 16, 2024
+LETTING DATE            January 23, 2024
+ORIGINATOR              Thaddeus Rusk
+FUND                    40-6219-C       perrnit  H-3381
+
+NATURE OF THE CHANGE
+
+Extend the box culvert at station 41+20 by 14 feet on the downstrearn side and rebuild the washed out
+shou1der with class 2 riprap. The June 8 flood cut the bank back to the edge of pavernent, and the cu1vert
+as drawn would now end in open water.
+
+WHERE
+
+  Station 40+65 to station 41+90, right side only. The left side headwall stays as it is.
+
+CONDITIONS
+
+  a.  The work is measured and paid by the unit, at the prices in the contract. This order sets no new
+      unit prices.
+  b.  One lane stays open at a11 times. Flaggers are already paid for under itern 701.01.
+  c.  The contractor keeps the stream crossing perrnit on site.
+  d.  Quantities are on sheet 2. Money, tirne and signatures are on sheet 3.
+   .
+ ,
+
+DUNMARROW C0UNTY HIGHWAY DEPARTMENT                                           sheet 2 of 3
+contract ID DM-2207          change order 5
+
+QUANTITIES
+
+item      what                            unit    plan     now      diff     price      arnount
+
+203.01    excavation, unclassified        cu yd   1,850    2,120    +270     18.50      4,995.00
+206.04    structural backf ill            cu yd   240      318      +78      46.00      3,588.00
+601.10    concrete c1ass A, culvert       cu yd   62       79.5     +17.5    865.00     15,137.50
+602.02    reinforcing stee1               lb      8,400    10,650   +2,250   1.62       3,645.00
+610.07    riprap class 2                  ton     45       355      +310     54.00      16,740.00
+611.03    fi1ter fabric                   sq yd   150      520      +370     3.85       1,424.50
+702.15    erosion blanket                 sq yd   900      460      -440     2.75       (1,210.00)
+
+          increases                                                                     45,530.00
+          decreases                                                                     (1,210.00)
+          NET INCREASE THIS ORDER                                                       $44,320.00
+
+EARLIER ORDERS ON THIS CONTRACT
+
+order     date           what for                                  arnount
+1         03/12/24       added driveway pipe                       6,480.00
+2         04/09/24       undercut at station 28                    11,250.75
+3         05/14/24       seeding item reduced                      (2,126.00)
+4         06/04/24       rock excavation                           6,500.00
+                                                                   22,104.75
+  '
+
+DUNMARR0W COUNTY HIGHWAY DEPARTMENT                                           sheet 3 of 3
+contract ID DM-22O7          change order 5
+
+MONEY
+
+contract as let                           738,655.00
+orders 1 to 4                              22,104.75
+contract before this order                760,759.75
+this order                                 44,320.00
+contract after this order                 805,079.75
+
+TIME
+
+cornpletion date before this order        August 30, 2024
+calendar days added by this order         12
+cornpletion date after this order         September 20, 2024
+
+The contractor agrees to do the work for the arnount and in the tirne shown and will not ask for more on
+account of the June 8 flood.
+
+SIGNATURES
+
+for the contractor       G. Wickersley                          date  7/18/24
+resident engineer        Thaddeus Rusk                          date  7/16/24
+county engineer          Lenora Fitch        APPROVED           date  7/22/24
+
+                         one copy each to contractor , field off ice , clerk , auditor

@@ -1,0 +1,15 @@
+{
+  "style": "draft change order under transmittal",
+  "expected": {
+    "project_name": "Hangar 4 Fire Protection Upgrade",
+    "contract_number": "CRA-2207-FP",
+    "change_order_number": null,
+    "date": "2026-05-29",
+    "requested_by": "Vesper Dunholt",
+    "description": "Move the foam room riser to the east wall, relocate the air compressor and put heat trace on the exposed wet pipe. The new tug door takes up the wall where the riser was drawn.",
+    "amount": 36875,
+    "schedule_impact_days": 30,
+    "approval_status": "pending"
+  },
+  "problem": "The five cost lines on the change order add up to 34,375.00, the same as the contractor's price sheet, but the total is printed as 36,875.00."
+}

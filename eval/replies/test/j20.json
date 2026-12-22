@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Lantern Quay Parkinq Deck Repairs",
+    "value": "Lantern Quay Parking Deck Repairs"
+  },
+  "contract_number": {
+    "quote": "Prirne contract no. LQ-3320",
+    "value": "LQ-3320"
+  },
+  "change_order_number": {
+    "quote": "Authorization 4A",
+    "value": "4A"
+  },
+  "date": {
+    "quote": "",
+    "value": null
+  },
+  "requested_by": {
+    "quote": "Originated by Fenwick Auberon Enqineers",
+    "value": "Fenwick Auberon Engineers"
+  },
+  "description": {
+    "quote": "Chip out and patch loose concrete on the underside of the level 2 rarnp, found when the ramp",
+    "value": "Chip out and patch loose concrete on the underside of the level 2 ramp, found when the ramp was washed down. Replace any bar that has lost more than a quarter of its thickness."
+  },
+  "amount": {
+    "quote": "exceed $48,000.00 without a new authorization",
+    "value": 48000.0
+  },
+  "schedule_impact_days": {
+    "quote": "The contract is given 10 (ten) more days.",
+    "value": 10
+  },
+  "approval_status": {
+    "quote": "APPROVED start Monday",
+    "value": "approved"
+  }
+}

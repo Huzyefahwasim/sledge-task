@@ -1,0 +1,15 @@
+{
+  "style": "long request packet with backup",
+  "expected": {
+    "project_name": "Tarn Valley Senior Living Center",
+    "contract_number": "TV-0093",
+    "change_order_number": "COR 14",
+    "date": "2025-10-06",
+    "requested_by": "Halden Brothers Construction",
+    "description": "Enlarge the kitchen grease interceptor from 1,000 gallons to 1,500 gallons and move it 22 feet east so that it clears the new transformer pad. The plumbing plan was drawn before the meal count went up to 140.",
+    "amount": 28463.46,
+    "schedule_impact_days": 0,
+    "approval_status": "rejected"
+  },
+  "problem": null
+}

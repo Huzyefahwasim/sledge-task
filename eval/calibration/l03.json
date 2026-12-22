@@ -1,0 +1,15 @@
+{
+  "style": "key value export from project software",
+  "expected": {
+    "project_name": "Cedar Sluice Pump Station Upgrade",
+    "contract_number": "CSPS-GC-01",
+    "change_order_number": "14",
+    "date": "2025-07-08",
+    "requested_by": "Grubb & Sallow Utility Contractors LLC",
+    "description": "Move both VFD cabinets from the pump floor up to the mezzanine and extend the feeders 40 ft, because the pump floor sits below the revised flood elevation.",
+    "amount": 9570,
+    "schedule_impact_days": 5,
+    "approval_status": "void"
+  },
+  "problem": null
+}

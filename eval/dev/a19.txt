@@ -1,0 +1,17 @@
+MTD080R1                    MIRELLE TRANSIT DISTRICT                RUN 03/24/25 07:12
+                        CAPITAL CHANGE ORDER DATA SHEET                       PAGE   1
+
+PROJ NBR      70-2281                  PROJ NAME      BUS WASH RECLAIM TANK
+CHG ORD SEQ   0009                     CHG ORD DATE   2025-03-19
+VENDOR NBR    0051823                  VENDOR NAME    GANTRY AND SONS PLUMBING
+PO NBR        4500071186               REQ BY         H OKONKWO
+REASON CD     07                       DESCR
+
+ORIG VALUE                   371,000.00
+CURR CONTRACT VALUE          388,204.50
+CHG ORD AMT                    2,415.75-
+REVISED CONTRACT VALUE       385,788.75
+TIME EXT DAYS                       000
+RETENTION PCT                      5.00
+
+                             *** END OF REPORT ***

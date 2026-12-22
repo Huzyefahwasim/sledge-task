@@ -1,0 +1,15 @@
+{
+  "style": "tab separated spreadsheet paste",
+  "expected": {
+    "project_name": "Junebrook Flats Office Park Building 2",
+    "contract_number": "77-1180",
+    "change_order_number": "4R1",
+    "date": null,
+    "requested_by": "Ashby Crandall Properties",
+    "description": "Take the brick veneer off the east and south walls and put up metal panel instead. Panel goes up faster than brick and the scaffold can come down early.",
+    "amount": -19661.20,
+    "schedule_impact_days": -14,
+    "approval_status": null
+  },
+  "problem": "The sheet takes 14 calendar days out of the schedule, but the completion date moves from 09/19/2025 to 08/29/2025, which is 21 days."
+}

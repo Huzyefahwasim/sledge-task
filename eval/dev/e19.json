@@ -1,0 +1,15 @@
+{
+  "style": "accounting void memo with screens",
+  "expected": {
+    "project_name": "ELMSWORTH SENIOR RESIDENCE WEST WING",
+    "contract_number": "HPB-25006-P",
+    "change_order_number": "13",
+    "date": "2025-04-30",
+    "requested_by": "GIDEON PLUCKROSE",
+    "description": null,
+    "amount": 17260,
+    "schedule_impact_days": null,
+    "approval_status": "void"
+  },
+  "problem": null
+}

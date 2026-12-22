@@ -1,0 +1,15 @@
+{
+  "style": "township numbered box form",
+  "expected": {
+    "project_name": "Sycamore Knoll storm basin Retrofit",
+    "contract_number": "ER-2025-03",
+    "change_order_number": "10",
+    "date": null,
+    "requested_by": "Burdock Site Services Inc.",
+    "description": "Leave out the stone access ramp at the west end of the basin. The fire company can reach the basin from Sycamore Court and does not need the ramp.",
+    "amount": -11640.00,
+    "schedule_impact_days": -7,
+    "approval_status": "void"
+  },
+  "problem": null
+}

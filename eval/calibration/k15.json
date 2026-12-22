@@ -1,0 +1,15 @@
+{
+  "style": "marina time extension file",
+  "expected": {
+    "project_name": "Tidewrack Marina Fuel Dock Replacement",
+    "contract_number": null,
+    "change_order_number": "4R1",
+    "date": "2025-11-06",
+    "requested_by": "Oarsby Marine Construction",
+    "description": "Move the finish date for nine days lost to wind and high water and eight days lost waiting for pilings. No work is added or taken out.",
+    "amount": 0,
+    "schedule_impact_days": 17,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

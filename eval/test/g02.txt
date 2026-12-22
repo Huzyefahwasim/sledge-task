@@ -1,0 +1,50 @@
+LUDMERE COUNTY ROAD DEPARTMENT                                            2200 Depot Street, Bldg C
+CONTRACT MODIFICATION (quantity adjustment)                                           555-013-2090
+
+
+Contract Number            Modification Number            Modification Date            Sheet
+LCR 24-036                 2                              06/11/2025                   1 of 2
+
+Project Title                                             Road                         Mile Posts
+County Road 9 Overlay and Guardrail                       CR 9                         3.10 to 7.85
+
+Prime Contractor                                          Let Date                     Requested By
+Tamsin Asphalt Co.                                        08/21/2024
+
+
+Bid                                   Contract      Revised                     Unit         Increase or
+Item   Work                  Unit     Quantity      Quantity       Change       Price         (Decrease)
+  4    Cold milling 2 in     SY         41,200        39,850       -1,350         2.15        (2,902.50)
+  7    Hot mix asphalt       TON         5,480         5,305         -175        88.40       (15,470.00)
+  8    Tack coat             GAL         3,300         3,190         -110         4.75          (522.50)
+ 11    W beam guardrail      LF          2,150         2,375         +225        31.00         6,975.00
+ 14    End terminal          EA             12            14           +2     2,860.00         5,720.00
+ 19    Shoulder rock         TON         1,900         1,640         -260        27.50        (7,150.00)
+
+                                                       NET CHANGE, THIS MODIFICATION        ($13,350.00)
+
+
+  Amount at award                                  $1,012,744.00
+  Modification 1 (traffic control)                      8,260.00
+  Amount before this modification                   1,021,004.00
+  This modification                                   (13,350.00)
+  Amount after this modification                   $1,007,654.00
+____________________________________________________________________________________________________
+LCR 24-036     Modification 2                                                           Sheet 2 of 2
+
+EXPLANATION
+Final field measurement shows less milling and overlay than the plan quantity because the county crew
+had already patched MP 5.2 to 5.6. Guardrail is lengthened at the Dry Fork culvert to cover the full
+drop off.
+
+WORKING DAYS
+No change. The contract remains at 45 working days.
+
+All work under this modification is paid at the unit prices bid. Nothing here changes the warranty
+period or the insurance the contractor has to carry.
+
+Recommended by    Osgood Perrault, Resident Engineer          06/12/2025
+Accepted by       Beatriz Tamsin, Tamsin Asphalt Co.          06/16/2025
+Approved by       Halvard Nguyen-Reyes, County Engineer       06/17/2025
+
+copies: contractor / auditer / field office

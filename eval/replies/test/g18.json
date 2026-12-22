@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "NAME OF JOB:    Courthouse Annex HVAC Renewal",
+    "value": "Courthouse Annex HVAC Renewal"
+  },
+  "contract_number": {
+    "quote": "CONTRACT NUM.:    TC-FM-22-220",
+    "value": "TC-FM-22-220"
+  },
+  "change_order_number": {
+    "quote": "CO NO.:    008",
+    "value": "8"
+  },
+  "date": {
+    "quote": "CO DATE:    08/29/2024",
+    "value": "2024-08-29"
+  },
+  "requested_by": {
+    "quote": "",
+    "value": null
+  },
+  "description": {
+    "quote": "",
+    "value": null
+  },
+  "amount": {
+    "quote": "THIS CO 23,675.00 8 calendar days",
+    "value": 23675
+  },
+  "schedule_impact_days": {
+    "quote": "THIS CO 23,675.00 8 calendar days",
+    "value": 8
+  },
+  "approval_status": {
+    "quote": "COUNTY ADMIN By: Solveig Marchetti 09/12/2024",
+    "value": "approved"
+  }
+}

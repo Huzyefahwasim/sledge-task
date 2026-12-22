@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "Tessaly Dental Suite 210 Build-Out: second sink",
+    "value": "Tessaly Dental Suite 210 Build-Out"
+  },
+  "contract_number": {
+    "quote": "",
+    "value": null
+  },
+  "change_order_number": {
+    "quote": "use this email as CO #02",
+    "value": "2"
+  },
+  "date": {
+    "quote": "Wed, Apr 24, 2024 at 8:06 AM",
+    "value": "2024-04-24"
+  },
+  "requested_by": {
+    "quote": "So please take the sink, its cabinet and the rough-in behind it out of the job.",
+    "value": "Marisol Quennell"
+  },
+  "description": {
+    "quote": "They don't want the second sterilization sink any more, the new autoclaves have their own water supply and it would just sit there.",
+    "value": "Remove the second sterilization sink, its cabinet and the rough-in behind it, because the new autoclaves have their own water supply and the sink would just sit there."
+  },
+  "amount": {
+    "quote": "1,565.00 for the plumber, $3,875.00 back to us",
+    "value": -3875
+  },
+  "schedule_impact_days": {
+    "quote": "and that the finish date stays right where it is.",
+    "value": 0
+  },
+  "approval_status": {
+    "quote": "Please consider this our approval and use this email as CO #02.",
+    "value": "approved"
+  }
+}

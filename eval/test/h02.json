@@ -1,0 +1,15 @@
+{
+  "style": "owner email approving a credit",
+  "expected": {
+    "project_name": "Tessaly Dental Suite 210 Build-Out",
+    "contract_number": null,
+    "change_order_number": "2",
+    "date": "2024-04-24",
+    "requested_by": "Marisol Quennell",
+    "description": "They don't want the second sterilization sink any more, the new autoclaves have their own water supply and it would just sit there. So please take the sink, its cabinet and the rough-in behind it out of the job.",
+    "amount": -3875,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

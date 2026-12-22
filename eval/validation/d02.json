@@ -1,0 +1,15 @@
+{
+  "style": "subcontract change with separated labels",
+  "expected": {
+    "project_name": "Merrow Street Medical Offices",
+    "contract_number": "SC-1187-09",
+    "change_order_number": "4",
+    "date": "2024-10-02",
+    "requested_by": null,
+    "description": "Delete the soffit framing and gypsum board at corridor 214 and leave the ceiling open to structure.",
+    "amount": -7385.00,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

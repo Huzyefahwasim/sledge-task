@@ -1,0 +1,15 @@
+{
+  "style": "checkbox form, no cost change",
+  "expected": {
+    "project_name": "Coopersgate Parking Deck Repairs",
+    "contract_number": "CG-77-2140",
+    "change_order_number": "5",
+    "date": "2025-11-12",
+    "requested_by": null,
+    "description": "Use the tan traffic coating on level 2 in place of the gray, same product and same maker. Gray is on a 9 week back order and tan is on the shelf.",
+    "amount": 0,
+    "schedule_impact_days": 0,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

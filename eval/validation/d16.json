@@ -1,0 +1,15 @@
+{
+  "style": "sewer rock order, capped price",
+  "expected": {
+    "project_name": "Bascombe Trail Sewer Interceptor",
+    "contract_number": "09-S-118",
+    "change_order_number": "6R1",
+    "date": "2024-12-09",
+    "requested_by": "Orrin Delacey",
+    "description": "Break up and haul off the ledge rock below elevation 412 between manholes 7 and 9 with a hoe ram. The borings stopped at elevation 415 and did not show the rock.",
+    "amount": 58000.00,
+    "schedule_impact_days": null,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

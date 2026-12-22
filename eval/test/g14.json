@@ -1,0 +1,15 @@
+{
+  "style": "city utility numbered box form",
+  "expected": {
+    "project_name": "Eastside Lift Station No. 3 Replacement",
+    "contract_number": "WRU-0312-24",
+    "change_order_number": "6",
+    "date": "2025-05-06",
+    "requested_by": "Cordelia Whitlatch",
+    "description": "Add a standby bypass pump connection and move the generator pad 40 feet north, out of the revised flood line. The county issued the new flood map after the agreement was signed.",
+    "amount": 69385.00,
+    "schedule_impact_days": 35,
+    "approval_status": "approved"
+  },
+  "problem": null
+}

@@ -1,0 +1,15 @@
+{
+  "style": "window request packet, later withdrawn",
+  "expected": {
+    "project_name": "Ravelin Mill Loft Conversion",
+    "contract_number": "GC-7719",
+    "change_order_number": null,
+    "date": "2024-11-04",
+    "requested_by": "Stavely Window Company",
+    "description": "Replace the rotted sills and lower frames at 26 window openings on the river side. The drawings call for patching them, but once the storm windows came off most of the sills could be pushed through by hand.",
+    "amount": 47952.00,
+    "schedule_impact_days": 15,
+    "approval_status": "void"
+  },
+  "problem": null
+}

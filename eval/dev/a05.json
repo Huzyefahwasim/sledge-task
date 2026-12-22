@@ -1,0 +1,15 @@
+{
+  "style": "sewer authority board action form",
+  "expected": {
+    "project_name": "Pump Station 9 Force Main Replacement",
+    "contract_number": "2022-WS-061",
+    "change_order_number": "4",
+    "date": "2023-08-14",
+    "requested_by": null,
+    "description": "Three 16 inch valves at Carver Street would not hold when the old force main was shut down. This change replaces the valves and keeps the bypass pumps running until the new ones are in.",
+    "amount": 64215.00,
+    "schedule_impact_days": 21,
+    "approval_status": "approved"
+  },
+  "problem": "The contract amount after the change is printed as 2,218,085.00, but 2,143,870.00 plus 64,215.00 is 2,208,085.00."
+}

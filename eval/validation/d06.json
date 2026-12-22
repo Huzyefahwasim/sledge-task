@@ -1,0 +1,15 @@
+{
+  "style": "itemized county road change order",
+  "expected": {
+    "project_name": "County Road 19 Culvert and Shoulder Repair",
+    "contract_number": "DM-2207",
+    "change_order_number": "5",
+    "date": "2024-07-16",
+    "requested_by": "Thaddeus Rusk",
+    "description": "Extend the box culvert at station 41+20 by 14 feet on the downstream side and rebuild the washed out shoulder with class 2 riprap. The June 8 flood cut the bank back to the edge of pavement, and the culvert as drawn would now end in open water.",
+    "amount": 44320.00,
+    "schedule_impact_days": 12,
+    "approval_status": "approved"
+  },
+  "problem": "The order adds 12 calendar days, but the completion date moves from August 30 to September 20, 2024, which is 21 days."
+}

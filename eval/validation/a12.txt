@@ -1,0 +1,119 @@
+CRANE HOLLOW COMMUNITY COLLEGE DISTRICT
+Capital Construction Office, Building M                                            sheet 1 of 3
+
+CHANGE ORDER PACKAGE
+
+
+PART A   IDENTIFICATION
+
+Project Name           Science Building Fire Alarm Upgrade        Campus             North
+Contract Number        CH-24-1120                                 This Order         CO-005
+Contractor of Record   Tansley Reyes Electric                     Date of Order      10/03/25
+Architect              Ferro Dahl Architects                      Award Date         02/18/25
+State Appl. No.        04-118822                                  Start of Work      03/10/25
+
+
+PART B   SOURCE OF REQUEST  (mark one)
+
+( ) Contractor     ( ) District     ( ) Architect     (X) Other, name:  Dovrell Fire Prevention Bureau
+
+
+PART C   NARRATIVE
+
+Add 38 voice speakers, a second amplifier and the wiring to serve them on floors 2 and 3. The
+fire bureau would not accept horn only alarms in the lecture rooms when it met with the design
+team on September 9.
+
+
+PART D   COST DETAIL
+
+D1  Contractor's own forces
+    Labor             612 hours at 88.00                                 53,856.00
+    Speakers          38 at 214.00                                        8,132.00
+    Amplifier         1 at 6,940.00                                       6,940.00
+    Wire, conduit     lot                                                14,385.00
+    Lift rental       5 weeks at 410.00                                   2,050.00
+                                                       Subtotal D1       85,363.00
+
+D2  Subcontractors
+    Luddock Finishes        ceiling patch and paint                      11,900.00
+    Orsolo Fire Systems     programming and checkout                     13,245.00
+                                                       Subtotal D2       25,145.00
+
+D3  Markup and bond
+    10 percent of D1                                                      8,536.30
+    5 percent of D2                                                       1,257.25
+    Bond premium                                                          1,203.45
+                                                       Subtotal D3       10,997.00
+
+                                                  D1 + D2 + D3          121,505.00
+
+Not included: after hours security, owner furnished graphic maps.
+
+
+Crane Hollow CCD, Change Order Package                                             sheet 2 of 3
+
+PART E   CONTRACT SUM
+
+    Contract as awarded                                               2,310,000.00
+    Earlier orders, CO-001 to CO-004                                     58,912.40
+    Sum before CO-005                                                 2,368,912.40
+    Adjustment to contract sum     [X] increase   [ ] decrease          121,505.00
+    Sum after CO-005                                                  2,490,417.40
+
+    Changes to date as a percent of award                                     7.81
+
+    Earlier orders
+    CO-001     04/22/25     Relocate main panel                           9,870.00
+    CO-002     05/13/25     Asbestos pipe wrap, room 118                 31,466.25
+    CO-003     06/24/25     Credit, salvage kept by contractor           -2,300.00
+    CO-004     08/05/25     Added duct detectors                         19,876.15
+
+
+PART F   DAYS
+
+    Calendar days at award                                                     300
+    Days from earlier orders                                                    12
+    Additional days granted, CO-005                                             45
+    Calendar days now                                                          357
+
+    Completion date was January 16, 2026 and is now March 2, 2026.
+
+
+PART G   CAUSE  (mark one)
+
+    [ ] 1  Drawing error          [ ] 2  Hidden condition          [X] 3  Code official
+    [ ] 4  Owner change           [ ] 5  Weather                   [ ] 6  Other
+
+
+PART H   CONTRACTOR STATEMENT
+
+    The contractor has looked at the change and priced all of it. The sum in Part E and the days
+    in Part F cover direct cost, delay, disruption and overhead for this change, and no later
+    claim will be made for the same work. Records of hours and material will be kept for three
+    years and shown to the District when asked.
+
+    Prevailing wage rates on file with the District apply to all added labor.
+
+
+Crane Hollow CCD, Change Order Package                                             sheet 3 of 3
+
+PART I   EXECUTION
+
+    Contractor                       /s/ Ignacio Reyes               10/06/25
+    Architect                        /s/ Solveig Dahl                10/07/25
+    District Project Manager         /s/ Hank Pomerantz              10/07/25
+    Vice President, Facilities       /s/ Lucille Ambry               10/09/25
+
+    Orders under 150,000.00 do not go to the Board of Trustees.
+
+
+ATTACHMENTS
+
+    [X]  Contractor cost sheets, 6 pages
+    [X]  Letter from fire bureau dated 09/11/25
+    [ ]  Revised drawings
+    [X]  Time impact sketch
+
+
+Questions on this package: Capital Construction Office, 555-0190, weekdays 8 to 4:30

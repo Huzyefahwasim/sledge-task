@@ -1,0 +1,38 @@
+{
+  "project_name": {
+    "quote": "PROJECT: Sutter Lane Reconstruction Phase 2",
+    "value": "Sutter Lane Reconstruction Phase 2"
+  },
+  "contract_number": {
+    "quote": "CITY CONTRACT NO: PW-2023-0417",
+    "value": "PW-2023-0417"
+  },
+  "change_order_number": {
+    "quote": "CHANGE ORDER NO: 03",
+    "value": "3"
+  },
+  "date": {
+    "quote": "DATE: September 18, 2024",
+    "value": "2024-09-18"
+  },
+  "requested_by": {
+    "quote": "CHANGE REQUESTED BY: Corvane Paving & Grade, Inc. (RFI 31)",
+    "value": "Corvane Paving & Grade, Inc."
+  },
+  "description": {
+    "quote": "Remove and replace 340 LF of collapsed 8 inch clay sanitary sewer between Sta 14+20 and Sta 17+60.",
+    "value": "Remove and replace 340 LF of collapsed 8 inch clay sanitary sewer between Sta 14+20 and Sta 17+60. The broken pipe was not shown on the record drawings and was uncovered during roadway excavation on 8/27."
+  },
+  "amount": {
+    "quote": "INCREASE by this change order ..................... $47,035.00",
+    "value": 47035.0
+  },
+  "schedule_impact_days": {
+    "quote": "Added by this change order ........................ 9 working days",
+    "value": 9
+  },
+  "approval_status": {
+    "quote": "By: /s/ Philippa Droste",
+    "value": "approved"
+  }
+}

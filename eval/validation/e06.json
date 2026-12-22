@@ -1,0 +1,15 @@
+{
+  "style": "library board memo with credit order",
+  "expected": {
+    "project_name": "Eastside Branch Library Renovation",
+    "contract_number": "2023-LIB-07",
+    "change_order_number": "5",
+    "date": "2024-07-01",
+    "requested_by": "Hollis Greave",
+    "description": "Cork flooring in the staff wing, rooms 114 through 121, is replaced with carpet tile because the specified cork color is no longer made.",
+    "amount": -6130,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": "The board memo gives the credit as $6,310.00 while the change order and the worksheet both say $6,130.00."
+}

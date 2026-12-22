@@ -1,0 +1,15 @@
+{
+  "style": "letter voiding a change order",
+  "expected": {
+    "project_name": "Marlwick Branch Library Roof Replacement",
+    "contract_number": "MBL-6620",
+    "change_order_number": "3A",
+    "date": "2025-10-02",
+    "requested_by": "Kestrelmoor Roofing",
+    "description": null,
+    "amount": 18240,
+    "schedule_impact_days": 10,
+    "approval_status": "void"
+  },
+  "problem": null
+}

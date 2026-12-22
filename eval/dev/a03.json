@@ -1,0 +1,15 @@
+{
+  "style": "school district change order cover sheet",
+  "expected": {
+    "project_name": null,
+    "contract_number": null,
+    "change_order_number": "6",
+    "date": "2024-09-03",
+    "requested_by": "Fahl Winslade Architects",
+    "description": "Furnish and set steel lintels over the three new louver openings in the north wall of the gym. The lintels were left off sheet S3.2.",
+    "amount": 7460.00,
+    "schedule_impact_days": 0,
+    "approval_status": "pending"
+  },
+  "problem": null
+}

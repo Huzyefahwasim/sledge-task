@@ -1,0 +1,15 @@
+{
+  "style": "Construction change directive, price open",
+  "expected": {
+    "project_name": "Vennimore Regional Airport, Terminal B Baggage Hall",
+    "contract_number": "VAC 2023 061",
+    "change_order_number": "CCD-04",
+    "date": "2025-08-05",
+    "requested_by": "Vennimore Airport Commission",
+    "description": "Relocate the fire alarm control panel from column line D4 to the new electrical closet B117, including conduit, wire and recertification of every zone it serves. The fire marshal's visit of July 29 found that the panel would be blocked by the oversize baggage belt.",
+    "amount": null,
+    "schedule_impact_days": null,
+    "approval_status": "pending"
+  },
+  "problem": null
+}
