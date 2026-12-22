@@ -1,0 +1,12 @@
+# For Python 3.10 to 3.14. Under an older Python, pip picks the last release that still runs there.
+pdfplumber>=0.11.4,<0.12
+pypdfium2>=4.30,<6
+Pillow>=10.1,<14
+numpy>=1.24,<3
+rapidocr>=3.4,<4
+# rapidocr runs its models with onnxruntime, but does not install it by itself.
+onnxruntime>=1.17,<2
+openai>=1.60,<4
+jsonschema>=4.20,<5
+# Only for make test.
+pytest>=8,<10

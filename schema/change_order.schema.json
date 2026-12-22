@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Huzyefahwasim/sledge-task/main/schema/change_order.schema.json",
+  "title": "Change order",
+  "description": "The facts of one construction change order. A field that the document does not state has the value null.",
+  "type": "object",
+  "properties": {
+    "project_name": {
+      "description": "Project or job name as printed on the change order, without the address.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "contract_number": {
+      "description": "Number the document calls a contract, agreement or subcontract number. Project, bid and purchase order numbers do not count.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "change_order_number": {
+      "description": "Change order number without a CO prefix or leading zeros, for example 3, 12R1 or PCO 014.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9 ./#-]*$",
+          "maxLength": 30,
+          "not": {
+            "description": "Leading zeros and a CO prefix are dropped, so 004 and CO 4 are both written as 4.",
+            "type": "string",
+            "pattern": "^(0[0-9]|[Cc][./]?[Oo]( *[Nn][Oo])?[ ./#-]*([0-9]|$))"
+          }
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "date": {
+      "description": "Date of the change order itself, as YYYY-MM-DD.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "pattern": "^(19|20)[0-9]{2}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "requested_by": {
+      "description": "Person or company that asked for the change, when the document says who it was.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "description": {
+      "description": "What is changing and why, in the words of the document.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "amount": {
+      "description": "Change to the contract price. An increase is positive, a decrease is negative, 0 means the document says the price does not change.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -1000000000,
+          "maximum": 1000000000
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "schedule_impact_days": {
+      "description": "Days added to the contract time, negative when time is given back. 0 means the document says the time does not change.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": -3650,
+          "maximum": 3650
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "approval_status": {
+      "description": "Where the change order stands.",
+      "type": "object",
+      "properties": {
+        "value": {
+          "enum": [
+            "approved",
+            "pending",
+            "rejected",
+            "void",
+            null
+          ]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence"
+        }
+      },
+      "required": [
+        "value",
+        "confidence"
+      ],
+      "additionalProperties": false
+    },
+    "needs_review": {
+      "description": "True when a check failed or a confidence is too low for the document to be used without a person looking at it.",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "project_name",
+    "contract_number",
+    "change_order_number",
+    "date",
+    "requested_by",
+    "description",
+    "amount",
+    "schedule_impact_days",
+    "approval_status",
+    "needs_review"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "confidence": {
+      "description": "Chance, from 0 to 1, that the value is what a careful person would write down for this document. For a null value it is the chance that the field really is missing.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}
