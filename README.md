@@ -47,7 +47,7 @@ A confidence is a measured share: how often answers of the same kind were right 
 | over 0.90 | 92% right | 99% right |
 | all fields | 77.6% right | 95.0% right |
 
-With a model, all 22 documents with a wrong field were flagged, and the 10 that passed were fully right. Without one, 3 of the 5 that passed had a mistake, so treat that result as a first draft.
+With a model, 50 of the 60 documents were flagged. All 22 with a wrong field were among them, and the 10 that passed were fully right. Many of the 60 lack a key fact or contradict themselves on purpose. Without a model, 3 of the 5 that passed had a mistake, so treat that result as a first draft.
 
 These change orders are made up, so expect lower numbers on real ones. The model column comes from saved replies, and another model will give other numbers. The first run gave 90.7% with a model. It showed that correct values were being thrown out, so that rule was changed and the set was run again.
 
