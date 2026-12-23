@@ -53,7 +53,7 @@ _STANDING_LABEL = re.compile(r"\b(?:contract|agreement|duration|completion|progr
 _BY_THIS = re.compile(r"^(?:(?:added|granted|given|allowed|removed|taken off|change|increase|decrease)\b.{0,12}\b)?this (?:change|order|notice|revision|co)\b.{0,20}$")
 _OTHER_LABEL = re.compile(
     r"\b(?:prior|previous|earlier|at award|at signing|in the (?:contract|agreement|subcontract)|original|so far|to date|before|after|new|revised|current|start|date of|signed|was|now|total contract|with all approved|including|incorporating|through)\b"
-    r"|^with this\b|\b(?:used|elapsed|remaining|left|behind)\b|\bwarranty\b|\bliquidated\b|\brespon\w+|\bvalid\b|\blead time\b|\bnotice to\b|\bdeliver\w*|\bpayment\b|\bpremium\b|\bover ?time\b")
+    r"|^with this\b|\b(?:used|elapsed|remaining|left|behind)\b|\bwarranty\b|\bliquidated\b|\brespon\w+|\bvalid\b|\blead time\b|\bnotice to\b|\bdeliver\w*|\bpayment\b|\bpremium\b|\bover ?time\b|\bduration of (?:the |this )?work\b|\btime to (?:do|perform|finish)\b")
 _ONE = re.compile(r"\b(?:add(?:s|ed)?|needs?|takes|extra|plus|another|by|gets?|gives?)\s+(?:an?\s+|another\s+|one\s+)(?:more\s+|extra\s+|full\s+)?(day|week)\b", re.I)
 _ARE_GRANTED = re.compile(r"^\W*(?:(?:are|is|was|were|will be|shall be|have been|has been|hereby) )+(?:granted|allowed|added|approved|given)\b")
 _MOVED_BY = re.compile(r"\btime (?:\w+ ){1,3}?(?:increased|decreased|extended|changed|reduced|adjusted|shortened)\b(?: \w+){0,3}\W*$")

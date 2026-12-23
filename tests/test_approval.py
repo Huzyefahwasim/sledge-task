@@ -91,6 +91,8 @@ def test_boxes_beside_and_under_each_other(lines, status):
     ("Fully executed on June 9, 2025.", "approved"),
     ("Nora, approved.", "approved"),
     ("The council approved this change order on June 9, 2025.", "approved"),
+    ("Change Order No. 5 in the amount of $8,600.00 for two new roof drains has been approved by the City Council.", "approved"),
+    ("Change Order No. 5 in the amount of $8,600.00 for two new roof drains has been rejected by the City Council.", "rejected"),
     ("Tabled on May 6 and approved on May 20.", "approved"),
     ("Rejected May 6, resubmitted, approved May 20.", "approved"),
     ("Your request for $8,600.00 is approved.", "approved"),

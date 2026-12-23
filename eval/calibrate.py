@@ -71,7 +71,7 @@ def show_counts(table: dict) -> None:
         for group, sources in sorted(table.get(path, {}).items()):
             for source, fields in sorted(sources.items()):
                 right, seen = sum(pair[0] for pair in fields.values()), sum(pair[1] for pair in fields.values())
-                print(f"  {group:26}{'null' if source == 'none' else source:7}right {right:3} of {seen:3}  {right / seen:4.0%}")
+                print(f"  {group:28}{'null' if source == 'none' else source:7}right {right:3} of {seen:3}  {right / seen:4.0%}")
         few, pairs = seldom_seen(table.get(path, {}))
         print(f"  {few} of {pairs} pairs of bucket and field came up fewer than {confidence.POOLED} times and lean on the other fields in the bucket")
 

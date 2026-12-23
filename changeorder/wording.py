@@ -38,6 +38,7 @@ VOCABULARY = frozenset(
     submittal submission submitter substantial subtotal sum summary supplier term terms the this ticket time times
     contracting development improvement improvements jobsite programme scheme title total unchanged under unit update value variation vendor void voided will withdrawn work
     working after agree agreed agrees asked before made mod more who
+    contact contacts contacted construct contrast country valuation valuations protect protected projector sending bending lending ponding expansion
     """.split()
 )
 

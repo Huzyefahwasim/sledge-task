@@ -54,6 +54,8 @@ def from_bytes(data: bytes, name: str) -> Document:
     if b"%PDF-" in data[:1024]:
         from .pdf import from_pdf
         return from_pdf(data, name)
+    if not data:
+        raise Unreadable(f"{name} is empty")
     if data[:2] in (b"\xff\xfe", b"\xfe\xff"):
         return from_text(data.decode("utf-16", errors="replace"))
     if len(data.translate(None, _NOT_IN_TEXT)) < 0.99 * len(data) or b"\0" in data:
@@ -81,7 +83,7 @@ def extract(doc: Document, reply: dict | None = None, counts: dict | None = None
 
     record = {name: {"value": values[name], "confidence": choices[name].confidence} for name in FIELDS}
     record["needs_review"] = bool(reasons)
-    by_model = {name for name, choice in choices.items() if choice.source in ("model", "both") and answers[name].proven}
+    by_model = {name for name, choice in choices.items() if choice.source in ("model", "both") and answers[name].stands}
     quotes = {name: answers[name].quote if name in by_model else _where(facts.fields[name], doc) for name in FIELDS}
     notes = []
     skipped = [name for name in FIELDS if reply is not None and name not in answers]

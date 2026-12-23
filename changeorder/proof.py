@@ -5,8 +5,13 @@ up in the document (quotes.py), the value has to be in them, and they have to sa
 about this field (proofs/). A figure behind "retainage" is not the price of the change,
 and "please approve" does not approve anything.
 
-An answer that fails is kept but marked as not proven, and confidence.py never reports
-it. A field that the model left out, or answered in a way that cannot be read, gets no
+The patterns in proofs/ cannot know every way to say a thing. When the quote is in the
+document and the value is in the quote, but the words are not known to mean this field,
+the answer is marked as quoted. Such an answer can be reported, with a count of its own
+and a word to the person who checks it. An answer that is neither proven nor quoted is
+never reported.
+
+A field that the model left out, or answered in a way that cannot be read, gets no
 answer at all. That is different from a plain null, which says that the document does
 not have it.
 """
@@ -23,14 +28,14 @@ from .labels import pair_columns
 from .layout import Document, Row
 from .llm import shown_text
 from .parse import find_dates, find_days, find_money, tidy_order_number, words_to_number
-from .proofs.amount import proves_amount
-from .proofs.date import proves_date
-from .proofs.days import proves_days
-from .proofs.description import proves_description
-from .proofs.names import as_printed, place_of, proves_project
-from .proofs.numbers import proves_contract_number, proves_order_number
-from .proofs.requester import proves_requester
-from .proofs.status import proves_status
+from .proofs.amount import holds_amount, proves_amount
+from .proofs.date import holds_date, proves_date
+from .proofs.days import holds_days, proves_days
+from .proofs.description import holds_description, proves_description
+from .proofs.names import as_printed, holds_project, place_of, proves_project
+from .proofs.numbers import holds_contract_number, holds_order_number, proves_contract_number, proves_order_number
+from .proofs.requester import holds_requester, proves_requester
+from .proofs.status import holds_status, proves_status
 from .quotes import Printed, Spot, bare, order_key
 from .readers import amount, approval, days
 from .readers.order_number import read_order_number
@@ -44,7 +49,13 @@ class Answer:
 
     value: object
     quote: str
-    proven: bool  # the quote is in the document and says this about the field
+    proven: bool           # the quote is in the document and says this about the field
+    quoted: bool = False   # the quote is in the document and holds the value, but does not plainly say what it is
+
+    @property
+    def stands(self) -> bool:
+        """Whether the answer may be reported at all. One that stands nowhere could be invented."""
+        return self.proven or self.quoted
 
 
 def check_answers(reply: dict, doc: Document) -> dict[str, Answer]:
@@ -93,6 +104,11 @@ _PROVES: dict[str, Callable[[object, Spot], bool]] = {
 }
 
 
+_HOLDS: dict[str, Callable[[object, Spot], bool]] = {
+    "project_name": holds_project, "contract_number": holds_contract_number, "change_order_number": holds_order_number, "date": holds_date, "requested_by": holds_requester,
+    "amount": holds_amount, "schedule_impact_days": holds_days, "approval_status": holds_status,
+}
+
 _NAMES = ("project_name", "requested_by")
 
 
@@ -105,7 +121,14 @@ def _judged(name: str, value: object, quote: str, papers: list[Printed]) -> Answ
             proven = _as_proven(name, value, quote, pieces, paper) if pieces else None
         if proven is not None:
             return Answer(proven, _shown(name, value, quote, spots, paper), True)
-    return Answer(value, quote, False)
+    return Answer(value, quote, False, any(_is_held(name, value, paper.spots(quote), paper) for paper in papers))
+
+
+def _is_held(name: str, value: object, spots: list[Spot], paper: Printed) -> bool:
+    """True when the value stands in the quoted words, or in one line of a longer quote."""
+    if name == "description":
+        return holds_description(value, spots, paper)
+    return any(_HOLDS[name](value, place) for spot in spots for place in (spot, *spot.pieces()))
 
 
 def _shown(name: str, value: object, quote: str, spots: list[Spot], paper: Printed) -> str:

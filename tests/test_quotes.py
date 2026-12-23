@@ -29,6 +29,12 @@ def is_proven(name, value, line, printed=None):
     return said is not None and said.proven
 
 
+def stands(name, value, line):
+    form = FORM.replace(ITS_OWN_LINE.get(name, "\0"), "", 1).format(line)
+    said = check_answers({name: {"value": value, "quote": line}}, from_text(form)).get(name)
+    return said is not None and said.stands
+
+
 @pytest.mark.parametrize("name, value, line", [
     ("project_name", "Bexford Water Tower", "Project: Bexford Water Tower"),
     ("project_name", "Bexford Water Tower", "Project Title: Bexford Water Tower"),
@@ -234,6 +240,7 @@ def test_the_line_says_so(name, value, line):
 ])
 def test_the_line_is_about_something_else(name, value, line):
     assert not is_proven(name, value, line)
+    assert stands(name, value, line) is (line in ("Reference: SC-0417", "SC-0417"))  # which could be the number of the contract
 
 
 @pytest.mark.parametrize("lines, quote, approved", [

@@ -39,7 +39,7 @@ _UNIT = re.compile(r"\b(?:division|department|dept|office|branch|section)\b", re
 _NUMBERED = re.compile(r"\b(?:district|division|region|ward|zone|local|station|school|post|precinct|council|department)\.? (?:no\.? ?|# ?)?\d{1,4}\b", re.I)  # "Fire District 2"
 _JOINING = {"and", "of", "the", "for", "de", "la", "van", "von", "der", "den", "del", "di", "da", "y"}
 
-SHORT = r"(?:Dept|Univ|Corp|Const|Constr|Assoc|Bros|Engr|Mgmt|Natl|Intl|Supt|Admin|Auth|Dist|Distr|Elec|Mech|Tech|Govt|Bldg|Serv|Comm|Contr|Asst|Prof|Capt|Inc|Ltd|LLC|Rev|Gen|Sgt|Hon)"
+SHORT = r"(?:Dept|Univ|Corp|Const|Constr|Assoc|Bros|Engr|Mgmt|Natl|Intl|Supt|Admin|Auth|Dist|Distr|Elec|Mech|Tech|Govt|Bldg|Serv|Comm|Contr|Asst|Prof|Capt|Inc|Ltd|LLC|Rev|Gen|Sgt|Hon|Ing|Arq|Lic|Sra|Eng|Arch|Insp|Cllr|Col|Maj|Dir|Chas|Geo|Jas)"
 _END = re.compile(rf"\b(?!{SHORT}\.)[A-Za-z]*[a-z]{{3}}(?P<dot>\.)\s+(?=[A-Z])", re.I)
 # What can follow a name: "Dana Whitlock 555-0142", "Dana Whitlock on behalf of the Owner", "Dana Whitlock last week"
 _BEHIND = re.compile(

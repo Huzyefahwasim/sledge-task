@@ -8,7 +8,7 @@ import pytest
 from conftest import FORM
 
 from changeorder import confidence
-from changeorder.confidence import choose
+from changeorder.confidence import choose, clash
 from changeorder.evidence import Reading
 from changeorder.fields import FIELDS
 from changeorder.layout import from_text
@@ -66,6 +66,25 @@ def test_the_reader_with_the_better_record_wins_a_disagreement(counts):
 def test_an_answer_without_proof_is_never_reported(counts):
     counts({"model": {"model alone, no proof": {"model": {"amount": [50, 50]}, "none": {"amount": [0, 50]}}}})
     assert choose("amount", Reading(), Answer(1500.0, "no such line", False)).value is None
+
+
+def test_an_answer_from_a_line_that_does_not_plainly_say_it_has_a_count_of_its_own(counts):
+    counts({"model": {"model alone, weak proof": {"model": {"amount": [45, 50]}, "none": {"amount": [5, 50]}}, "model alone": {"model": {"amount": [50, 50]}}}})
+    choice = choose("amount", Reading(), Answer(1500.0, "NET ADD = 1,500.00", False, quoted=True))
+    assert (choice.value, choice.confidence, choice.source) == (1500.0, 0.9, "model")
+
+
+@pytest.mark.parametrize("name, value, said", [
+    ("amount", 1500.0, "only the model finds 1500 as amount"), ("date", "2025-04-02", "only the model finds 2025-04-02 as date"),
+    ("approval_status", "approved", "only the model finds that this change order is approved"), ("project_name", "Harlow Creek Pump Station", None),
+])
+def test_a_price_a_date_or_a_status_that_only_the_model_finds_is_worth_a_look(name, value, said):
+    assert clash(name, Reading(), Answer(value, "a line that proves it", True)) == said
+
+
+def test_agreement_on_a_value_that_the_quote_does_not_show_is_worth_a_look():
+    assert clash("amount", LABEL, Answer(1200.0, "Total: $1,200.00", True)) is None
+    assert clash("amount", LABEL, Answer(1200.0, "Bid bond", False)) == "both readers give 1200 as amount, but the words that the model quotes do not show it: Bid bond"
 
 
 def test_the_committed_counts_match_the_labelled_documents():

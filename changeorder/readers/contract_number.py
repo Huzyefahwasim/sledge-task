@@ -11,7 +11,7 @@ from ..parse import find_dates, find_days
 from ..wording import fold
 
 _CONTRACT = [
-    re.compile(r"\b(?:sub)?(?:contract|agreement)(?: ?(?:agreement|no\.?|id|ref\.?|numbered|:|,))* "),
+    re.compile(r"\b(?:sub)?(?:contract|agreement)(?: ?(?:agreement|no\.?|id|ref\.?|numbered|is|:|,))* "),
     re.compile(r"\b(?:contract|agreement)\b[^.]{0,120}?\breference "),
 ]
 

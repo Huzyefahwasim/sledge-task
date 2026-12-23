@@ -137,7 +137,7 @@ _DECOYS = {name: re.compile(pattern) for name, pattern in _DECOYS.items()}
 _ANY_LABEL = re.compile("|".join(
     rf"(?:{p})" for p in [
         *(pattern for table in LABELS.values() for pattern, _ in table),
-        r"(?:the )?(?:owner|contractor|(?:general|main|prime|paving) \w+|architect|engineer|consultant|vendor|builder|customer|client|subcontractor|inspector|to|cc|phone|fax|attention|attn|signature|title|name)",
+        r"(?:the )?(?:owner|contractor|(?:general|main|prime|paving) \w+|architect|engineer|consultant|vendor|builder|customer|client|subcontractor|inspector|to|cc|phone|fax|attention|attn|signature|title|name|(?:\w+ )?contacts?(?: (?:person|name|no|phone|id))?)",
         r"(?:prepared|checked|entered|issued|signed|approved|reviewed|drawn up|made out) by", r"contract (?:for|date|sum|price|time|amount)[a-z ]*",
         r"(?:project|job|city project|town project|bid|purchase order|po|account|loan|grant) (?:no|site)", r"[a-z ]{0,20}date", r"cost code|budget line|notice to proceed|trade|sheet|where|lot|fund|ward",
     ]

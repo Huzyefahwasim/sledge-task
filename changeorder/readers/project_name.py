@@ -109,6 +109,11 @@ def _is_business(title: str) -> bool:
     return bool(_BUSINESS.search(title) or _BUSINESS.search(fold(title).text))
 
 
+def sounds_like_a_project(title: str) -> bool:
+    """True for "Harlow Creek Pump Station", but not for "City of Harlow", "Harlow Paving Co." and "Page 1 of 2"."""
+    return bool(_BUILT.search(title)) and not _is_business(title)
+
+
 # "Project:", "JOB NAME / LOCATION" and "Name of project", but not "Architect's job:" or "job 2417".
 _CAPTION = re.compile(
     r"(?:[^\W\d_]+ ?/ ?)?(?:which project is this for|(?:name|title) of (?:the )?(?:project|job)|(?:(?:school|capital|building|construction|city|town|house|subdivision) )?(?:project|job)(?: (?:name|title|identification))?)"

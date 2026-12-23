@@ -23,7 +23,7 @@ _ORDER = (
     r"it|this|that|all|everything|which|one|both|status|decision)")
 _THING = (
     r"(?:drawings?|plans|submittals?|shop|samples?|permits?|contracts?|subcontracts?|agreement|schedule|budget|minutes|invoices?|pay(?:ment)?s?|bonds?|insurance|materials?|batch|lots?|pipes?|equipment|products?|equal|substitut\w+|vendors?|"
-    r"suppliers?|(?<!by )(?<!by the )contractors?|purchase|alternates?|mix|design|method|tests?|inspection|specifications?|funds?|funding|bids?|quotes?|quotation|rfi|delivery|shipment|color|finish|list|manufacturers?|meeting)")
+    r"suppliers?|(?<!by )(?<!by the )contractors?|access|entry|purchase|alternates?|mix|design|method|tests?|inspection|specifications?|funds?|funding|bids?|quotes?|quotation|rfi|delivery|shipment|color|finish|list|manufacturers?|meeting)")
 _DECIDER = (
     r"(?:i|we|he|she|they|owners?|clients?|customers?|homeowners?|tenants?|board|council|commission|committee|court|trustees|directors?|supervisors|commissioners|authority|district|city|county|town|village|state|agency|university|"
     r"college|school|hospital|church|architects?|engineers?|managers?|president|mayor|superintendent|chief|administrator|department)")
@@ -35,8 +35,8 @@ _SAID = {
         r"\b(?:approved|accepted|authorized|ratified|executed|adopted)\b", rf"\b{_DECIDER} (?:hereby )?(?:approves?|accepts?|authorizes?|agrees? to(?! (?:make|do|perform|furnish|supply|carry|complete|provide)\b))\b", r"\b(?:motion|vote|item)\b.{0,60}\b(?:carried|passed)\b",
         r"\bto approve\b(?=.*\b(?:\d+ (?:ayes?|yeas?|yes|in favou?r)|carried|passed)\b)", rf"\b(?:voted|agreed|decided|resolved)\b.{{0,25}} to (?:approve|accept|authorized?|executed?|sign)\b", r"\bapproving\b(?=.*\badopted\b)",
         r"\b(?:please |you (?:may|can|are (?:clear|free) to) )?(?:go ahead|proceed)\b", r"\bok(?:ay|ed)?\b", r"\bconcur", r"\bagreed (?:to|and)\b|^\W*agreed\b", r"\bsigned(?: off)?(?: \w+){0,3} (?:by )?(?:all|both|everybody|everyone)\b",
-        r"\b(?:all|both|everybody|everyone|every)\b(?:'s)?(?:(?!without)[^.;:]){0,30}\b(?:signed|signatures?)\b", rf"\bsigned by (?:the )?{_DECIDER}\b", rf"\b\w+ (?:has |have )?signed (?:it|{_THIS_ORDER})\b", r"\b(?:came|got it|have it|is) back signed\b", r"\bsigned copy\b", r"\bapproval\b",
-        rf"{_STATUS_LABEL}\W*appr?\b", r"\b(?:gave|given|granted|received|got) (?:\w+ ){0,3}approval\b", r"\bgood to go\b|\bgreen light\b|\bgo for it\b|(?:^\W*|[,;.!] |\byes )do it\b"),
+        r"\b(?:all|both|everybody|everyone|every)\b(?:'s)?(?:(?!without)[^.;:]){0,30}\b(?:signed|signatures?)\b", rf"\bsigned by (?:the )?{_DECIDER}\b", rf"\b\w+ (?:has |have )?signed (?:it|{_THIS_ORDER})\b", r"\b(?:came|got it|have it|is) back signed\b", r"\bsigned copy\b", r"\bapproval (?:(?:is|was|has been|hereby) )*(?:given|granted|received|obtained)\b", r"\bapproval\b",
+        rf"{_STATUS_LABEL}\W*appr?\b", r"\b(?:gave|given|granted|received|got) (?:\w+ ){0,3}approval\b", r"\b(?:gives?|grants?|have|consider (?:this|it)|(?:this|email|letter|message) (?:is|serves as)) (?:(?:our|my|his|her|their|full|formal|final|verbal|written) )+approval\b", r"\bgood to go\b|\bgreen light\b|\bgo for it\b|(?:^\W*|[,;.!] |\byes )do it\b"),
     "rejected": any_of(
         r"\b(?:reject\w*|refus\w+|den(?:y|ies|ied)|declin\w+|disapprov\w+)\b", r"\bnot (?:be )?(?:approv\w+|accept\w*|ratified|authorized|agree\w*|going (?:ahead|to))\b", r"\b(?:turned|turning|voted) (?:\w+ ){0,2}down\b", r"\bvoted\b.{0,25}\bagainst\b",
         r"\bmotion\b.{0,20}\b(?:failed|defeated|lost)\b", r"\bdecided against\b", r"\breturned (?:unsigned|without (?:approval|signature))\b", r"\b(?:it'?s|it is|answer (?:is|was)|says|said) (?:a )?no\b(?=\W*$|[,.;!]| (?:on|to|from)\b)", r"^\W*no\b(?=\W*$|[,;])", r"\bno to\b",
@@ -58,6 +58,9 @@ _NO = re.compile(r"\b(?:not|never|nobody|no one|none|neither|cannot|no\b(?!,|\W{
 _NOT_YET = re.compile(
     r"^\W*(?:if|unless|once|when|only (?:if|when|after)|until|before|after \d+ days|yet|for construction)\b|^(?:\W*\w+){0,3}\W+yet\b|^[^.;!]*\?|^\W*(?:/|or) ?(?:not |reject|den|declin|disapprov|approv|accept)|^\W*(?:by(?: \w+){1,3}\W*)?(?:pending|open|tb[da]|none|no|not|false)\b(?! \d)|^\W+\((?:not |reject|den|declin|disapprov)|^[^.;]*\buntil\b|^\W*(?:by(?: the)? \w+\W+)?(?:but |and )?(?:(?:a)?wait\w*|subject to|not yet)\b")
 
+_OK_BUT = re.compile(  # "Ok, let me ask the owner.", "Ok to use the freight elevator."
+    r"\W*(?:(?:but|and) )?(?:let (?:me|us)|(?:i|we)(?:'ll| will| need to| have to)) (?:\w+ )?(?:ask|check|see|look|think|get back|talk|find out|review|discuss|confirm)\b|\W*to (?!(?:go|proceed|start|begin|do|add|make|order|sign|install|change|us|me)\b)")
+_NOT_THE_OWNER = re.compile(r"\b(?:insur\w+(?: company)?|carrier|adjuster|bank|surety|lab(?:oratory)?|inspector|suppliers?|vendors?|manufacturer)(?: has| have)?\W*$")
 _NOT_GIVEN = re.compile(r"\W*(?:\w+\W+)?(?:deadline|needed|due|required|requested|wanted|expected|expires|by\W*\d)\b")  # "Approval deadline: 3/14/2025"
 _OVERTAKEN = re.compile(r"\b(?:resubmitted|then|later|now|since|but)\b.{0,40}\b(?:approved|accepted|rejected|denied|voided|withdrawn|cancelled)\b(?! by)")  # "rejected on May 9, resubmitted and approved May 16"
 _DATED_THEN = re.compile(r"^\W*(?:on )?\W*(?:\d|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\w* \d)")
@@ -66,7 +69,7 @@ _NUMBERED = re.compile(r"\W*\([^)]*\)\W*$|\W*\b(?:no )?[\w-]*\d[\w-]*\W*$")
 _OBJECT = re.compile(r"^\W*(?:the|an?|any|all|our|your|their|his|her)\b")
 _ITS_OWN_THING = re.compile(rf"^\W*(?:the |an? |any |all |this |our |your |their )?(?!{_THING}\b)(?:[\w'-]+ ){{0,2}}?{_ORDER}\b")
 _EARLIER = {"earlier", "previous", "prior", "other", "past", "last", "first", "old", "original", "initial"}
-_LAST_NIGHT = re.compile(r"\blast (?:night|week|month|year|\w+day)\b")
+_LAST_NIGHT = re.compile(r"\blast (?:night|week|month|year|\w+day)\b|\bresolved\b[^.;:]*?\bthat (?=\w+ \w)|\bbe,? and(?: the same| hereby)* (?=(?:is|are)\b)")  # "RESOLVED that it be and is hereby approved"
 _ORDERED_GOODS = re.compile(r"(?<!change )(?<!work )(?<!extra )\borders? (?:for|of)\b")
 _THE = re.compile(r"\b(?:the|an?|any|all|our|your|their|his|her|each|every|only)\W*$")
 _SEVERAL_ORDERS = re.compile(r"\b(?:change orders|modifications|amendments|cos|cors|pcos)\b(?: \w+){0,3} (?:have|has|were|are)\b[^.;]*$")
@@ -85,6 +88,43 @@ def proves_status(value: str, spot: Spot) -> bool:
     return _is_said(value, spot) or value == "approved" and not speaks_of_another(spot) and _is_signed(spot)
 
 
+def holds_status(value: str, spot: Spot) -> bool:
+    """True when the quoted words leave room for this status without naming one: a line that is signed, or "OK t0 qo ahead".
+
+    Where a word such as "approved" or "void" is printed, the proof has already judged
+    what it is said of. A change order is not called rejected or void without such a word.
+    """
+    if value in ("rejected", "void") or lies_aside(spot) or speaks_of_another(spot) or _at_boxes(spot) is not None:
+        return False
+    printed = "\n".join(spot.lines)
+    said, lines, empty = fold(ticked(spot.words)).text, fold(printed).text, bool(_BLANK.search(printed))
+    if _NAMES_ONE.search(said) or _NOT_BY.search(lines) or spot.paper.is_voided(spot.row):
+        return False
+    if value == "approved":
+        return not empty and not spot.paper.signatures["blank"] and not _waits(spot) and not _BY_THE_BUILDER.search(lines) and "?" not in said and (_names_a_signer(spot) or bool(_CONSENTS.search(said)))
+    return not _PRICE_IS_OPEN.search(said) and not _BLANK.search(spot.words) and "/s/" not in printed.lower() and (empty or "?" in said or _names_a_signer(spot) or bool(_LEAVES_IT_OPEN.search(said)))
+
+
+_BY_THE_BUILDER = re.compile(r"\b(?:sub)?contractors?\b|\bbuilders?\b")  # who offers the price, and whose signature alone approves nothing
+_CONSENTS = re.compile(
+    r"sign(?!s? in\b)|\b(?:ok\w*|yes|sure|fine|good|great|go|ahead|agree\w*|initial(?:s|ed)|proceed\w*|start\w*|begin\w*|do (?:it|this)|deal|works for|consent\w*|concur\w*|confirm\w*|voted?|motion|carried|passed|adopted|resolution|seal\w*|stamp\w*|happy)\b")
+_LEAVES_IT_OPEN = re.compile(
+    r"sign(?!s? in\b)|\b(?:wait\w*|await\w*|until|till|unless|once|if|whether|let|ask\w*|need\w*|propos\w*|request\w*|review\w*|deci\w+|votes?|board|council|agenda|answer\w*|repl(?:y|ies)|respon\w+|hear|draft\w*|open|hold|tb[da]|yet|issued|sent|"
+    r"submitted|consider\w*|discuss\w*|look|think|want|would|will|could|should|may(?! \d)|hope|estimated?|quot\w+|offer\w*|valid|confirm\w*|advise|copies|return\w*|forward\w*)\b")
+
+
+def _names_a_signer(spot: Spot) -> bool:
+    """True for "/s/ Dana Whitlock" and for a name with a date beside it, but not for "Change Order: 4   Date: 3/14/2025"."""
+    printed = "\n".join(spot.lines)
+    if "/s/" in printed.lower():
+        return True
+    dates = find_dates(printed)
+    for date in reversed(dates):
+        printed = f"{printed[:date.start]}   {printed[date.end:]}"
+    return bool(dates) and any(_NAME.search(cell.rpartition(":")[2]) for cell in re.split(r"\s{2,}|\n", printed))
+
+
+_NAMES_ONE = re.compile(r"\b(?:approv|accept|authori[sz]|ratif|execut|reject|den(?:y|ied)|declin|void|cancel|withdr|supersed|replac|under review)")
 _ASKED = re.compile(r"\b(?:approved|accepted|authorized|rejected|denied|void(?:ed)?|cancell?ed)\W{0,3}(?:yes|no|y|n)\b(?! ?\d)")
 _OFFERED = re.compile(r"\W*(?:approved?|accept(?:ed)?|reject(?:ed)?|denied|declined|void|cancell?ed)\b")
 
@@ -128,10 +168,12 @@ def _answers(spot: Spot) -> bool:
 
 def _is_a_fact(status: str, word: str, front: str, rear: str, spot: Spot) -> bool:
     """False for a request, a condition, a question, a denial, or a heading over lines that still have to be signed."""
-    if _NOT_YET.match(rear) or _OVERTAKEN.search(rear) or _ON_CONDITION.search(front) or _BLANK.search(" ".join(spot.lines)) or any(map(_is_to_fill_in, spot.lines)):
+    if _NOT_YET.match(rear) or word.startswith("ok") and _OK_BUT.match(rear) or status == "rejected" and _NOT_THE_OWNER.search(front) or _OVERTAKEN.search(rear) or _ON_CONDITION.search(front) or _BLANK.search(" ".join(spot.lines)) or any(map(_is_to_fill_in, spot.lines)):
         return False
     if _AS_A_WISH.search(front) and not (_BY_ITSELF.match(word) and len(front.split()) <= 4 or _DECIDED_TO.search(front) or word.endswith("ed") and _REQUEST_DENIED.search(front)):
         return False
+    if re.search(r"\b(?:approve|accept|authorize)$", word) and re.search(r"\b[Tt]hat\b[^.;:]*(?<!\bI)(?<!\bwe) (?:approve|accept|authorize)\b", " ".join(spot.lines)):
+        return False  # "That the City Council approve Change Order No. 4"
     if status == "rejected" and re.search(r"\b(?:approved|accepted)\)\W*$", front):
         return False  # "(Approved)   (Not approved)"
     if _NO.search(" ".join(front.split()[-4:])) and not word.startswith(("not", "n't", "no")):
@@ -154,7 +196,9 @@ def _is_of_another_order(status: str, word: str, front: str, rear: str, spot: Sp
 
 def _is_of_another_thing(front: str, rear: str, word: str) -> bool:
     """True for "the drawings were approved", "rejected the first batch" and "an approved contractor"."""
-    front = _LAST_NIGHT.sub(" ", front)
+    front, rear = (re.sub(r"\bcontract (?=(?:change|modification|amendment)s?\b)", "", text) for text in (_LAST_NIGHT.sub(" ", front), rear))
+    if "approval" in word and re.match(rf"\W*(?:of|for) (?:the |your |our |an? )?(?:\w+ ){{0,2}}?{_THING}\b", rear):
+        return True  # "our approval of the shop drawings"
     if re.search(rf"\b{_THING} (?:status|state|decision)\W*$|\b{_THING} (?:is|was|were|has|have) [^.;]*\b(?:and|then|but)\W*$", front):
         return True  # "Permit status: Approved", "The permit was denied on May 2 and approved on May 9."
     said = _SAID_OF.search(front) if re.search(r"(?:ed|void|drawn|pending|open|review)$", word) else None
@@ -217,7 +261,7 @@ _STILL_OPEN = any_of(
     r"(?:\bnot|n't) (?:yet )?(?:responded|replied|answered|heard)\b", r"\b(?:on hold|(?:in|under|being) (?:your )?(?:review|consideration|negotiation|discussion)|for discussion|subject to)\b", r"\b(?:no|not|nobody|never|has|have)\b[^.;]{0,30}\byet\b", r"^\W*(?:proposed|submitted|open|held|preliminary)\W*$",
     rf"{_STATUS_LABEL}\W*(?:\w+ )?(?:open|proposed|submitted|in review|(?:sent|routed) to|tb[da]|to be determined|signed by (?:the )?contractor)\b", rf"\b{_ORDER} (?:is|are|remains?) (?:still )?(?:open|in review)\b")
 _ASKS_FOR_IT = any_of(  # which says little once somebody has signed
-    r"\bfor (?:your |the \w+'?s? )?(?:review|approval|signature|decision|consideration)\b", r"^\W*proposed change (?:order|request)\b", r"\bplease (?:return|send|sign|advise|respond|reply|review|confirm|approve|authorized?|accept|decide|get back|issue)\b", r"\b(?:reply|respond|(?:counter)?sign|signing|approv(?:e|es|al|ing)|accept(?:s|ance|ing)?|authoriz(?:e|es|ation|ing)|decid(?:e|es|ing)|decision|agree|go ahead|(?<!notice to )proceed|ok(?:ay)?|confirm|confirmation|the word)\b(?! form)",
+    r"\bfor (?:your |the \w+'?s? )?(?:review|approval|signature|decision|consideration)\b", r"^\W*proposed change (?:order|request)\b", r"\bplease (?:return|send|sign(?! in\b)|advise|respond|reply|review|confirm|approve|authorized?|accept|decide|get back|issue)\b", r"\b(?:reply|respond|(?:counter)?sign(?! in\b)|signing|approv(?:e|es|al|ing)|accept(?:s|ance|ing)?|authoriz(?:e|es|ation|ing)|decid(?:e|es|ing)|decision|agree|go ahead|(?<!notice to )proceed|ok(?:ay)?|confirm|confirmation|the word)\b(?! form)",
     r"\b(?:to be|be|once|when|if|until|unless|before|get|have|not (?:valid|binding|in effect)) (?:\w+ ){0,5}?(?:signed|approved|accepted|authorized|executed|decided|confirmed|agreed)\b",
     r"\blet (?:me|us) know\b", r"\bget back to (?:me|us)\b", r"\byes or (?:a )?no\b", r"\bagenda\b", r"\bsignatures?\b", rf"\b(?:will|to|shall) (?:vote|decide|consider|act|rule|review)\b|\bgo(?:es)? (?:to|before) (?:the )?{_DECIDER}\b")
 
@@ -243,11 +287,24 @@ def _says_it_waits(pattern: re.Pattern, spot: Spot) -> bool:
     folded = fold(words)
     for m in pattern.finditer(folded.text):
         front, rear = spot.front(folded.original_start(m.start()), words), spot.rear(folded.original_end(m.end()), words)
-        settled = m[0].endswith("ed") and _DATED_THEN.match(rear)  # "when it was signed on 3/14"
+        settled = m[0].endswith("ed") and _DATED_THEN.match(rear) or _another_thing_waits(f"{front} {m[0]}", rear)  # "when it was signed on 3/14"
         names_it = re.search(rf"\b{_THIS_ORDER}\b", m[0])  # "We will not buy the pipe until this change order is approved."
         if not settled and (names_it or not _is_of_another_thing(front, rear, m[0]) and not re.search(rf"\b{_THING}\W*$", front)):
             return True
     return bool(re.search(_STATUS_LABEL, spot.label()) and pattern.search(f"{spot.label()} {folded.text}"))
+
+
+_NEEDS = re.compile(r"\W*(?P<what>(?:[\w'/-]+ ){1,5}?)(?:(?:is|are|was|were) )?(?:(?:still|also|now) )?(?:(?P<needs>needs?|requires?|required)|waiting|awaiting|pending)\b(?! to (?!be\b))")
+_A_DECISION_ON = re.compile(rf"\W*(?:to|on|about|regarding) (?:the |this |your |our )?(?!(?:[\w'-]+ )?(?:{_ORDER}|approve|accept|sign|proceed|go)\b)[a-z]")
+_ANSWERS_IT = re.compile(r"\b(?:answer|appeal|respond to|protest|object to|challenge) (?:this|the|our) decision$")
+
+
+def _another_thing_waits(said: str, rear: str) -> bool:
+    """True for "The tile needs approval from the architect." and "The decision to close the road"."""
+    found = _NEEDS.match(said)
+    if found and re.search(rf"\b{_THING} $" if not found["needs"] else rf"^(?!.*\b(?:{_ORDER}|{_DECIDER}|approvals?|signatures?|answer|response|reply|review) $)", found["what"]):
+        return True
+    return said.endswith("decision") and bool(_A_DECISION_ON.match(rear) or _ANSWERS_IT.search(said))
 
 
 def _has_an_empty_line(spot: Spot) -> bool:

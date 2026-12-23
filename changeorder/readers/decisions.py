@@ -51,7 +51,7 @@ _REFUSED = r"(?:rejected|refused|denied|declined|disapproved|turned down|voted d
 _SIGNED = r"(?:approved|accepted|ratified|authorized|signed|executed)"
 _DECIDER = r"(?:approval|answer|signature|decision|word|vote|go ahead|you|your|him|her|them|both|board|owner|council|commission|city|county|town|district|client|architect|engineer|administrator)"
 _THEN = rf"(?=\W*(?:$|\d|(?:as|at|because|by|due|for|in|on|per|see|since|this|today|with|and)\b|{_MONTH} \d)|\W{{2}}|[,;:(])"  # "Rejected May 9" but not "Rejected items"
-_WORDS = r"(?: \$?\w+(?:[.,/&'’-]\w+)*){0,6}?"  # "Your request | for $4,250.00 | is approved"
+_WORDS = r"(?: \$?\w+(?:[.,/&'’-]\w+)*){0,10}?"  # "Your request | for $4,250.00 | is approved"
 _IT = rf"(?:(?:it|this)\b(?=\W*(?:$|\d|[,;:]|(?:on|at|by|last|yesterday|today|and|but|so|for|in|as|because|since|due|from|with|until|unless|if|when)\b))|(?:(?:the|this|your|our|said) )?(?:\w+ )?{NAMED}\b)"  # "signed it" but not "signed this agreement"
 _ABOUT_IT = (  # what may stand between "until" and "approved" in "until this change order has been approved by the owner"
     r"(?:(?:an?|the|this|that|it|its|our|your|his|her|their|we|you|they|he|she|is|are|was|has|have|been|be|by|of|to|from|both|all|parties|party|fully|duly|properly|formally|written|verbal|prior|final|formal|receiv\w+|receipt|obtain\w*"

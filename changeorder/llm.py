@@ -26,6 +26,7 @@ from .layout import Document, Page
 DEFAULT_MODEL = "gpt-6-luna"
 DEFAULT_URL = "https://api.openai.com/v1"
 TIMEOUT = 180     # seconds
+TO_CONNECT = 10   # seconds
 PAUSES = (1, 4)   # seconds before a busy server is asked again
 MAX_CHARACTERS = 150_000
 MAX_PICTURES = 6
@@ -188,7 +189,7 @@ def _client():
     client = openai.OpenAI(
         api_key=key,
         base_url=_address().geturl(),
-        timeout=openai.Timeout(_patience(), connect=10),
+        timeout=openai.Timeout(_patience(), connect=TO_CONNECT),
         max_retries=0,  # _send does this, because a request that timed out should not be sent again
     )
     client.organization = client.project = None  # the library takes these from other settings, and not every server should see them
@@ -334,6 +335,8 @@ def _why(problem: Exception) -> str:
 
     if isinstance(problem, UnicodeEncodeError):
         return "LLM_API_KEY holds a character that cannot be part of a key"
+    if type(problem.__cause__).__name__ == "ConnectTimeout":
+        return f"{_server()} could not be reached within {TO_CONNECT} seconds"
     if isinstance(problem, openai.APITimeoutError):
         return f"{_server()} did not answer within {_patience():g} seconds. LLM_TIMEOUT sets another limit"
     if isinstance(problem, openai.APIConnectionError):

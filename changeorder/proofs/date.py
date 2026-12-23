@@ -16,6 +16,7 @@ _ITS_OWN = re.compile(
 _ANOTHER_DATE = any_of(
     r"\b(?:(?:sub)?contracts?|agreement|bids?|tender|award\w*|proceed|complet\w+|finish\w*|due|quot\w+|invoiced?|drawings?|plans?|sheets?|sketch|specifications?|report|letter|e?mail|visit\w*|inspect\w+|meetings?|signed|received|executed|accepted|notice (?:of|no|to)|"
     r"approved|approval|rejected|voided|start\w*|expir\w+|deliver\w*|ship\w*|minutes|permits?|rfi|asi|bulletin|submittals?|revis\w+|warrant\w*|insurance|printed|hearing|valid|until|before|after|since|by|from|begin\w*|began|poured|last|photo\w*|birth)\b")
+_OF_AN_EVENT = re.compile(r"\bon$|\b(?:export|file|data)\b")  # "The header was found cracked on"
 _NEVER = re.compile(r"\b(?:completion|letting|proceed|expir\w+|warranty)\b")
 _EARLIER = re.compile(r"\b(?:last|latest|previous|prior|earlier|original|next|other) (?:\w+ )?(?:change|order|request|modification|amendment|cos?|cor)\b")
 _WRITTEN = r"(?:issued|(?<!bids )(?<!were )opened|sent|written(?: up)?|made|prepared|submitted|raised|filled out|filed|entered|added|created|logged|drafted|requested|ordered|initiated|proposed)"
@@ -39,6 +40,19 @@ def proves_date(value: str, spot: Spot) -> bool:
     texts = [re.sub(r"(?<=\d)T(?=\d\d:?\d\d)", " ", text) for text in spot.readings()]  # "2025-03-12T08:14"
     found = [(text, d) for text in texts for d in find_dates(text, day_first)]
     return any(d.value.isoformat() == value and _is_its_date(text, d.start, d.end, spot) for text, d in found)
+
+
+def holds_date(value: str, spot: Spot) -> bool:
+    """True when the day is in the quoted words and they do not call it the date of something else: "written up 1-9-24"."""
+    if lies_aside(spot):
+        return False
+    found = [(text, d) for text in spot.readings() for d in find_dates(text, spot.paper.context.day_first) if d.value.isoformat() == value]
+    return any(not _is_another_date(spot.named(d.start, text), spot) and not _is_beside_a_signature(spot, d.start, text) for text, d in found)
+
+
+def _is_another_date(label: str, spot: Spot) -> bool:
+    label = re.sub(r"^\W*revision ", "", label)  # "Revision dated", on a change order that is one
+    return bool(_OF_AN_EVENT.search(label) or is_a_decoy("date", label) or is_about_another(label, spot) or _EARLIER.search(label) or _NEVER.search(label) or _ANOTHER_DATE.search(label))
 
 
 def _is_its_date(text: str, start: int, end: int, spot: Spot) -> bool:
@@ -99,6 +113,7 @@ _SIGNING = any_of(r"/ ?s ?/", r"\bsign(?:ed|ature|atures)?\b", r"\b(?:approved|a
 _PARTY = r"(?:owner|client|customer|contractor|subcontractor|builder|architect|engineer|inspector|consultant|city|county|town|district|agency|surety)"
 _A_SIGNER = re.compile(rf"\b(?:{_PARTY}|signature|name|title|p\.? ?e|president|manager|director|superintendent|officer|clerk|mayor|principal|chair\w*|partner)\b")
 
+_A_PERSON = re.compile(r"\W*(?:[A-Z][\w'\u2019-]*\.? ){1,3}[A-Z][\w'\u2019-]+\W*")
 _WITH_A_TITLE = re.compile(r"[a-z.], (?:p\.? ?e|(?:\w+ ){0,2}(?:president|manager|director|superintendent|officer|clerk|mayor|principal|partner))\b")  # "Dana Whitlock, P.E."
 
 
@@ -114,9 +129,12 @@ def _is_beside_a_signature(spot: Spot, start: int, text: str) -> bool:
     if len(re.findall(r"\bdated?\b", fold(rows[row].text).text)) > 1:  # several dates side by side
         return not any(_ITS_OWN.search(heading) for heading in spot.over(start, text))
     cells = [fold(c.text).text for c in rows[row].cells]
-    named = next((k for k, cell in enumerate(cells) if _A_DATE.search(cell)), 0)
-    front = cells[named - 1] if named else ""
+    named = next((k for k, cell in enumerate(cells) if _A_DATE.search(cell)), None)
+    alone = next((k for k, c in enumerate(rows[row].cells) if find_dates(c.text)), 0) if named is None else 0  # a date without the word "date"
+    front = cells[(named or alone) - 1] if named or alone else ""
     under_the_price = any(find_money(r.text) for r in rows[max(0, row - 40): row] if r.page == rows[row].page)
+    if alone and under_the_price and (_A_SIGNER.search(front) or _A_PERSON.fullmatch(rows[row].cells[alone - 1].text)):
+        return True  # "Owner: Ann Lee, City of Harlow   3/14/2025"
     if ":" not in front and _WITH_A_TITLE.search(front) or under_the_price and _A_SIGNER.search(front) and (":" not in front or re.fullmatch(rf"\W*(?:the )?{_PARTY}\W*", front)):
         return True  # "The Contractor   Date 3/14/2025"
     above = fold(rows[row - 1].text).text if row and rows[row - 1].page == rows[row].page else ""

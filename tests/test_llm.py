@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import time
 
@@ -220,6 +221,15 @@ def test_a_server_that_keeps_failing_is_left_alone_soon(api, signed_page, monkey
     with pytest.raises(llm.ModelError, match="status 500: boom"):
         llm.ask(signed_page)
     assert requests_made(api) == [(llm.DEFAULT_MODEL, "json_schema", True), (llm.DEFAULT_MODEL, None, False)]
+
+
+def test_a_server_that_cannot_be_reached_is_told_from_a_slow_one():
+    import openai
+    http = importlib.import_module("httpx2" if importlib.util.find_spec("httpx2") else "httpx")  # newer versions of openai use the first one
+    problem = openai.APITimeoutError(request=http.Request("POST", "http://127.0.0.1:9/v1"))
+    assert "did not answer within 180 seconds" in llm._why(problem)
+    problem.__cause__ = http.ConnectTimeout("")
+    assert "could not be reached within 10 seconds" in llm._why(problem)
 
 
 def test_a_server_that_does_not_answer_in_time_is_not_asked_twice(api, form, monkeypatch, capsys):

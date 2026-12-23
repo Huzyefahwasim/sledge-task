@@ -307,7 +307,69 @@ def test_what_the_lines_say_is_proven(name, value, lines, quote):
     ("description", "Move the three hose bibs to the south wall", "", "Move the two hose bibs to the north wall."),
 ])
 def test_what_the_lines_do_not_say_is_not_proven(name, value, lines, quote):
-    assert not on_a_form(name, value, lines, quote).proven
+    assert not on_a_form(name, value, lines, quote).stands
+
+
+@pytest.mark.parametrize("name, value, lines", [
+    ("contract_number", "SC-0417", "ID DEL CONTRATO   SC-0417"),
+    ("change_order_number", "5", "ORDEN N\u00daM.   CINCO / FIVE"),
+    ("date", "2024-01-09", "wri tten up   l-9-24"),
+    ("requested_by", "Rigoberto Valdovinos", "SOLICITADO POR   Rigoberto Valdovinos"),
+    ("description", "Move two hose bibs to the north wall because they are not in reach", "They arent in reach where they are, not even with the long hose."),
+    ("amount", 3942.4, "Cost before markup = 3,520.00\nMarkup 12% = 422.40\nNET ADD = 3,942.40"),
+    ("amount", 1250, "Total including bond and insurance: $1,250.00"),
+    ("schedule_impact_days", 6, "The job will need 6 rnore days."),
+    ("approval_status", "approved", "Rosamund Penrudd              July 8, 2026"),
+])
+def test_a_real_line_that_does_not_plainly_say_it_leaves_the_answer_standing(name, value, lines):
+    found = on_a_form(name, value, lines, lines.split("\n")[-1])
+    assert (found.value, found.proven, found.quoted) == (value, False, True)
+
+
+@pytest.mark.parametrize("name, value, lines, quote", [
+    ("amount", 212600, "Our contract of March 3, 2025 for $212,600.00 stays in force.", None),
+    ("amount", 7900, "Our first number was $7,900.00.", None),
+    ("amount", 0, "Contract No.: HP-3391", None),
+    ("amount", 0, "Total: $1,180.00\nNo change to the finish date.", None),
+    ("schedule_impact_days", 9, "              Asked for     Granted\nCalendar days     9     6", "Calendar days     9     6"),
+    ("schedule_impact_days", 5, "Duration of the work: 5 days", None),
+    ("change_order_number", "12", "Pay application no. 12", None),
+    ("project_name", "Constructora R\u00edos", "CONTRATISTA   Constructora R\u00edos", None),
+    ("requested_by", "Constructora R\u00edos", "CONTRATISTA   Constructora R\u00edos", None),
+    ("approval_status", "approved", "Ok, let me ask the owner.", None),
+    ("approval_status", "approved", "Ok to use the freight elevator.", None),
+    ("approval_status", "approved", "That the City Council approve Change Order No. 4.", None),
+    ("approval_status", "rejected", "The insurance company denied the claim.", None),
+])
+def test_a_line_about_something_else_leaves_nothing_standing(name, value, lines, quote):
+    assert not on_a_form(name, value, lines, quote).stands
+
+
+@pytest.mark.parametrize("name, value, lines", [
+    ("schedule_impact_days", 9, "Contract time adjustment: 9 working days due to high water in the creek."),
+    ("schedule_impact_days", 6, "This holds us up by 6 days."),
+    ("approval_status", "approved", "Consider this our approval of Change Order 4."),
+    ("approval_status", "approved", "RESOLVED that Contract Change Order No. 4 be and is hereby approved."),
+    ("approval_status", "pending", "Contract Change Order No. 4 is awaiting approval."),
+])
+def test_an_unusual_wording_is_still_proof(name, value, lines):
+    assert on_a_form(name, value, lines).proven
+
+
+@pytest.mark.parametrize("name, value, quote", [
+    ("amount", 3942.4, "NET ADD = 3,942.40"), ("requested_by", "Rigoberto Valdovinos", "SOLICITADO POR   Rigoberto Valdovinos"), ("approval_status", "approved", "OK t0 qo ahead"),
+])
+def test_a_quote_that_the_document_does_not_have_leaves_nothing_standing(name, value, quote):
+    assert not on_a_form(name, value, "The hose bibs are in the way of the new door.", quote).stands
+
+
+def test_an_answer_that_only_stands_is_reported_and_goes_to_a_person():
+    printed = FORM.replace("Requested by: Dana Whitlock", "SOLICITADO POR   Rigoberto Valdovinos")
+    assert printed != FORM
+    result = outcome(printed, requested_by=("Rigoberto Valdovinos", "SOLICITADO POR   Rigoberto Valdovinos"))
+    assert result.record["requested_by"]["value"] == "Rigoberto Valdovinos"
+    assert "the model gives Rigoberto Valdovinos as requested_by, but the words that it quotes do not plainly say so" in result.reasons
+
 
 
 @pytest.mark.parametrize("value, quote, printed", [

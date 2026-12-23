@@ -15,7 +15,7 @@ def contract_number(lines: str) -> str | None:
 @pytest.mark.parametrize("line", [
     "Contract No.: MS-1187", "Contract ID No.: MS-1187", "Contract ID No. MS-1187", "Contract/Project No.: MS-1187", "Contract / Project No.   MS-1187", "Project/Contract No.: MS-1187", "Contract Number     MS-1187",
     "Contract #: MS-1187", "CONTRACT NO.\nMS-1187", "Agreement No.: MS-1187", "Contract Ref.: MS-1187", "Contract: MS-1187", "Contract No.: MS-1187 dated May 2, 2025", "Contract No.: MS-1187, Phase 2",
-    "This changes Contract MS-1187 between the parties.", "Under agreement no. MS-1187 the work goes on.",
+    "The contract is MS-1187.", "Our contract number is MS-1187.", "This changes Contract MS-1187 between the parties.", "Under agreement no. MS-1187 the work goes on.",
 ])
 def test_wordings_of_the_label(line):
     assert contract_number(line) == "MS-1187"

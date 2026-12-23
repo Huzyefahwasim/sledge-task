@@ -49,6 +49,14 @@ def speaks_of_another(spot: Spot, at: int | None = None, text: str = "") -> bool
     return is_about_another(near, spot) and not _THIS_ONE.search(fold(" ".join(spot.lines)).text)
 
 
+_A_NUMBER = re.compile(r"(?i)#|\bnum(?:ber)?s?\b|\bnos?\b(?=\W{0,3}[\w-]*\d|\.? ?[|:])")
+
+
+def without_numbers(words: str) -> str:
+    """The words without the "No." of "Contract No.: HC-2023-17", which is not the answer no."""
+    return _A_NUMBER.sub(" ", " ".join(words.split()))
+
+
 def is_about_several(words: str) -> bool:
     """True for "changes 1 thru 3"."""
     return bool(_SEVERAL.search(words))

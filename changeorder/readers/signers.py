@@ -33,7 +33,7 @@ _CALENDAR = set("january february march april may june july august september oct
 
 _WAITING_LABEL = re.compile(r"^(?!\w+ (?:on|at|date|amount|with)\b)(?:(?:approved|accepted|authorized|agreed)(?: (?:by|for))?(?: the)?(?: \w+){0,4}|(?:[\w'’]+ ){0,3}(?:signature|sign here)|signed(?: by)?)$")
 _BESIDE_IT = re.compile(r"^(?:(?:print(?:ed)? )?name|title|date|by|its|(?:approved|accepted|signed) (?:on|at|date)|date (?:approved|accepted|signed))?$")
-_OTHER_BLANK = re.compile(r"\b(?:dated?|name|title|its|print(?:ed)?|company|address|phone|no|number|amount|price|sum)\W*$|[$£€]\s*$", re.I)  # "Date: ________"
+_OTHER_BLANK = re.compile(r"\b(?:dated?|name|title|its|print(?:ed)?|company|address|phone|no|number|amount|price|sum|others?|specify|explain|remarks?|notes?|comments?)\W*$|[$£€]\s*$", re.I)  # "Date: ________"
 _ASKS_A_NAME = re.compile(r"\b(?:requested|prepared|initiated|originated|issued|drawn|entered|written|proposed) by\W*$")
 _APPROVED_BY = re.compile(r"\W*(?:approved|accepted|authorized|recommended|reviewed)(?: (?:by|for))?\W*", re.I)
 _NEXT_PARTY = re.compile(  # where the lines of another party begin
@@ -242,10 +242,16 @@ def _empty_places(rows: list[Row], i: int) -> list[str]:
     for row in rows[i + 1: i + 4]:
         if row.page == rows[i].page and (_MARK.search(row.text) or has_name(row.text) or find_dates(row.text)):
             starts = _NEXT_PARTY.match(row.text)
-            if starts and starts["party"]:
+            if starts and starts["party"] and not _heads_all(rows, i, labels):
                 break  # that is the line of the next one
             return []  # the heading of a signature block
     return [cell.text if party_in(cell.text) else _printed_at(rows, i, cell, under_first=False) or cell.text for cell, waits in zip(rows[i].cells, waiting) if waits]
+
+
+def _heads_all(rows: list[Row], i: int, labels: list[str]) -> bool:
+    """True for "Agreed to:" right over the lines of two or more parties, when none of them has signed above it."""
+    signs = [bool(m and m["party"]) and bool(_MARK.search(r.text) or find_dates(r.text)) for r in rows for m in [_NEXT_PARTY.match(r.text)]]
+    return len(labels) == 1 and not re.search(rf"\b{PARTY}s?\b", labels[0]) and sum(signs[i + 1: i + 9]) > 1 and not any(signs[max(0, i - 3): i])
 
 
 def _is_among_signers(rows: list[Row], i: int) -> bool:

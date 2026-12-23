@@ -79,7 +79,14 @@ def test_a_file_that_cannot_be_read(tmp_path, name, data):
     assert done.stderr.startswith(b"error:")
 
 
-def test_an_empty_file_is_all_null_and_needs_review(tmp_path):
+def test_a_file_without_a_single_byte_was_not_read(tmp_path):
+    (tmp_path / "scan.pdf").write_bytes(b"")
+    done = call(str(tmp_path / "scan.pdf"))
+    assert (done.returncode, done.stdout) == (2, b"")
+    assert b"error: scan.pdf is empty" in done.stderr
+
+
+def test_a_file_of_blank_lines_is_all_null_and_needs_review(tmp_path):
     path = tmp_path / "empty.txt"
     path.write_text("\n\n", encoding="utf-8")
     record = json.loads(call(str(path)).stdout)

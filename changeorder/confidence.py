@@ -48,11 +48,12 @@ def bucket(name: str, reading: Reading, answer: Answer | None) -> str:
     if answer.value is None:
         return "rules alone"
     found = "model alone" if reading.value is None else "readers differ"
-    return found if answer.proven else f"{found}, no proof"
+    return found if answer.proven else f"{found}, weak proof" if answer.quoted else f"{found}, no proof"
 
 
 def clash(name: str, reading: Reading, answer: Answer | None) -> str | None:
     """What to tell a person when the two readers contradict each other, or when the model cannot show what it says.
+    The date, the amount and the status are also worth a look when only the model finds them.
 
     The counts may well say that the model is nearly always right in such a case. They
     were made with one model though, and here the paper itself speaks against it.
@@ -62,13 +63,16 @@ def clash(name: str, reading: Reading, answer: Answer | None) -> str | None:
     found, said = _short(reading.value), _short(answer.value)
     if answer.value is None:
         return f"the model finds no {name}, but the document seems to give {found}"
+    lacks = "do not plainly say so" if answer.quoted else f"do not show it: {_short(' '.join(answer.quote.split()))}"
     if agree(name, reading.value, answer.value):
-        weak = not answer.proven and reading.evidence in ("contested", "wording")
-        return f"both readers give {found} as {name}, but the words that the model quotes do not show it" if weak else None
+        weak = not answer.stands or not answer.proven and reading.evidence in ("contested", "wording")
+        return f"both readers give {found} as {name}, but the words that the model quotes {lacks}" if weak else None
     if not answer.proven:
-        return f"the model gives {said} as {name}, but the words that it quotes do not show it"
+        return f"the model gives {said} as {name}, but the words that it quotes {lacks}"
     if reading.value is None:
-        return f"only the model finds that this change order is {said}" if answer.value in ("approved", "rejected", "void") else None
+        if name == "approval_status":
+            return f"only the model finds that this change order is {said}"
+        return f"only the model finds {said} as {name}" if name == "date" or name == "amount" and answer.value else None
     if reading.evidence == "contested" and any(agree(name, rival, answer.value) for rival in reading.rivals):
         return None  # the rules reader was in doubt between the two, and the model has settled it
     return f"{name} can be read as {said} or as {found}"
@@ -91,8 +95,10 @@ _DOUBTS = {
     "both found nothing": "neither reader found one",
     "rules alone": "the model did not find it",
     "model alone": "only the model found it",
+    "model alone, weak proof": "only the model found it, and the words it quotes do not plainly say so",
     "model alone, no proof": "the model gave a value, but the words it quotes do not show it",
     "readers differ": "the two readers give different values",
+    "readers differ, weak proof": "the model gives another value, and the words it quotes do not plainly say so",
     "readers differ, no proof": "the model gave another value, but the words it quotes do not show it",
 }
 
@@ -110,12 +116,13 @@ def doubt(name: str, choice: Choice, reading: Reading) -> str:
 def options(name: str, reading: Reading, answer: Answer | None, group: str) -> list[tuple[str, object]]:
     """The answers to choose from, the one to prefer at equal odds first.
 
-    What the model says is only an option when its quote proves it. An answer
-    without proof could be invented, however often such answers happen to be right.
-    Nor is a value that the published schema does not allow.
+    What the model says is only an option when it stands in the words that the model
+    quotes, and these are in the document. Anything else could be invented, however
+    often such answers happen to be right. Nor is a value that the published schema
+    does not allow.
     """
     found = []
-    if answer is not None and answer.value is not None and answer.proven:
+    if answer is not None and answer.value is not None and answer.stands:
         found.append(("model", tidy(answer.value)))
     if reading.value is not None:
         found.append(("rules", tidy(reading.value)))

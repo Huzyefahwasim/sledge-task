@@ -184,8 +184,9 @@ class Spot:
     def rear(self, at: int = 0, words: str = "") -> str:
         """The folded words of the sentence behind a place in the words."""
         last, line, more = words[max(at - 3, 0): at], *f"{words[at:]}{self._lines_behind}".partition("\n")[::2]
+        line, *others = re.split(r"\s{3,}(?=[A-Z][\w /.&'#-]{1,40}:)", line, maxsplit=1)  # "Schedule impact: 4 days     Paid in full: No"
         place = self._place(at, words)
-        if not (_IS_AN_ANSWER.search(self.paper.text[self.paper.line_start(place): place]) and _A_NEW_STATEMENT.match(more)):
+        if not others and not (_IS_AN_ANSWER.search(self.paper.text[self.paper.line_start(place): place]) and _A_NEW_STATEMENT.match(more)):
             line = f"{line}\n{more}"
         return fold(_sentences(_on_one_line(f"{last}{line}").replace("_", " "))[0][len(last):]).text
 
@@ -231,7 +232,7 @@ class Spot:
         return self.places[-1][0]
 
 
-_SENTENCE_END = re.compile(r"(?:(?<=[a-z0-9)\"'][.;!?])|(?<=[A-Z]{3}[.;!?])|(?<=[\d-][A-Z][.;!?]))(?<!\b[MD]r\.)(?<!\b[MS][st]\.)(?<!\bMrs\.)\s+(?!N(?:[or]|[OR]|br|BR)\b\W*(?:\d|[._:#]))(?=[A-Z\"']|\((?<!\b[Nn][Oo]\. \())")
+_SENTENCE_END = re.compile(r"(?:(?<=[a-z0-9)\"'][.;!?])|(?<=[A-Z]{3}[.;!?])|(?<=[\d-][A-Z][.;!?]))(?<!\b[MD]r\.)(?<!\b[MS][st]\.)(?<!\bMrs\.)(?<!\b[EIei]xcl\.)(?<!\b[Ii]ncl\.)\s+(?!N(?:[or]|[OR]|br|BR)\b\W*(?:\d|[._:#]))(?=[A-Z\"']|\((?<!\b[Nn][Oo]\. \())")
 
 
 _IN_A_KEY = re.compile(r"(?<=[A-Za-z]{2})[._](?=[A-Za-z]{2})")  # "contract.id" and "contract_id" in an export
@@ -580,6 +581,9 @@ class Printed:
         beside = row.cells[cell[1] + 1: cell[1] + 2]
         if not beside or not _heads(self._text_of(cell)) or is_header(row):
             return False
+        below = self.context.rows[cell[0] + 1].cells if cell[0] + 1 < len(self.context.rows) else []
+        if ":" not in row.text and len(below) == len(row.cells) and not any(_heads(c.text) for c in below):
+            return False  # labels with their answers under them, where the one beside it may be a rare one such as "Reason Code"
         return not (_heads(beside[0].text) or opens_with_label(beside[0].text))
 
     def _cell_at(self, place: int) -> Place | None:
@@ -765,7 +769,7 @@ _PAIRS = {"rn": "m", "vv": "w"}
 _LETTER = re.compile(r"rn|vv|[^\W_]")
 _ALIKE = str.maketrans("i1058", "llosb")
 _AS_DIGITS = str.maketrans("lI|OoSB", "1110058")
-_WITH_A_DIGIT = re.compile(r"[^\s:#|]*\d[^\s:#|]*")
+_WITH_A_DIGIT = re.compile(r"(?<![^\s:#|])[^\s:#|]*\d[^\s:#|]*")
 _LONE = re.compile(r"(?i)(?<=\bno)(?P<gap>\W{1,4})(?P<n>[lIO|]{1,2})(?!\w)")
 
 

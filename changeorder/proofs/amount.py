@@ -8,16 +8,17 @@ from ..parse import MONEY, NUMBER_WORDS, find_dates, find_money, find_spelled_su
 from ..quotes import PRICE_OF_IT, Spot
 from ..readers import amount
 from ..wording import any_of, fold, options, ticked
-from .setting import is_about_several, is_another_option, lies_aside, speaks_of_another, was_settled
+from .setting import is_about_several, is_another_option, lies_aside, speaks_of_another, was_settled, without_numbers
 
 _SUM = r"(?:sum|price|amount|value|total|cost)"
-_AGREEMENT = r"(?:contract|subcontract|agreement|commitment|purchase order)"
+_AGREEMENT = r"(?:contract|subcontract|agreement|commitment|purchase order|po)"
 _ORDER = r"(?:change(?: orders?)?|changes|orders?|modifications?|requests?|amendments?|variations?|revisions?|extras?|credits?|cos?|cors?|pcos?|scos?)"
 
 # "Change to the original contract sum" is what this change does and not what the contract is worth.
 _TO_THE_CONTRACT = re.compile(
     rf"\b(?:add\w*|adjust\w*|changes?|increas\w*|decreas\w*|deduct\w*|credit\w*|reduc\w+|extra|effect|impact|difference)(?: amount)? (?:to|from|in|of|on) (?:the |your |our |this )?"
     rf"(?:(?:original|existing|current|present) )?{_AGREEMENT}(?: {_SUM})?\b(?! {_SUM}\b|,? (?:which|that|and it|it)\b)")
+_THE_CONTRACT_OF = re.compile(rf"^(?!.*\b(?:this|changes?|orders?|adds?|extra|credit)\b).*\b{_AGREEMENT}\b[^.;]{{0,40}}\d,? (?:for|(?:the |its )?{_SUM} (?:is|was|of))$")  # "Our contract of March 3, 2025 for"
 _THE_CONTRACT = re.compile(rf"\b{_AGREEMENT}(?: {_SUM})?(?:,? (?:is|was|of|at|now|stands|stood|stays|remains|current(?:ly)?|today|to|be|will|would|becomes|goes|comes|for|which|that|it|and))*\W*$")
 _ANOTHER_SUM = any_of(
     rf"\b{_AGREEMENT}\b", rf"\b(?:before|prior to|after|with|including|incorporating|through) (?:this|the|all) (?:\w+ )?{_ORDER}\b", r"\b(?:to date|so far)\b",
@@ -27,15 +28,17 @@ _PART = r"(?:labou?r|materials?|equipment|overhead|profit|bond|tax(?:es)?|hst|gs
 _A_PART = re.compile(rf"\b{_PART}(?: (?:costs?|price|total|only|alone))?(?: (?:is|are|was|comes? to|at|of|for))?(?:\W*\d[\d.]* ?%)?\W*$")
 _WITH_ITS_PARTS = re.compile(rf"\b(?:total|price|cost|all|complete)\b(?! {_PART}).*\b{_PART}\b|\b(?:labou?r|materials?)\b.*(?:\band\b|&|\+|,|/).*\b(?:labou?r|materials?|equipment)\b")
 
+_AND_WHAT_IS_IN_IT = re.compile(r"\W*\b(?:incl(?:ud(?:es|ing))?|excl(?:ud(?:es|ing))?|before|without)\b.*$")
 _NOT_THE_PRICE = any_of(
-    r"retain|retention|holdback|liquidated|penalt|insur|contingency|\b(?:fines?|polic(?:y|ies)|deposits?|(?<!return of )allowances?(?! (?:is |was |to be )?returned)|budget\w*(?! (?:increase|decrease|change|adjustment|impact))|invoiced?|bills?(?! you)|paid|payments?|pay (?:app\w*|request)|balance|loan|funds?|funding|grant|"
+    r"retain|retention|holdback|liquidated|penalt|insur|contingency|\b(?:fines?(?! with\b)|polic(?:y|ies)|deposits?|(?<!return of )allowances?(?! (?:is |was |to be )?returned)|budget\w*(?! (?:increase|decrease|change|adjustment|impact))|invoiced?|bills?(?! you)|paid|payments?|pay (?:app\w*|request)|balance|loan|funds?|funding|grant|"
     r"permits?|premium|rates?|suppliers?|vendors?)\b|\bwarrant|\bunit (?:price|cost)\b|\b(?:engineer|architect|owner)\S* estimated?\b|\blast (?:year|month|time)\b|\b(?:would|could|might|should) have\b|\b(?:to date|so far)\b|"
     r"\b(?:replac\w+|supersed\w+|instead of|not)(?: (?:the|our|my|that|an?|of|earlier|old))*\W*$|^no \d+$|\bpreviously (?:approved|authorized)\b|\b(?:over|above|under|more than|less than|exceed\w*|at least|between)\W*$|\bbidders?\b|\bopinion of\b|\bprobable cost\b|\brunning total\b|\bcumulative\b|"
-    r"\b(?:other|another) (?:contractor|bidder|company|firm)\b|\b(?:first|old|early|earlier|initial|factory|list) (?:price|quote|offer|number|proposal|request)\b|\bfirst said\b|\b(?:sub|subcontractor|installer|fabricator)'?s? (?:quote|price|bid|number|figure|estimate)\b",
+    r"\b(?:other|another) (?:contractor|bidder|company|firm)\b|\b(?:first|old|early|earlier|initial|factory|list) (?:price|quote|offer|no|figure|proposal|request)\b|\bfirst said\b|\b(?:sub|subcontractor|installer|fabricator)'?s? (?:quote|price|bid|no|figure|estimate)\b",
+    r"^(?:the |our )?(?:first|old|previous|last|other) \w+ (?:was|were|cost)$|\bbids received\b|\bprice per (?!(?:the|this|attached|your|our)\b)\w+$|\b(?:bond|appraised) (?:amount|value)\b|\bback ?change\b|\bbought\b|\b(?:rejected|refused|declined|withdrawn) (?:price|quote|offer|proposal|request)\b",
     r"\bquot(?:e|es|ation)\b.{0,12}\d|\bquot(?:e|ation)s? (?:of|from|by)\b|\bbids?(?: (?:price|amount|sum))?(?: (?:is|was|were|of|for))?\W*$|\balternates?\b|\b(?:cost|profit) (?:code|cent(?:er|re)|type)\b",
     r"^(?:to|or|and|thru|through)$|\bfrom$|\b(?:brings?|rais(?:es?|ed)|increas(?:es?|ed)|reduc(?:es?|ed)|lower(?:s|ed)?|chang(?:es?|ed)|goes)\b.* to$")
 _SO_FAR = re.compile(r"\b(?:changes|change orders|cos|extras)\b.{0,60}\b(?:to date|so far)\b|\b(?:earlier|previous|prior) (?:changes|change orders|cos)\b[^.]{0,40}:")
-_FIRST_ASKED = re.compile(r"\b(?:first|old|earlier|initial) (?:price|quote|offer|proposal|request|number)\b(?!.*\b(?:now|new|revised|down|up)\b)")
+_FIRST_ASKED = re.compile(r"\b(?:first|old|earlier|initial) (?:price|quote|offer|proposal|request|no|figure)\b(?!.*\b(?:now|new|revised|down|up)\b)")  # "number" is folded to "no"
 _CAPPED = re.compile(r"\b(?:not (?:to )?exceed\w*|no more than|up to|at most|maximum of|do not go over|capp?(?:ed)? (?:of|at))\W*(?:\w+ ){0,3}\W*$")
 _UNIT = (
     r"(?:units?|each|ea|(?:man )?(?:hours?|hrs?)|days?|weeks?|months?|years?|sf|lf|cf|cy|sy|(?:sq|square|lin|linear|cu|cubic)\b\.? ?\w+|yards?|yds?|foot|feet|ft|inch|tons?|tonnes?|gallons?|gal|pounds?|lbs?|bags?|loads?|"
@@ -44,7 +47,7 @@ _ADDED_COST = re.compile(r"\b(?:added|additional|extra) (?:cost|price|charge|cha
 _NOT_THE_PRICE_BEHIND = any_of(
     rf"^[)\s]*(?:(?:per|an?|each|every|/|@) ?)+{_UNIT}\b", r"^\W*(?:each|ea)\b", rf"^\W*(?:for|of) (?:the )?(?:\w+ )?(?:{_PART}|\w+) (?:only|alone)\b",
     r"^\W*(?:but|which|and|\() ?.{0,40}\b(?:not want|declin|reject|turned down|not (?:accepted|approved|chosen|used|taken))", r"^\W*(?:is|was|seems|looks|sounds) (?:\w+ )?(?:more than|high|higher|steep|a lot|too)\b", r"^\W*(?:but (?:that|it|this) )?(?:was|were) (?:turned down|rejected|too (?:low|high)|not)\b")
-_AN_ALTERNATIVE = re.compile(r"\bif (?!(?:this|it|the change|you (?:agree|approve|accept)|approved|accepted)\b)")
+_AN_ALTERNATIVE = re.compile(r"\bif (?!(?:this|it|the change|you (?:agree|approve|accept|want us to)|that (?:works|is (?:ok|fine|acceptable))|approved|accepted)\b)")
 
 
 _MONEY_WORD = rf"(?:{_SUM}|changes?|add(?:ition)?|deduct\w*|credit\w*|extra|owes?|dollars|bucks|all in|lump|net|increase|decrease|savings?|quote|gets?|pay|for|(?:it|that|this)(?:'?s| is))"
@@ -68,6 +71,32 @@ def proves_amount(value: float, spot: Spot) -> bool:
                 if abs(printed) == abs(value) and not speaks_of_another(place, start, text) and not _adds_up(abs(value), place) and _is_money(text, start, end, place) and _is_the_price(abs(printed), text, start, end, place) and _fits(value, printed, text, start, end, place):
                     return True
     return value == 0 and not speaks_of_another(spot) and _says_free(spot)
+
+
+def holds_amount(value: float, spot: Spot) -> bool:
+    """True when the sum is in the quoted words, and neither they nor the lines around them give it to something else: "NET ADD = 3,942.40"."""
+    if lies_aside(spot) or spot.paper.price_is_open:
+        return False
+    if not value:
+        return not speaks_of_another(spot) and bool(_NOTHING.search(fold(without_numbers(spot.words)).text)) and not _OPEN.search(spot.sentence()) and not _is_about_time(spot)
+    for text in map(part_words, spot.texts()):
+        for printed, start, end in _sums(text):
+            if abs(printed) == abs(value) and not speaks_of_another(spot, start, text) and not _is_another_sum(abs(printed), text, start, end, spot):
+                way = _way(printed, text, start, end, spot)
+                if way is not None and (way * value > 0 or not way and (value > 0 or _A_CREDIT.search(spot.paper.said))):
+                    return True
+    return False
+
+
+def _is_another_sum(printed: float, text: str, start: int, end: int, spot: Spot) -> bool:
+    """True for a part of the price, for what the contract is worth, and for a price that another line sets aside."""
+    label = spot.named(start, text)
+    called = _AND_WHAT_IS_IN_IT.sub("", label) or label  # "Total including bond and insurance"
+    a_part = abs(abs(spot.paper.listed.get(spot.row, printed)) - printed) >= 0.005 or _A_PART.search(called) and not _WITH_ITS_PARTS.search(label)
+    whole = spot.row is not None and spot.paper.adds_up_the_contract(spot.row) and not re.search(r"\b(?:net|this|change|add|deduct|increase|decrease)\b", label)
+    return bool(
+        a_part or whole or _is_the_contract(label, spot) or _THE_CONTRACT_OF.search(spot.front(start, text)) or _is_in_another_column(printed, spot.headings(start, text), spot) or _is_outdone(printed, label, spot.label(start, text), spot)
+        or called != label and _is_the_contract(called, spot) or _NOT_THE_PRICE.search(called[-60:]) or _NOT_THE_PRICE_BEHIND.search(spot.rear(end, text)) or _AN_ALTERNATIVE.search(spot.front(start, text)))
 
 
 def _sums(text: str) -> list[tuple[float, int, int]]:
@@ -126,7 +155,7 @@ def _is_the_price(printed: float, text: str, start: int, end: int, spot: Spot) -
         return False
     if not re.search(r"[a-z]{2}", f"{label}{rear}") and spot.row is not None and _UNDER_ANOTHER.search(_TO_THE_CONTRACT.sub("change", spot.paper.words_over(spot.row))):
         return False
-    if is_about_several(label) or _SO_FAR.search(spot.front(start, text)) and not re.search(r"\bthis\b", label) or _is_the_contract(label, spot) or _NOT_THE_PRICE_BEHIND.search(rear) or _AN_ALTERNATIVE.search(spot.front(start, text)):
+    if is_about_several(label) or _SO_FAR.search(spot.front(start, text)) and not re.search(r"\bthis\b", label) or _is_the_contract(label, spot) or _THE_CONTRACT_OF.search(spot.front(start, text)) or _NOT_THE_PRICE_BEHIND.search(rear) or _AN_ALTERNATIVE.search(spot.front(start, text)):
         return False
     return bool(_CAPPED.search(label) or _ADDED_COST.search(label)) or not (_NOT_THE_PRICE.search(label[-60:]) or _FIRST_ASKED.search(spot.front(start, text)[-90:]) or amount.role_of(label, spot.paper.number) == "other")
 
@@ -140,14 +169,14 @@ def _is_a_part(printed: float, label: str, spot: Spot) -> bool:
 
 
 _OF_ANOTHER_KIND = re.compile(rf"^\W*(?:(?:old|new|before|after|was|now|existing|present|current)(?: {_SUM})?|{_AGREEMENT}(?: {_SUM})?)\W*$")
-_NOT_AGREED = re.compile(rf"^\W*(?:submitted|requested|proposed|quoted|asked)(?: {_SUM})?\W*$")
+_NOT_AGREED = re.compile(rf"^\W*(?:submitted|requested|proposed|quoted|asked(?: for)?|claimed)(?: {_SUM})?\W*$")
 
 
 def _is_in_another_column(printed: float, headings: list[str], spot: Spot) -> bool:
     """True for "Original contract   This change   New contract" over a row of sums, unless the sum stands under "This change"."""
     if any(amount.role_of(h) in ("original", "previous", "prior", "new", "other") or _NOT_THE_PRICE.search(h) or _A_PART.search(h) or _OF_ANOTHER_KIND.search(h) for h in headings):
         return True
-    if any(map(_NOT_AGREED.search, headings)) and re.search(r"\b(?:submitted|requested|proposed|quoted|asked)\W+(?:approved|agreed|accepted|allowed)\b", spot.paper.said):
+    if any(map(_NOT_AGREED.search, headings)) and re.search(r"\b(?:submitted|requested|proposed|quoted|asked(?: for)?|claimed)\W+(?:approved|agreed|accepted|allowed|granted)\b", spot.paper.said):
         return True  # "Submitted   Approved"
     ways = {amount.direction(heading) for _, heading in spot.columns()} if headings else set()
     return {1, -1} <= ways  # "Totals   $9,400.00   $1,150.00" under "Increase   Decrease"
@@ -202,6 +231,7 @@ _DOWN_AROUND = any_of(
     r"\b(?:we|i) owe you\b", r"\b(?:giv(?:e|es|ing)|gets?|getting) .{0,25}\bback\b", r"\bworth\b.{0,30} to (?:you|the owner|the city|the client)\b", r"\bcom(?:e|es|ing) off\b", r"\btak(?:e|es|ing) .{0,25}\boff\b",
     r"\brefund", r"\bcredit(?:ed|ing|s)? (?:you|the owner|back)\b", r"\bsav(?:e|es|ing)(?: (?:you|the owner|the city|the client)\b|\W*$)", r"\breturn(?:s|ed|ing)?\b.{0,30} to (?:you|the (?:owner|city|client|district|county|town))\b",
     r"\b(?:drops?|dropped|goes down|went down|comes down|cut|lowered) (?:by|about)\b", r"\b(?:remov|tak|subtract|deduct)\w* .{0,30}\bfrom the (?:contract|agreement|price|sum|cost|total)\b")
+_A_CREDIT = re.compile(r"\b(?:credit\w*|deduct\w*|less|minus|omi(?:t\w*|ssion)|delet\w+|remov\w+|reduc\w+|decreas\w+|refund\w*|sav(?:e|es|ings?)|off|left out|out of)\b")
 _LEFT_OUT = re.compile(r"\b(?:delet\w+|omit\w*|omission|eliminat\w+|le(?:ft|ave|aving) out|tak(?:e|en|ing) .{0,40}\bout of|no longer (?:needed|required|wanted|part))\b")
 _PUT_IN = re.compile(r"\b(?:add\w*|install\w*|furnish\w*|provid\w+|new|replac\w+|instead|extra)\b")
 
@@ -242,22 +272,25 @@ def _way_by_boxes(spot: Spot) -> int | None:
 
 def _fits(value: float, printed: float, text: str, start: int, end: int, spot: Spot) -> bool:
     """True when the sign of a value is the one that the page gives to the printed sum."""
-    if not value:
-        return True
+    way = _way(printed, text, start, end, spot) if value else 0
+    return not value or way is not None and (way * value > 0 if way else value > 0)
+
+
+def _way(printed: float, text: str, start: int, end: int, spot: Spot) -> int | None:
+    """Plus or minus 1 for the sign that the page gives to a sum, 0 when it does not say, and None when both ways are offered and none is chosen."""
     if printed < 0 or text[start:end].lstrip().startswith("+"):
-        return printed * value > 0
+        return 1 if printed > 0 else -1
     label, rear = spot.named(start, text), spot.rear(end, text)
     sentence = f"{spot.front(start, text)} {rear}"
     quoted = fold(text).text if len(_sums(text)) == 1 else ""  # "Direction: deduct   Value: 4,250.00"
     label, quoted = (_NO_DIRECTION.sub(" ", words) for words in (label, quoted))
     boxes = _way_by_boxes(spot)
     if boxes is None:
-        return False
+        return None
     way = boxes or -1 if boxes or _DOWN_BEHIND.search(rear) or _DOWN_AROUND.search(sentence) else amount.direction(label) or amount.direction(quoted) or _way_near(spot) or amount.calls_the_change(spot.paper.context)
     if not way and any(_LEFT_OUT.search(words) and not _PUT_IN.search(words) for words in (sentence, spot.sentence_before())):
         way = -1  # "The gate valve is left out of the job. The price is $4,250.00."
-    way = way or _way_by_the_contract(abs(printed), spot)
-    return way * value > 0 if way else value > 0
+    return way or _way_by_the_contract(abs(printed), spot)
 
 
 # No change ----------------------------------------------------------------------
@@ -270,15 +303,23 @@ _FREE = any_of(
     rf"\b{_MONEY}\b[^.;?]{{0,40}}?(?:\bnot|\bnever|n't) (?:be )?(?:\w+ )?(?:chang|adjust|increas|decreas|affect|alter|modif|mov)", rf"\b{_MONEY}\b(?: \w+){{0,3}}? (?:remains?|stays?|(?:is |will be )?unchanged|the same)\b",
     rf"(?:\bnot|\bnever|n't) (?:chang\w*|affect|alter|touch|move) (?:the |your |our )?(?:\w+ )?{_MONEY}\b", r"\bcosts? (?:\w+ )?nothing\b|\bnothing extra\b|\beven swap\b|\bn ?/ ?c\b|\b(?:for|is) free\b(?! (?:of|from)\b)|\bfree of chan?rge\b|\b(?:cost|price|budget) neutral\b|(?:\bnot|\bnever|n't) (?:be )?cost (?:\w+ ){0,2}(?:anything|a \w+|extra|more)\b|\b(?:not|never|won't) (?:charge|change|bill) (?:\w+ ){0,2}(?:for|anything|extra)\b|\bsame (?:price|cost)\W*$", rf"\b{_MONEY}\b[^.;?\d]{{0,40}}[:=\s](?:none|nil|no (?:change|impact|effect)|unchanged|zero|no)\W*$")
 _NO_CHARGE = re.compile(r"\b(?:no|without|free of)(?: (?:any|added|additional|extra))? charge\b(?! (?:order|card|yet))", re.I)  # read as printed, because folding takes "charge" for "change"
+_NOTHING = re.compile(r"\b(?:no|none|nil|zero|without|nothing|free|even|same|unchanged|stays?|remains?|0(?:\.0+)?)\b|(?:\bnot|n't) (?:\w+ )?(?:chang|cost|charg|add|affect|adjust|increas|mov)")
 _FOR_SOMETHING_ELSE = re.compile(r"\b(?:cost|charge|change) (?:to \w+(?: \w+)? )?for (?!(?:this|the change|the work|it|that|these)\b)")
 _OPEN = re.compile(r"\b(?:tb[da]|to be (?:determined|advised|agreed|confirmed)|(?:to|will|shall) follows?|not (?:yet )?(?:priced?|figured|known)|yet|open|later|separately)\b")
 
 
+def _is_about_time(spot: Spot) -> bool:
+    """True for "No change to the finish date.", which says nothing about the price."""
+    printed = " ".join(spot.lines)
+    line = fold(printed).text
+    return bool(re.search(r"\b(?:times?|schedule|days?|weeks?|date|completion|duration)\b", line)) and not re.search(rf"\b{_MONEY}\b", line) and not _NO_CHARGE.search(printed)
+
+
 def _says_free(spot: Spot) -> bool:
     """True when the sentence, or a label and its answer, say that the price stays as it is."""
-    said = f"{spot.named()} {spot.sentence()}"
-    if _OPEN.search(said) or _FOR_SOMETHING_ELSE.search(said):
-        return False
+    said, here = f"{spot.named()} {spot.sentence()}", fold(without_numbers(" ".join(spot.lines))).text
+    if _OPEN.search(said) or _FOR_SOMETHING_ELSE.search(said) or _is_about_time(spot) or not (_NOTHING.search(here) or _FREE.search(here)):
+        return False  # "Total: $1,180.00" over "No change to the finish date."
     nothing = re.search(r"\W(?:nil|none|zero|no change)\W*$", spot.words, re.I)
     if nothing and any(find_money(cell) for cell in spot.over(nothing.start() + 1, spot.words)):
         return True  # "This notice   nil" in a column of sums
