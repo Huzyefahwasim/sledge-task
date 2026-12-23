@@ -2,7 +2,7 @@ project_name: 24-216 Bridge 158
     confirmed, confidence 0.89
     from: page 2, PROJECT NAME: 24-216 Bridge 158
 contract_number: null
-    absent, confidence 0.87
+    absent, confidence 0.86
 change_order_number: 1
     confirmed, confidence 0.99
     from: page 2, CONTRACT CHANGE ORDER NO.: 1

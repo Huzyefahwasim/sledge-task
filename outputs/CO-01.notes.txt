@@ -2,7 +2,7 @@ project_name: Ayres Natural Bridge Park Irrigation
     confirmed, confidence 0.89
     from: page 1, PROJECT: Ayres Natural Bridge Park Irrigation
 contract_number: null
-    absent, confidence 0.87
+    absent, confidence 0.86
 change_order_number: 3
     label, confidence 0.95
     from: page 1, CHANGE ORDER NUMBER: 3
