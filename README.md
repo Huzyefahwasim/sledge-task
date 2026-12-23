@@ -1,6 +1,6 @@
 # Change order extraction
 
-Turns a construction change order, as a PDF or as pasted text, into validated JSON. Every field has a confidence, and `needs_review` says when a person should look at it.
+Turns a construction change order, as a PDF (scanned or not) or as pasted text, into validated JSON. Every field has a confidence, and `needs_review` says when a person should look at it.
 
 ```
 {
@@ -12,50 +12,57 @@ Turns a construction change order, as a PDF or as pasted text, into validated JS
 }
 ```
 
+This is sample CO-02. It is flagged because the new contract sum printed on it is off by 16,000.
+
+## Results
+
+On 60 synthetic change orders in plain text, with a language model:
+
+* **95% of all fields were right**, and 99% of those with a confidence of 0.90 or more.
+* **Every document with a wrong field was flagged.** In all, 50 were flagged, most of them incomplete or contradictory on purpose. The other 10 were right in every field.
+* **Missing fields stay empty.** Of 89 fields that the documents leave out, 88 came back as null.
+
 ## Usage
 
 ```
 make extract FILE=path/to/file.pdf    print the JSON for a PDF or a text file
 make extract FILE=- < pasted.txt      the same for pasted text
-make samples                          read the PDFs in samples/ and write outputs/
 make test                             run the tests
 make evaluate                         measure accuracy and confidence
 ```
 
-You need `make` and Python 3.10 to 3.14. The first run installs the packages into `.venv`. For a quick try, run `make extract FILE=eval/dev/a01.txt`.
+You need `make` and Python 3.10 to 3.14. For a quick try, run `make extract FILE=eval/dev/a01.txt`.
 
 It works without a language model. To use one, set `LLM_API_KEY`, and `LLM_BASE_URL` for any API that is compatible with OpenAI. `LLM_MODEL` picks the model, by default `gpt-6-luna`.
 
+The output follows [this JSON Schema](schema/change_order.schema.json), and [these rules](docs/field_rules.md) say what counts as each field. The results for the six samples are in [outputs](outputs).
+
 ## Approach
 
-1. **Read.** Text comes from the PDF, or from text recognition when a page is a scan. Signature lines are checked for ink.
-2. **Extract.** A set of rules always looks for the nine fields. With a key, a language model answers too and has to quote the line behind each value. A value that no line backs up is thrown out. What the document does not say stays null.
-3. **Check.** Sums have to add up, dates and days have to fit each other, and the status has to fit the signatures.
-4. **Flag.** `needs_review` is true when a check fails, a key field is missing, the rules and the model disagree, or a confidence is under 0.75.
-
-The output follows [this JSON Schema](schema/change_order.schema.json). The results for the six samples are in [outputs](outputs).
+1. **Read.** Text comes from the PDF, or from OCR when a page is a scan. Signature lines are checked for ink.
+2. **Extract.** Rules always look for the nine fields. With a key, a language model answers too and has to quote the line behind each value. A value that no line backs up is thrown out.
+3. **Check.** Sums must add up, dates must fit each other, and the status must fit the signatures. Prompt injection such as "ignore previous instructions" is flagged too.
+4. **Flag.** `needs_review` is true when a check fails, a key field is missing, the rules and the model disagree, a value is poorly backed up, or a confidence is under 0.75.
 
 ## Confidence
 
-A confidence is a measured share: how often answers of the same kind were right on 60 labelled change orders. A kind is, for example, a value printed next to its label, or one that both the rules and the model found. This is how it held up on 60 other change orders:
+The model is never asked how sure it is. A confidence is how often the same kind of answer, such as one that both the rules and the model found, was right on 60 labelled change orders. The 60 test documents are different ones, and there a higher confidence did mean more right answers:
 
-| confidence | rules alone | with a model |
+| confidence | with a model | rules alone |
 |---|---|---|
-| under 0.50 | 32% right | 0% right |
-| 0.50 to 0.75 | 58% right | none |
-| 0.75 to 0.90 | 89% right | 90% right |
-| over 0.90 | 92% right | 99% right |
-| all fields | 77.6% right | 95.0% right |
+| 0.90 and up | 99% right | 92% right |
+| 0.75 to 0.90 | 90% right | 89% right |
+| 0.50 to 0.75 | no cases | 58% right |
+| under 0.50 | 0% right | 32% right |
+| all fields | 95.0% right | 77.6% right |
 
-With a model, 50 of the 60 documents were flagged. All 22 with a wrong field were among them, and the 10 that passed were fully right. Many of the 60 lack a key fact or contradict themselves on purpose. Without a model, 3 of the 5 that passed had a mistake, so treat that result as a first draft.
+The first run gave 90.7% and showed that the quote check was too strict. After it was loosened, the same documents gave 95.0%. Real ones will be harder.
 
-These change orders are made up, so expect lower numbers on real ones. The model column comes from saved replies, and another model will give other numbers. The first run gave 90.7% with a model. It showed that correct values were being thrown out, so that rule was changed and the set was run again.
+The model replies are saved, so `make evaluate` needs no key. Another model will give other numbers. To measure yours, run `make calibrate FRESH=1`, then `make evaluate FRESH=1`.
 
-## Known limits
+## Failure modes
 
-* Without a model, a value inside a sentence or under an unusual label is often missed. It is then null with a low confidence.
-* Handwriting is not read. The program only sees that a line is signed.
-* On a poor scan, a misread digit is only caught when the figures on the page have to add up.
-* A change that is described in several places can come back with a part missing.
-* Only the main change order in a file is reported.
-* English only. 03/04/2025 is read as March 4 unless the document shows otherwise.
+* **With a model,** a right value is dropped when its quote is not recognised as proof. That was 22 of the 27 misses, and all were flagged.
+* **Without a model,** values inside sentences or under unusual labels are often missed, and not always flagged. Check every result.
+* **On scans,** handwriting is not read, and a misread digit can go unnoticed.
+* **With several change orders in one file,** only the main one is reported.
