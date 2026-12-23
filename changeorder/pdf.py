@@ -386,14 +386,17 @@ def _recognise(image: Image.Image, scale: float) -> tuple[list[Word] | None, flo
 
 
 def _tilt(boxes) -> float:
-    """The slope of the longer lines of text in degrees, or 0 when the page is as good as straight."""
-    slopes = []
+    """The slope of the lines of text in degrees, or 0 when the page is as good as straight."""
+    found = []
     for (ax, ay), (bx, by), (cx, cy), (dx, dy) in boxes:
         wide, high = math.hypot(bx - ax, by - ay), math.hypot(dx - ax, dy - ay)
-        if wide > 8 * high:
-            slopes.append(math.degrees(math.atan2((by - ay) + (cy - dy), (bx - ax) + (cx - dx))))
-    slope = float(np.median(slopes)) if len(slopes) >= 4 else 0.0
-    return slope if 0.15 < abs(slope) < 10 else 0.0
+        found.append((wide / max(high, 1), math.degrees(math.atan2((by - ay) + (cy - dy), (bx - ax) + (cx - dx)))))
+    for length, least in ((8, 0.15), (5, 0.5)):  # long lines tell it best, and a page with few of them goes by the shorter ones
+        slopes = [slope for ratio, slope in found if ratio > length]
+        if len(slopes) >= 4:
+            slope = float(np.median(slopes))
+            return slope if least < abs(slope) < 10 else 0.0
+    return 0.0
 
 
 def _straight(boxes: np.ndarray, tilt: float, size: tuple[int, int]) -> np.ndarray:

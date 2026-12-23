@@ -9,7 +9,7 @@ from types import SimpleNamespace
 import numpy as np
 import pypdfium2 as pdfium
 import pytest
-from conftest import FORM, packet, picture_pdf, text_pdf
+from conftest import FORM, packet, page_picture, picture_pdf, text_pdf
 from PIL import Image
 
 from changeorder import pdf, rules
@@ -126,7 +126,7 @@ def test_a_tilted_scan_with_boxes_and_signatures():
         f"0.8 w {x} {y} 9 9 re S " + (f"{x + 1.5} {y + 1.5} m {x + 7.5} {y + 7.5} l S {x + 1.5} {y + 7.5} m {x + 7.5} {y + 1.5} l S\n" if marked else "\n")
         for x, y, marked in ((124, 687, False), (205, 687, True), (189, 675, False), (264, 675, True)))
     ink = "1.3 w 210 640 m 218 657 l 224 637 l 232 654 l 240 640 l 262 641 l S\n"
-    page = pdfium.PdfDocument(text_pdf(TICKED, f"{ticks}0.6 w 40 638 m 160 638 l S 202 638 m 322 638 l S\n{ink}"))[0].render(scale=170 / 72).to_pil().convert("L")
+    page = page_picture(TICKED, f"{ticks}0.6 w 40 638 m 160 638 l S 202 638 m 322 638 l S\n{ink}").convert("L")
     scan = io.BytesIO()
     page.rotate(2, Image.Resampling.BICUBIC, fillcolor=255).save(scan, "PDF", resolution=170)
     doc = from_bytes(scan.getvalue(), "scan.pdf")

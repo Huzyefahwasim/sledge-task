@@ -4,9 +4,8 @@ from __future__ import annotations
 
 import io
 
-import pypdfium2 as pdfium
 import pytest
-from conftest import text_pdf
+from conftest import page_picture, text_pdf
 
 from changeorder.pipeline import extract, from_bytes
 
@@ -242,9 +241,8 @@ def test_the_contractor_alone_cannot_approve():
 
 def scanned(text: str, *drawing: str):
     """The page as a picture, so that both the words and the ink come out of the scan."""
-    page = pdfium.PdfDocument(text_pdf(text, "".join(drawing)))[0].render(scale=170 / 72).to_pil().convert("RGB")
     scan = io.BytesIO()
-    page.save(scan, "PDF", resolution=170)
+    page_picture(text, "".join(drawing)).save(scan, "PDF", resolution=170)
     doc = from_bytes(scan.getvalue(), "scan.pdf")
     assert doc.pages[0].source == "ocr"
     return doc

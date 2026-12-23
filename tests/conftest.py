@@ -167,6 +167,16 @@ def text_pdf(text: str, drawing: str = "") -> bytes:
     return bytes(out)
 
 
+def page_picture(text: str, drawing: str = "", dpi: int = 170) -> Image.Image:
+    """The page of text_pdf as a picture. Pillow brings its own font along, so it looks the same on every computer."""
+    page = pdfium.PdfDocument(text_pdf("", drawing))[0].render(scale=dpi / 72).to_pil().convert("RGB")
+    brush, font = ImageDraw.Draw(page), ImageFont.load_default(size=9 * dpi / 72)
+    for n, line in enumerate(text.split("\n")):
+        for column, piece in _pieces(line):
+            brush.text(((40 + 5.4 * column) * dpi / 72, (32 + 12 * n) * dpi / 72), piece, fill="black", font=font, anchor="ls")
+    return page
+
+
 def packet(*files: bytes) -> bytes:
     """Several PDFs in one."""
     whole = pdfium.PdfDocument.new()

@@ -300,7 +300,7 @@ def blank_lines(words: list[Word], picture: Image.Image) -> list[Word]:
     """
     dark, found = np.asarray(picture.convert("L")) < 150, []
     for line in ruled_lines(picture, least=0.5):
-        level = [w for w in words if w.top < line.y < w.bottom + 7]
+        level = [w for w in words if (w.top + w.bottom) / 2 < line.y < w.bottom + 7]  # the next row may touch the line, but it is below it
         before = max((w for w in level if w.x0 < line.x0 and w.x1 <= line.x0 + 10), key=lambda w: w.x1, default=None)
         written_on = any(w.x0 < line.x1 - 4 and w.x1 > line.x0 + 10 for w in level)
         room = dark[int((line.y - 11) * _ZOOM): int((line.y - 2.5) * _ZOOM), int((line.x0 + 10) * _ZOOM): int((line.x1 - 2) * _ZOOM)]
